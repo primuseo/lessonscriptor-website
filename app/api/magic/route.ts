@@ -5,7 +5,7 @@ import { requireAuth, isAuthError } from '@/lib/auth';
 import { handlePreflight, jsonResponse } from '@/lib/cors';
 import { checkRateLimit, getClientIp } from '@/lib/rate-limit';
 import { takeDailySlot } from './daily-cap';
-import { buildMessages, outputTokenBudget, validateLineResults, validateNotes, validateRequest, type Rejection } from './magic';
+import { buildMessages, notesLanguageOk, outputTokenBudget, validateLineResults, validateNotes, validateRequest, type Notes, type Rejection } from './magic';
 
 // "Magic" transcript tools for the extension (Format, Clean up, Organize, Notes).
 // Payers only, no hours deducted. Transcript text is never logged.
@@ -18,11 +18,13 @@ const groqClient = process.env.GROQ_API_KEY
 
 // Groq retires models often and an org can block some (403), so fall through
 // the chain on model errors and rate limits. The log line names the model used.
+// Order from the 2026-11-24 eval (docs/magic-model-comparison-2026-11-24.html):
+// qwen3.8 passed every check but is a preview model at ~5x the price, so it is
+// a fallback only; qwen3.6 was dropped (most answers failed or were cut off).
 const MODEL_CHAIN = [
   process.env.MAGIC_MODEL,
   'openai/gpt-oss-120b',
   'qwen/qwen3.8-27b',
-  'qwen/qwen3.6-27b',
   'openai/gpt-oss-20b',
 ].filter((m, i, all): m is string => !!m && all.indexOf(m) === i);
 
@@ -51,10 +53,14 @@ const NEXT_MODEL_STATUSES = new Set([403, 404, 429, 503]);
 const REASONING_HEADROOM = 2_000;
 const isGptOss = (model: string) => model.startsWith('openai/gpt-oss');
 
-async function complete(messages: ReturnType<typeof buildMessages>, maxTokens: number): Promise<{ raw: unknown; model: string }> {
-  const deadline = Date.now() + CHAIN_BUDGET_MS;
+async function complete(
+  messages: ReturnType<typeof buildMessages>,
+  maxTokens: number,
+  { budgetMs = CHAIN_BUDGET_MS, skip }: { budgetMs?: number; skip?: string } = {}
+): Promise<{ raw: unknown; model: string }> {
+  const deadline = Date.now() + budgetMs;
   let lastError: unknown = new Error('No model available');
-  for (const model of MODEL_CHAIN) {
+  for (const model of MODEL_CHAIN.filter(m => m !== skip)) {
     const remaining = deadline - Date.now();
     if (remaining < 3_000) break;
     try {
@@ -137,8 +143,29 @@ export async function POST(request: NextRequest) {
   }
 
   if (parsed.mode === 'notes' || parsed.mode === 'notes_merge') {
-    const notes = validateNotes(raw);
-    console.log(`[Magic] ${parsed.mode} model=${model} chars=${inputChars} ok=${!!notes} ms=${Date.now() - started}`);
+    // Notes have no per-line safety net, so a wrong-language answer is rejected
+    // here. The same model tends to repeat it (120b wrote Japanese notes in
+    // English in 3 of 4 eval runs), so ask the next model once, within budget.
+    const source = parsed.mode === 'notes_merge'
+      ? parsed.partials.map(p => [p.summary, ...p.key_points, ...p.terms.map(t => `${t.term} ${t.definition}`)].join(' ')).join(' ')
+      : parsed.lines.map(l => l.text).join(' ');
+    const accept = (answer: unknown): Notes | null => {
+      const n = validateNotes(answer);
+      return n && notesLanguageOk(source, n) ? n : null;
+    };
+    let notes = accept(raw);
+    let retried = false;
+    const left = CHAIN_BUDGET_MS - (Date.now() - started);
+    if (!notes && left > 10_000) {
+      retried = true;
+      try {
+        ({ raw, model } = await complete(messages, outputTokenBudget(messages[1].content), { budgetMs: left, skip: model }));
+        notes = accept(raw);
+      } catch {
+        // Keep the first failure; the client falls back as before.
+      }
+    }
+    console.log(`[Magic] ${parsed.mode} model=${model} chars=${inputChars} ok=${!!notes}${retried ? ' retried=1' : ''} ms=${Date.now() - started}`);
     if (!notes) return jsonResponse({ error: 'Could not build notes. Please try again.', code: 'invalid_output' }, 500, request);
     return jsonResponse({ notes }, 200, request);
   }

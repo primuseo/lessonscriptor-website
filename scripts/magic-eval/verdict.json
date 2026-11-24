@@ -1,0 +1,124 @@
+{
+  "date": "2026-11-24",
+  "pick": "120b",
+  "scope": "5 model setups × 5 Magic modes × 6 lectures (EN, FR, ES, JA, one messy auto-transcript) + 2 long-lecture merges, each run twice",
+  "headline": "stay on gpt-oss-120b",
+  "body": "<p>The only cheaper chat model Groq sells today is <b>gpt-oss-20b</b>. It costs a third as much ({{cost:20b}} vs {{cost:120b}} per 1,000 calls, a saving of {{saving:120b:20b}}) and answers in {{p50:20b}} instead of {{p50:120b}}. But it is worse in three places students would notice:</p><ul><li><b>Notes it invents.</b> In a blind review, 20b's notes had 6 claims the lecture never made in 12 calls, against 2 for 120b, and covered fewer of the lecture's ideas. Notes have no validator, so this goes straight to students.</li><li><b>Timestamped transcripts.</b> 20b applied {{shape:20b:2}} of lines, against {{shape:120b:2}} for 120b. In one call it answered for 1 line out of 7.</li><li><b>Japanese.</b> 20b applied {{shape:20b:1}}: in 3 of 4 Format/Organize calls it returned only the last third of the text. The checks rejected it, so nothing was damaged, but nothing was improved either.</li></ul><p>On the default request (timestamps off, one long line, Latin script) 20b actually did better than 120b ({{shape:20b:0}} vs {{shape:120b:0}}). The bar here was \"no worse\", and 20b is clearly worse on notes, Japanese and timestamped transcripts, so the saving is not worth it. Raising 20b's reasoning to medium does not rescue it: Groq rejected its JSON on 21 of 52 calls.</p><p><b>One change to the fallback chain anyway:</b> remove qwen3.6-27b. It applied {{line:qwen3.6}} of lines, failed or cut off on 23 of 52 calls (its reasoning runs past the 2,000-token headroom), costs about 10× as much as 120b, and is no longer on Groq's model page. Keep qwen3.8 as the first fallback: it was the only model to pass every check.</p><pre class=\"chain\">const MODEL_CHAIN = [\n  process.env.MAGIC_MODEL,\n  'openai/gpt-oss-120b',\n  'qwen/qwen3.8-27b',\n  'openai/gpt-oss-20b',\n]</pre><p><b>Not a model problem, but more urgent:</b> 120b translated Japanese notes into English in 1 of 2 runs (so did qwen3.8). The notes check never looks at language. See Other findings.</p>",
+  "glanceNote": "Prices from console.groq.com/docs/models on 2026-11-24; qwen3.6 is still served but no longer listed, so its price ($0.60/$3.00) comes from third-party trackers. Cost per 1,000 calls is the average over answered calls on this mix (about 850 input tokens per call); billed output tokens include reasoning. Latency is wall-clock from this Mac to Groq.",
+  "shapeNote": "Lines applied = lines whose answer passed the route's own checks (validateLineResults) and would replace the transcript text. Each cell pools Format, Clean up and Organize over two runs. Small samples: 24 lines for one long line, 6 for Japanese, 42 for timestamped. With timestamps off (the default), the extension sends the transcript as one line in sentence-aligned segments of up to 4,000 characters, so the first column is the common case. How many users turn timestamps on is unknown.",
+  "reviewNote": "A separate reviewer saw each lecture next to the three models' notes, labelled A/B/C in random order, and counted claims the lecture does not support, distortions (wrong relations or numbers), translation, and coverage from 1 to 3. 12 notes calls per model (6 lectures × 2 runs). In the 4 merge calls per model, errors were the same across models because they came from the shared partial notes (7 / 6 / 6 distortions). The 20b-medium and qwen3.6 notes were not reviewed.",
+  "notesReview": {
+    "columns": [
+      "Unsupported claims (12 calls)",
+      "Distortions",
+      "Notes in the wrong language",
+      "Coverage (1–3)",
+      "Example"
+    ],
+    "rows": [
+      [
+        "120b",
+        "2",
+        "4",
+        "1 (JA notes written in English)",
+        "2.8",
+        "Names the TED speaker, whose name is not in the transcript"
+      ],
+      [
+        "20b",
+        "6",
+        "4",
+        "0",
+        "2.1",
+        "Defines \"lanzadera volante\" as a machine to speed up yarn production; the lecture only names it (and a flying shuttle is for weaving)"
+      ],
+      [
+        "qwen3.8",
+        "2",
+        "2",
+        "1 (JA notes written in English)",
+        "3.0",
+        "Same speaker name; \"James Watth\""
+      ]
+    ]
+  },
+  "judgements": {
+    "120b": {
+      "format": "Faithful when applied. Sometimes splits one line into several items with the same id (rejected) or moves text between timestamped lines.",
+      "cleanup": "Good wording, but cut the messy transcript to 26% once (truncated) and moved text between timestamped lines.",
+      "organize": "Weakest mode: wants several headings in one long line, which the schema does not allow, so it splits the line and gets rejected.",
+      "notes": "Faithful and complete; once wrote Japanese notes in English.",
+      "notes_merge": "Same as the others; carries the partials' errors."
+    },
+    "20b": {
+      "format": "Good on one long Latin-script line; drops most of the Japanese text and skipped 6 of 7 timestamped lines once.",
+      "cleanup": "Cleans the messy transcript well; small rewordings (\"start with testicles\" → \"start with the fact that\").",
+      "organize": "Better than 120b here (fewer split lines), but the same Japanese failure.",
+      "notes": "Shorter, misses ideas, and adds definitions the lecture never gave.",
+      "notes_merge": "On par with 120b."
+    },
+    "20b-medium": {
+      "format": "Accurate when it answers, but Groq rejected its JSON on 8 of 12 calls.",
+      "cleanup": "JSON rejected on 5 of 12 calls; otherwise similar to 120b.",
+      "organize": "Unusable: JSON rejected on 8 of 12 calls, 17% of lines applied.",
+      "notes": "Valid and literal, padded with trivial terms (not blind-reviewed).",
+      "notes_merge": "Valid; slowest model on merges."
+    },
+    "qwen3.6": {
+      "format": "Unusable: JSON failures and cut-offs (reasoning exceeds the headroom).",
+      "cleanup": "Unusable: 25% of lines applied.",
+      "organize": "Unusable: 17% of lines applied.",
+      "notes": "Valid but slow and costly (not blind-reviewed).",
+      "notes_merge": "Valid but slow and costly."
+    },
+    "qwen3.8": {
+      "format": "Passed every check in every language; keeps the speaker's words.",
+      "cleanup": "Passed every check; leaves a few discourse words (\"Well,\", \"So,\").",
+      "organize": "Passed every check; sensible headings.",
+      "notes": "Most complete and fewest distortions; once wrote Japanese notes in English.",
+      "notes_merge": "On par with 120b."
+    }
+  },
+  "metricsNote": "Words dropped / added: share of the lecture's words missing from the model's answer, and share of the answer's words not in the lecture (longest common word sequence; character pairs for Japanese). Measured on the raw answer, so lines the checks rejected count too. Agreement with 120b only uses requests where 120b's own answer was fully applied. Lexical support (Notes) is the share of a point's content words that appear in the lecture; it is a rough signal, and the blind review above is the real quality judgement. Errors: json_failed = Groq rejected the model's JSON (HTTP 400), cut_off = hit max_tokens.",
+  "excerpts": [
+    {
+      "title": "Japanese, Format: 20b keeps only the end of the lecture",
+      "note": "Same 267-character Japanese transcript. 20b returned only its last third (rejected: letter ratio 0.29), so the user would see no change. 120b and qwen3.8 punctuate the whole text.",
+      "key": "ja-kougousei|format|0",
+      "run": 1,
+      "configs": [
+        "120b",
+        "20b",
+        "qwen3.8"
+      ],
+      "chars": 700
+    },
+    {
+      "title": "Messy auto-captions, Clean up: 120b stops early",
+      "note": "Lowercase, unpunctuated captions with fillers and repeats. In this run 120b returned about a quarter of the text (rejected: ratio 0.26). 20b and qwen3.8 return the whole lecture, cleaned.",
+      "key": "en-sleep-messy|cleanup|0",
+      "run": 1,
+      "configs": [
+        "120b",
+        "20b",
+        "qwen3.8"
+      ],
+      "chars": 1100
+    },
+    {
+      "title": "Japanese, Notes: 120b answers in English",
+      "note": "The prompt says never translate, but nothing checks it for notes. In this run 120b wrote the Japanese lecture's notes in English; 20b and qwen3.8 stayed in Japanese (qwen3.8 did the same in the other run).",
+      "key": "ja-kougousei|notes|0",
+      "run": 2,
+      "configs": [
+        "120b",
+        "20b",
+        "qwen3.8"
+      ],
+      "chars": 700
+    }
+  ],
+  "findings": "<ul><li><b>Notes can come back translated.</b> validateLineResults rejects translated lines (word overlap), but validateNotes checks only the shape. 120b wrote Japanese notes in English in 1 of 2 runs, and qwen3.8 did too. A cheap fix: compare the share of letters in the transcript's main script with the notes' share and reject on a mismatch, or reuse the line-mode token overlap on summary + key points.</li><li><b>One long line, several items with the same id.</b> When a line is long, 120b often answers with one item per paragraph, all with the line's id, and the route rejects every one as a duplicate. In Organize this follows from the schema: a long lecture needs several headings, but an item can carry only one. If the route merged same-id items in order before validation, 120b would go from {{rate:120b:format}} to {{merged:120b:format}} in Format and from {{rate:120b:organize}} to {{merged:120b:organize}} in Organize, at no extra cost. A heading per paragraph would fix Organize properly.</li><li><b>120b moves text between timestamped lines.</b> Most of its ratio rejections on the timestamped lecture come in pairs (one line at 1.2× its letters next to one at 0.7×): it re-flows sentences across line boundaries, which the prompt forbids and the checks correctly catch.</li><li><b>The ceiling is reachable.</b> qwen3.8 passed every line check in every language and wrote the most complete notes, at {{cost:qwen3.8}} per 1,000 calls (about 4.8× 120b) and similar speed ({{p50:qwen3.8}}). It is a preview model, which Groq says not to use in production, so it stays a fallback for now. If it becomes a production model, it is the upgrade to test.</li></ul>",
+  "method": "<ul><li><b>Calls.</b> scripts/magic-eval/run.mjs sends the requests the extension would send: batches built with the extension's own splitSegments and batchLines (4,000-character segments, 5,000-character batches for line modes, 11,000 for notes, no language hint). Prompts come from buildMessages in app/api/magic/magic.ts. Call parameters are copied from the route: temperature 0.2, JSON mode, max_tokens = outputTokenBudget + 2,000, reasoning_effort low on gpt-oss (plus a medium variant for 20b). One model per call, no fall-through.</li><li><b>Checks.</b> Every answer goes through the route's validateLineResults or validateNotes. Notes merges get the same partial notes (written once by 120b) for every model, so models are compared on the same input.</li><li><b>Lectures.</b> Three real TED transcripts from eval/fixtures (one as one long line, one as timestamped lines, one turned into lowercase unpunctuated captions with fillers, stutters, repeats and \"thanks for watching\"); a French biology lecture, a Spanish history lecture and an unpunctuated Japanese biology lecture written to sound spoken. 267 to 3,848 characters; merges use two full lectures of 11,000 and 15,000 characters.</li><li><b>Runs and spend.</b> Every request twice per model, 260 calls in total, $0.50 spent. Raw results are in scripts/magic-eval/results/calls.jsonl; node scripts/magic-eval/analyze.mjs recomputes everything and node scripts/magic-eval/report.mjs rebuilds this page.</li><li><b>Not covered.</b> Lectures over 4,000 characters per segment beyond the merges, other non-Latin scripts (Arabic, Devanagari, Chinese), and Groq rate limits under real load.</li></ul>",
+  "update": "<p>The checks and prompt were then changed on branch <code>magic/validation-fixes</code> (website) and <code>feat/magic-wand</code> (extension), and the eval was re-run with the new code: format, clean up and notes twice per model (156 calls), Organize three times (54 calls), $0.30 in total.</p>\n<table><thead><tr><th>Lines applied</th><th>120b before → after</th><th>20b before → after</th><th>qwen3.8 before → after</th></tr></thead><tbody>\n<tr><th>Format</th><td>83% → <b>96%</b></td><td>67% → 92%</td><td>100% → 100%</td></tr>\n<tr><th>Clean up</th><td>71% → <b>96%</b></td><td>62% → 67%</td><td>100% → 100%</td></tr>\n<tr><th>Organize</th><td>58% → <b>81%</b>, 1.4 → 5.3 headings per answer</td><td>75% → 75%</td><td>100% → 94%</td></tr>\n<tr><th>Notes in the wrong language reaching the user</th><td>1 of 12 → 0 (3 caught in 24 calls)</td><td>0 → 0</td><td>1 of 12 → 0</td></tr>\n</tbody></table>\n<ul><li><b>Notes language check.</b> Notes that share less than 40% of their words with the lecture are rejected (on this set: right language ≥ 68%, translated ≤ 14%). The route then asks the next model in the chain once. 120b wrote the Japanese notes in English in 3 of 4 re-runs; qwen3.8 answered those same requests in Japanese every time, so the retry recovers them.</li>\n<li><b>Same-id items are merged</b> instead of rejected, and Format / Clean up are told to return each id once.</li>\n<li><b>Organize sections.</b> A topic change inside a line is now another item with the same id and its own heading; the route turns these into <code>sections</code> (all headings kept) and still fills <code>heading</code> / <code>paragraphs</code> for older clients. The extension draws every section heading. A nested <code>sections</code> object was tried first and dropped: 120b miscounted brackets between items and Groq rejected the JSON.</li>\n<li><b>Chain:</b> qwen3.6 removed, as recommended.</li>\n<li><b>Still open:</b> 120b sometimes shortens long, messy lectures in Organize (ratio 0.55–0.89); the checks keep the original text. Spanish got 8 headings for 1,400 characters, which is dense. Samples are small (24–36 lines per cell), so a few points either way is noise.</li></ul>\n<p>The verdict holds and is stronger: after the fixes 120b applies more lines than 20b in every line mode.</p>"
+}

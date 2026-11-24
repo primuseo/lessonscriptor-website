@@ -5,7 +5,10 @@
 
 export type MagicMode = 'format' | 'cleanup' | 'organize' | 'notes' | 'notes_merge'
 export type MagicLine = { id: string; text: string }
-export type LineResult = { id: string; heading?: string; paragraphs: string[] }
+// Organize may split a line into sections, each with its own heading. `heading`
+// and `paragraphs` stay filled (first heading, all paragraphs) for older clients.
+export type Section = { heading?: string; paragraphs: string[] }
+export type LineResult = { id: string; heading?: string; paragraphs: string[]; sections?: Section[] }
 // Why a line was not applied. Ids and numbers only, never transcript text.
 export type Rejection = { id: string; reason: string }
 export type Notes = {
@@ -98,6 +101,10 @@ const LINE_FORMAT = [
   'Split long text into paragraphs of 2-5 sentences at natural topic shifts.',
 ].join('\n')
 
+// Organize uses repeated ids for sections; nested section objects made
+// gpt-oss-120b drop brackets between items, which Groq rejects as bad JSON.
+const ONE_ITEM = 'Never return the same id twice: put all of a line\'s paragraphs in its one item.'
+
 // Students revise from these notes, so they must be able to trust that every
 // point came from the lecture. The model otherwise "helps" with textbook facts.
 const NOTES_FAITHFUL = [
@@ -110,11 +117,13 @@ const NOTES_FAITHFUL = [
 const MODE_RULES: Record<MagicMode, string> = {
   format: [
     LINE_FORMAT,
+    ONE_ITEM,
     'Task: fix capitalisation, punctuation and paragraph breaks only.',
     'Keep every word, in the same order. Do not summarise, shorten, reword or add words.',
   ].join('\n'),
   cleanup: [
     LINE_FORMAT,
+    ONE_ITEM,
     'Task: fix capitalisation, punctuation and paragraph breaks, and remove filler words',
     '(um, uh, like, you know, euh, bah, tipo, o sea...), false starts, stutters and accidental repetitions.',
     'Also remove stray subtitle artefacts such as "thanks for watching" or "subtitles by".',
@@ -123,8 +132,10 @@ const MODE_RULES: Record<MagicMode, string> = {
   organize: [
     LINE_FORMAT,
     'Task: fix capitalisation, punctuation and paragraph breaks, and add short topic headings.',
-    'When a line starts a new topic, add "heading": a title of at most 8 words, in the transcript language.',
-    'Add a heading to roughly one line in four, never two in a row. Keep every word of the text.',
+    'At each real topic change, add "heading": a title of at most 8 words, in the transcript language.',
+    'When a topic changes inside a line, start a new section: another item with the same id, its own "heading",',
+    'and the paragraphs that follow. A long line usually needs several, about one every 3-6 paragraphs. A short',
+    'line usually has one item, with a heading only if it starts a new topic. Keep every word, in order.',
   ].join('\n'),
   notes: [
     'Input: {"lines":[{"id","text"}]}, consecutive parts of one lecture.',
@@ -216,22 +227,43 @@ export function validateLineResults(
   }
 
   const byId = new Map(lines.map(l => [l.id, l.text]))
-  const seen = new Map<string, number>()
+  // Models often answer a long line with one item per paragraph, all with the
+  // line's id. Merge them in order (first heading wins); the checks below then
+  // judge the whole line, so repeated or moved text is still rejected.
+  type Merged = { id: string; sections: { heading?: unknown; paragraphs: string[] }[]; malformed: boolean; sectioned: boolean }
+  const merged = new Map<string, Merged>()
+  const stringList = (v: unknown): v is string[] => Array.isArray(v) && v.every(isString)
   for (const item of items) {
-    const id = (item as { id?: unknown })?.id
-    if (isString(id)) seen.set(id, (seen.get(id) || 0) + 1)
+    const { id, heading, paragraphs, sections } = (item || {}) as Record<string, unknown>
+    if (!isString(id) || !byId.has(id)) continue
+    let entry = merged.get(id)
+    if (!entry) merged.set(id, entry = { id, sections: [], malformed: false, sectioned: false })
+    if (mode === 'organize' && Array.isArray(sections)) {
+      entry.sectioned = true
+      for (const section of sections) {
+        const s = (section || {}) as Record<string, unknown>
+        if (stringList(s.paragraphs)) entry.sections.push({ heading: s.heading, paragraphs: s.paragraphs })
+        else entry.malformed = true
+      }
+    } else if (stringList(paragraphs)) {
+      // A second item for the same line is the model's way of starting a section.
+      if (mode === 'organize' && entry.sections.length > 0) entry.sectioned = true
+      entry.sections.push({ heading, paragraphs })
+    } else {
+      entry.malformed = true
+    }
   }
 
   const results: LineResult[] = []
-  for (const item of items) {
-    const { id, heading, paragraphs } = (item || {}) as Record<string, unknown>
-    if (!isString(id) || !byId.has(id)) continue
-    if (seen.get(id) !== 1) { rejected.push({ id, reason: 'duplicate' }); continue }
-    if (!Array.isArray(paragraphs) || paragraphs.length === 0 || !paragraphs.every(isString)) {
+  for (const { id, sections, malformed, sectioned } of Array.from(merged.values())) {
+    const kept = sections
+      .map(s => ({ heading: s.heading, paragraphs: s.paragraphs.map(p => p.trim()).filter(Boolean) }))
+      .filter(s => s.paragraphs.length > 0)
+    if (malformed || kept.length === 0) {
       rejected.push({ id, reason: 'no_paragraphs' })
       continue
     }
-    const cleaned = paragraphs.map(p => p.trim()).filter(Boolean)
+    const cleaned = kept.flatMap(s => s.paragraphs)
     if (cleaned.length === 0) { rejected.push({ id, reason: 'no_paragraphs' }); continue }
     const lineMode = mode as 'format' | 'cleanup' | 'organize'
     const input = byId.get(id)!
@@ -243,13 +275,31 @@ export function validateLineResults(
     if (!wordingOk(lineMode, input, output)) { rejected.push({ id, reason: 'wording' }); continue }
 
     const result: LineResult = { id, paragraphs: cleaned }
-    // A bad heading is dropped on its own; the formatted text is still good.
-    if (mode === 'organize' && isString(heading) && headingOk(heading)) result.heading = heading.trim()
+    if (mode === 'organize') {
+      // A bad heading is dropped on its own; the formatted text is still good.
+      const titled: Section[] = kept.map(s => (isString(s.heading) && headingOk(s.heading)
+        ? { heading: s.heading.trim(), paragraphs: s.paragraphs }
+        : { paragraphs: s.paragraphs }))
+      if (titled[0].heading) result.heading = titled[0].heading
+      if (sectioned) result.sections = titled
+    }
     results.push(result)
   }
   const returned = new Set(results.map(r => r.id).concat(rejected.map(r => r.id)))
   for (const line of lines) if (!returned.has(line.id)) rejected.push({ id: line.id, reason: 'missing' })
   return results
+}
+
+// The prompt forbids translation, but notes have no other check, and models
+// sometimes write notes on a Japanese lecture in English. Notes reuse the
+// lecture's words: on the eval set, notes in the right language shared at
+// least 68% of their tokens with the source, translated notes at most 14%.
+export function notesLanguageOk(source: string, notes: Notes): boolean {
+  const pairs = NO_SPACE_SCRIPT.test(source)
+  const text = [notes.summary, ...notes.key_points, ...notes.terms.map(t => `${t.term} ${t.definition}`)].join(' ')
+  const own = tokens(text, pairs)
+  if (own.length < 6) return true
+  return coverage(own, tokens(source, pairs)) >= 0.4
 }
 
 export function validateNotes(raw: unknown): Notes | null {

@@ -3,6 +3,7 @@ import {
   type Rejection,
   buildMessages,
   letterCount,
+  notesLanguageOk,
   validateLineResults,
   validateNotes,
   validateRequest,
@@ -226,5 +227,114 @@ describe('rejection reasons', () => {
     const rejected: Rejection[] = []
     validateLineResults('format', [{ id: 'a', text: 'x' }], { lines: [] }, rejected)
     expect(rejected).toEqual([{ id: '*', reason: 'no_items' }])
+  })
+})
+
+describe('eval fixes: one long line split into same-id items', () => {
+  const long = [{ id: 'm0', text: 'so today we talk about cells the cell is the basic unit of life and mitochondria make energy for the cell' }]
+
+  it('merges items that share an id, in order, instead of rejecting them all', () => {
+    const raw = { items: [
+      { id: 'm0', paragraphs: ['So today we talk about cells.'] },
+      { id: 'm0', paragraphs: ['The cell is the basic unit of life, and mitochondria make energy for the cell.'] },
+    ] }
+    expect(validateLineResults('format', long, raw)).toEqual([{ id: 'm0', paragraphs: [
+      'So today we talk about cells.',
+      'The cell is the basic unit of life, and mitochondria make energy for the cell.',
+    ] }])
+  })
+
+  it('keeps the first organize heading of the merged items', () => {
+    const raw = { items: [
+      { id: 'm0', heading: 'Cells', paragraphs: ['So today we talk about cells.'] },
+      { id: 'm0', heading: 'Energy', paragraphs: ['The cell is the basic unit of life, and mitochondria make energy for the cell.'] },
+    ] }
+    expect(validateLineResults('organize', long, raw)[0].heading).toBe('Cells')
+  })
+
+  it('still rejects merged items that repeat the text', () => {
+    const raw = { items: [
+      { id: 'm0', paragraphs: ['So today we talk about cells. The cell is the basic unit of life, and mitochondria make energy for the cell.'] },
+      { id: 'm0', paragraphs: ['So today we talk about cells. The cell is the basic unit of life, and mitochondria make energy for the cell.'] },
+    ] }
+    const rejected: Rejection[] = []
+    expect(validateLineResults('format', long, raw, rejected)).toEqual([])
+    expect(rejected[0].reason).toMatch(/^ratio/)
+  })
+
+  it('tells format and cleanup to return each id once', () => {
+    expect(buildMessages('format', { lines })[0].content).toMatch(/same id twice/i)
+    expect(buildMessages('cleanup', { lines })[0].content).toMatch(/same id twice/i)
+  })
+})
+
+describe('eval fixes: notes must stay in the transcript language', () => {
+  const fr = "Bon alors aujourd'hui on va parler de la photosynthèse. C'est le processus par lequel les plantes transforment l'énergie lumineuse en énergie chimique, dans les chloroplastes. Il y a deux phases, la phase lumineuse et le cycle de Calvin."
+  const ja = 'えーでは今日は光合成の続きをやりますまず前回の復習ですが光合成は葉緑体の中で起こるんでしたねカルビン回路はストロマで起こります'
+  const notes = (summary: string, key_points: string[]) => ({ summary, key_points, terms: [] })
+
+  it('accepts notes written in the transcript language', () => {
+    expect(notesLanguageOk(fr, notes("La photosynthèse transforme l'énergie lumineuse en énergie chimique dans les chloroplastes.", ['Il y a deux phases : la phase lumineuse et le cycle de Calvin.']))).toBe(true)
+    expect(notesLanguageOk(ja, notes('光合成は葉緑体の中で起こる。', ['カルビン回路はストロマで起こる。']))).toBe(true)
+  })
+
+  it('rejects notes translated into English', () => {
+    expect(notesLanguageOk(fr, notes('Photosynthesis is how plants turn light energy into chemical energy in chloroplasts.', ['There are two phases: the light phase and the Calvin cycle.']))).toBe(false)
+    expect(notesLanguageOk(ja, notes('The lecturer reviewed photosynthesis, which happens in chloroplasts.', ['The Calvin cycle takes place in the stroma.']))).toBe(false)
+  })
+
+  it('does not judge notes too short to tell', () => {
+    expect(notesLanguageOk(fr, notes('Calvin.', []))).toBe(true)
+  })
+})
+
+describe('eval fixes: organize sections (several headings in one line)', () => {
+  const long = [{ id: 'm0', text: 'so today we talk about cells the cell is the basic unit of life and then energy mitochondria make energy for the cell' }]
+  const sections = [
+    { heading: 'Cells', paragraphs: ['So today we talk about cells. The cell is the basic unit of life.'] },
+    { heading: 'Energy', paragraphs: ['And then energy: mitochondria make energy for the cell.'] },
+  ]
+
+  it('asks organize to start a section with another item for the same id, in the flat shape', () => {
+    const system = buildMessages('organize', { lines })[0].content
+    expect(system).toMatch(/another item with the same id/i)
+    expect(system).not.toMatch(/same id twice/i)
+    expect(system).not.toContain('"sections"')
+  })
+
+  it('keeps every section heading and gives flat paragraphs for older clients', () => {
+    expect(validateLineResults('organize', long, { items: [{ id: 'm0', sections }] })).toEqual([{
+      id: 'm0',
+      heading: 'Cells',
+      paragraphs: [sections[0].paragraphs[0], sections[1].paragraphs[0]],
+      sections,
+    }])
+  })
+
+  it('drops a bad section heading but keeps its paragraphs', () => {
+    const bad = [sections[0], { heading: 'one two three four five six seven eight nine ten eleven', paragraphs: sections[1].paragraphs }]
+    const [result] = validateLineResults('organize', long, { items: [{ id: 'm0', sections: bad }] })
+    expect(result.sections).toEqual([sections[0], { paragraphs: sections[1].paragraphs }])
+  })
+
+  it('checks the length of all sections together', () => {
+    const short = [{ heading: 'Cells', paragraphs: ['Cells.'] }]
+    const rejected: Rejection[] = []
+    expect(validateLineResults('organize', long, { items: [{ id: 'm0', sections: short }] }, rejected)).toEqual([])
+    expect(rejected[0].reason).toMatch(/^ratio/)
+  })
+
+  it('joins sections of same-id items in order', () => {
+    const raw = { items: [{ id: 'm0', sections: [sections[0]] }, { id: 'm0', sections: [sections[1]] }] }
+    expect(validateLineResults('organize', long, raw)[0].sections).toEqual(sections)
+  })
+
+  it('treats same-id organize items in the old shape as sections, so no heading is lost', () => {
+    const raw = { items: sections.map(sec => ({ id: 'm0', heading: sec.heading, paragraphs: sec.paragraphs })) }
+    expect(validateLineResults('organize', long, raw)[0].sections).toEqual(sections)
+  })
+
+  it('ignores sections outside organize', () => {
+    expect(validateLineResults('format', long, { items: [{ id: 'm0', sections }] })).toEqual([])
   })
 })
