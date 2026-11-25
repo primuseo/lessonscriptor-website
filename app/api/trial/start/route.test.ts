@@ -1,14 +1,15 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest'
 
-const { sqlMock, rateLimitMock } = vi.hoisted(() => ({
+const { sqlMock, rateLimitMock, ip } = vi.hoisted(() => ({
   sqlMock: vi.fn(),
   rateLimitMock: vi.fn(),
+  ip: { current: '1.2.3.4', next: 0 },
 }))
 
 vi.mock('@/lib/db', () => ({ getDb: () => sqlMock }))
 vi.mock('@/lib/rate-limit', () => ({
   checkRateLimit: rateLimitMock,
-  getClientIp: () => '1.2.3.4',
+  getClientIp: () => ip.current,
 }))
 
 import { POST } from './route'
@@ -22,6 +23,8 @@ function req(body?: unknown) {
 }
 
 beforeEach(() => {
+  // A fresh network per test, so the per-network trial cap does not carry over.
+  ip.current = `10.9.0.${++ip.next}`
   sqlMock.mockReset().mockResolvedValue(undefined)
   rateLimitMock.mockReset().mockResolvedValue({ success: true, headers: {} })
 })
@@ -76,5 +79,21 @@ describe('POST /api/trial/start', () => {
     const res = await POST(req({ device_id: 'device-abc' }))
     expect(res.status).toBe(429)
     expect(sqlMock).not.toHaveBeenCalled()
+  })
+})
+
+describe('per-network trial cap (in memory; Upstash is not configured in production)', () => {
+  it('refuses the 11th trial from one network in a day, without touching the database', async () => {
+    for (let i = 0; i < 10; i++) expect((await POST(req({ device_id: `device-${i}` }))).status).toBe(200)
+    sqlMock.mockClear()
+    const res = await POST(req({ device_id: 'device-10' }))
+    expect(res.status).toBe(429)
+    expect((await res.json()).error).toMatch(/Too many trial requests/)
+    expect(sqlMock).not.toHaveBeenCalled()
+  })
+
+  it('does not cap requests whose network is unknown', async () => {
+    ip.current = 'unknown'
+    for (let i = 0; i < 12; i++) expect((await POST(req({ device_id: `u-${i}` }))).status).toBe(200)
   })
 })

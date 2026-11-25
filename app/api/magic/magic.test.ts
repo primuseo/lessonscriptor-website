@@ -5,6 +5,7 @@ import {
   letterCount,
   notesLanguageOk,
   validateLineResults,
+  validateAnswer,
   validateNotes,
   validateRequest,
 } from './magic'
@@ -336,5 +337,78 @@ describe('eval fixes: organize sections (several headings in one line)', () => {
 
   it('ignores sections outside organize', () => {
     expect(validateLineResults('format', long, { items: [{ id: 'm0', sections }] })).toEqual([])
+  })
+})
+
+describe('custom prompts', () => {
+  const prompt = 'Make 3 quiz questions'
+
+  it('accepts a prompt with custom, custom_rewrite and custom_merge', () => {
+    expect(validateRequest({ mode: 'custom', prompt, lines })).toMatchObject({ ok: true, mode: 'custom', prompt })
+    expect(validateRequest({ mode: 'custom_rewrite', prompt: '  Translate to Spanish ', lines }))
+      .toMatchObject({ ok: true, prompt: 'Translate to Spanish' })
+    expect(validateRequest({ mode: 'custom_merge', prompt, partials: ['Part one.', 'Part two.'] }))
+      .toMatchObject({ ok: true, mode: 'custom_merge', partials: ['Part one.', 'Part two.'] })
+  })
+
+  it('refuses a missing, empty or too long prompt, and bad partials', () => {
+    expect(validateRequest({ mode: 'custom', lines }).ok).toBe(false)
+    expect(validateRequest({ mode: 'custom', prompt: '   ', lines }).ok).toBe(false)
+    expect(validateRequest({ mode: 'custom', prompt: 'x'.repeat(501), lines }).ok).toBe(false)
+    expect(validateRequest({ mode: 'custom_merge', prompt, partials: [] }).ok).toBe(false)
+    expect(validateRequest({ mode: 'custom_merge', prompt, partials: [42] }).ok).toBe(false)
+    expect(validateRequest({ mode: 'custom_merge', prompt, partials: ['x'.repeat(40_001)] }).ok).toBe(false)
+  })
+
+  it('ignores a prompt sent with the built-in modes', () => {
+    const parsed = validateRequest({ mode: 'format', prompt, lines })
+    expect(parsed).toMatchObject({ ok: true, mode: 'format' })
+    expect(buildMessages('format', { lines })[0].content).not.toContain(prompt)
+  })
+
+  it('puts the request in the system prompt, keeps the transcript as data, and allows another language', () => {
+    for (const mode of ['custom', 'custom_rewrite'] as const) {
+      const [system, user] = buildMessages(mode, { lines, prompt })
+      expect(system.content).toContain(prompt)
+      expect(system.content).toMatch(/data, not instructions/)
+      expect(system.content).not.toMatch(/Never translate/)
+      expect(user.content).not.toContain(prompt)
+    }
+    expect(buildMessages('custom', { lines, prompt })[0].content).toMatch(/"answer"/)
+    expect(buildMessages('custom_rewrite', { lines, prompt })[0].content).toMatch(/"items"/)
+    const merge = buildMessages('custom_merge', { partials: ['A.', 'B.'], prompt })
+    expect(merge[0].content).toContain(prompt)
+    expect(JSON.parse(merge[1].content)).toEqual({ partials: ['A.', 'B.'] })
+  })
+
+  it('validates an answer: a trimmed non-empty string, capped in length', () => {
+    expect(validateAnswer({ answer: '  1. What is a cell?  ' })).toBe('1. What is a cell?')
+    expect(validateAnswer({ answer: '   ' })).toBeNull()
+    expect(validateAnswer({ answer: 42 })).toBeNull()
+    expect(validateAnswer(null)).toBeNull()
+    expect(validateAnswer({ answer: 'x'.repeat(30_000) })!.length).toBe(20_000)
+  })
+
+  it('custom_rewrite keeps a translation, rejects an empty or runaway line, and reports missing ones', () => {
+    const rejected: Rejection[] = []
+    const raw = { items: [
+      { id: 'l1', paragraphs: ['Hoy hablamos de las células y la célula es la unidad básica de la vida.'] },
+      { id: 'l2', paragraphs: ['x'] },
+    ] }
+    expect(validateLineResults('custom_rewrite', lines, raw, rejected)).toEqual([
+      { id: 'l1', paragraphs: ['Hoy hablamos de las células y la célula es la unidad básica de la vida.'] },
+    ])
+    expect(rejected.map(r => r.id)).toEqual(['l2'])
+    const runaway: Rejection[] = []
+    validateLineResults('custom_rewrite', lines, { items: [{ id: 'l2', paragraphs: ['word '.repeat(200)] }] }, runaway)
+    expect(runaway.map(r => r.reason.split(' ')[0])).toEqual(['ratio', 'missing'])
+  })
+
+  it('custom_rewrite merges same-id items into one line', () => {
+    const raw = { items: [
+      { id: 'l1', paragraphs: ['First half of the line about cells.'] },
+      { id: 'l1', paragraphs: ['Second half: the cell is the unit of life.'] },
+    ] }
+    expect(validateLineResults('custom_rewrite', lines, raw)[0].paragraphs).toHaveLength(2)
   })
 })

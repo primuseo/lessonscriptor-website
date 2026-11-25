@@ -3,8 +3,15 @@ import crypto from 'crypto';
 import { getDb } from '@/lib/db';
 import { handlePreflight, jsonResponse } from '@/lib/cors';
 import { checkRateLimit, getClientIp } from '@/lib/rate-limit';
+import { dailyCounter } from '@/lib/daily-counter';
 
 const TRIAL_SECONDS = 1800; // 30 minutes
+
+// New trials per network per UTC day. checkRateLimit below is a no-op in
+// production (no Upstash), so this is the limit that applies. Not 3: a campus
+// can reach us from a single IP, and one lecture hall should not lock out the next.
+const TRIALS_PER_NETWORK = 10;
+const trialsByNetwork = dailyCounter(TRIALS_PER_NETWORK);
 
 export async function OPTIONS(request: NextRequest) {
   return handlePreflight(request);
@@ -13,7 +20,7 @@ export async function OPTIONS(request: NextRequest) {
 export async function POST(request: NextRequest) {
   const ip = getClientIp(request);
   const rl = await checkRateLimit('trial', { requests: 3, window: '24 h' }, ip);
-  if (!rl.success) {
+  if (!rl.success || (ip !== 'unknown' && !trialsByNetwork.take(ip))) {
     return jsonResponse(
       { error: 'Too many trial requests from this network. Please buy a credit pack to continue.' },
       429,

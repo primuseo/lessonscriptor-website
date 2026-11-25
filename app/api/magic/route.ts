@@ -1,14 +1,17 @@
 import { NextRequest } from 'next/server';
 import OpenAI from 'openai';
-import { getDb } from '@/lib/db';
 import { requireAuth, isAuthError } from '@/lib/auth';
 import { handlePreflight, jsonResponse } from '@/lib/cors';
 import { checkRateLimit, getClientIp } from '@/lib/rate-limit';
 import { takeDailySlot } from './daily-cap';
-import { buildMessages, notesLanguageOk, outputTokenBudget, validateLineResults, validateNotes, validateRequest, type Notes, type Rejection } from './magic';
+import { getMagicAccess, takeTrialSlots, type MagicAccess } from './access';
+import { costOf, magicSpend } from './spend';
+import { buildMessages, notesLanguageOk, outputTokenBudget, validateAnswer, validateLineResults, validateNotes, validateRequest, type Notes, type Rejection } from './magic';
 
-// "Magic" transcript tools for the extension (Format, Clean up, Organize, Notes).
-// Payers only, no hours deducted. Transcript text is never logged.
+// "Magic" transcript tools for the extension (Format, Clean up, Organize, Notes,
+// and the user's own custom prompt). Payers, and trials for 7 days with tighter
+// caps (see access.ts). No hours deducted. Transcript
+// text and custom prompts are never logged.
 
 export const maxDuration = 60;
 
@@ -32,16 +35,6 @@ export async function OPTIONS(request: NextRequest) {
   return handlePreflight(request);
 }
 
-async function isPayer(email: string): Promise<boolean> {
-  const sql = getDb();
-  const rows = await sql`
-    SELECT is_unlimited,
-           EXISTS (SELECT 1 FROM credit_transactions WHERE user_email = ${email} AND type = 'purchase') AS paid
-    FROM users WHERE email = ${email}
-  `;
-  return rows.length > 0 && (rows[0].is_unlimited === true || rows[0].paid === true);
-}
-
 // Cloudflare drops the connection at 100 s; keep the whole chain well under it.
 const CHAIN_BUDGET_MS = 50_000;
 // Only "this model is unavailable to us" and rate limits move on to the next
@@ -56,6 +49,7 @@ const isGptOss = (model: string) => model.startsWith('openai/gpt-oss');
 async function complete(
   messages: ReturnType<typeof buildMessages>,
   maxTokens: number,
+  email: string,
   { budgetMs = CHAIN_BUDGET_MS, skip }: { budgetMs?: number; skip?: string } = {}
 ): Promise<{ raw: unknown; model: string }> {
   const deadline = Date.now() + budgetMs;
@@ -72,6 +66,10 @@ async function complete(
         max_tokens: maxTokens + REASONING_HEADROOM,
         ...(isGptOss(model) ? { reasoning_effort: 'low' as const } : {}),
       }, { timeout: remaining });
+      // Every answer is billed, including cut-off and invalid ones.
+      if (magicSpend.record(email, costOf(model, res.usage))) {
+        console.error('[Magic] Daily service spending cap reached: Magic is paused until 00:00 UTC');
+      }
       const choice = res.choices[0];
       if (choice?.finish_reason === 'length') {
         console.warn(`[Magic] ${model} hit max_tokens=${maxTokens + REASONING_HEADROOM} (used ${res.usage?.completion_tokens ?? '?'})`);
@@ -109,16 +107,33 @@ export async function POST(request: NextRequest) {
   const parsed = validateRequest(body);
   if (!parsed.ok) return jsonResponse({ error: parsed.error }, 400, request);
 
+  let access: MagicAccess;
   try {
-    if (!(await isPayer(email))) {
-      return jsonResponse({ error: 'Magic tools are available after your first purchase.', code: 'upgrade_required' }, 402, request);
-    }
+    access = await getMagicAccess(email);
   } catch (err) {
-    console.error('[Magic] Payer check failed:', err);
+    console.error('[Magic] Access check failed:', err);
     return jsonResponse({ error: 'Internal server error' }, 500, request);
   }
-
-  if (!takeDailySlot(email)) {
+  // Spending caps come before the request caps, so a refused request does not
+  // use up one of the account's daily requests.
+  const spend = magicSpend.check(email);
+  if (spend === 'total') {
+    return jsonResponse({ error: 'Magic is paused until tomorrow. Please try again later.', code: 'paused' }, 429, request);
+  }
+  if (spend === 'account' && access.tier !== 'locked') {
+    return jsonResponse({ error: 'Daily Magic limit reached. Try again tomorrow.', code: 'daily_limit' }, 429, request);
+  }
+  if (access.tier === 'locked') {
+    return jsonResponse({ error: 'Magic tools are available after your first purchase.', code: 'upgrade_required' }, 402, request);
+  }
+  if (access.tier === 'trial') {
+    if (!access.transcribed) {
+      return jsonResponse({ error: 'Transcribe a video first, then Magic can work on it.', code: 'transcribe_first' }, 403, request);
+    }
+    if (!takeTrialSlots(email, ip)) {
+      return jsonResponse({ error: 'Daily trial Magic limit reached. Buy hours for more.', code: 'trial_limit' }, 429, request);
+    }
+  } else if (!takeDailySlot(email)) {
     return jsonResponse({ error: 'Daily Magic limit reached. Try again tomorrow.', code: 'daily_limit' }, 429, request);
   }
   if (!groqClient) {
@@ -127,19 +142,44 @@ export async function POST(request: NextRequest) {
 
   const messages = buildMessages(
     parsed.mode,
-    parsed.mode === 'notes_merge' ? { partials: parsed.partials } : { lines: parsed.lines },
+    parsed.mode === 'notes_merge' || parsed.mode === 'custom_merge'
+      ? { partials: parsed.partials, prompt: parsed.prompt }
+      : { lines: parsed.lines, prompt: parsed.prompt },
     parsed.language
   );
   const inputChars = messages[1].content.length;
   const started = Date.now();
+  // A custom request can ask for more than the input (a translation into
+  // another script, 30 quiz questions on a short part), so allow it more room.
+  const baseBudget = outputTokenBudget(messages[1].content);
+  const maxTokens = parsed.prompt ? Math.min(8000, Math.max(2000, Math.ceil(baseBudget * 1.5))) : baseBudget;
+  const promptInfo = `${parsed.prompt ? ` prompt_chars=${parsed.prompt.length}` : ''}${access.tier === 'trial' ? ' trial=1' : ''}`;
 
   // 500, not 502: Cloudflare replaces 502 bodies with its own HTML page.
   let raw: unknown;
   let model: string;
   try {
-    ({ raw, model } = await complete(messages, outputTokenBudget(messages[1].content)));
+    ({ raw, model } = await complete(messages, maxTokens, email));
   } catch {
     return jsonResponse({ error: 'Magic is temporarily unavailable. Please try again.', code: 'upstream' }, 500, request);
+  }
+
+  if (parsed.mode === 'custom' || parsed.mode === 'custom_merge') {
+    let answer = validateAnswer(raw);
+    let retried = false;
+    const left = CHAIN_BUDGET_MS - (Date.now() - started);
+    if (!answer && left > 10_000) {
+      retried = true;
+      try {
+        ({ raw, model } = await complete(messages, maxTokens, email, { budgetMs: left, skip: model }));
+        answer = validateAnswer(raw);
+      } catch {
+        // Keep the first failure.
+      }
+    }
+    console.log(`[Magic] ${parsed.mode} model=${model} chars=${inputChars}${promptInfo} ok=${!!answer}${retried ? ' retried=1' : ''} ms=${Date.now() - started}`);
+    if (!answer) return jsonResponse({ error: 'Could not answer. Please try again.', code: 'invalid_output' }, 500, request);
+    return jsonResponse({ answer }, 200, request);
   }
 
   if (parsed.mode === 'notes' || parsed.mode === 'notes_merge') {
@@ -159,7 +199,7 @@ export async function POST(request: NextRequest) {
     if (!notes && left > 10_000) {
       retried = true;
       try {
-        ({ raw, model } = await complete(messages, outputTokenBudget(messages[1].content), { budgetMs: left, skip: model }));
+        ({ raw, model } = await complete(messages, maxTokens, email, { budgetMs: left, skip: model }));
         notes = accept(raw);
       } catch {
         // Keep the first failure; the client falls back as before.
@@ -173,6 +213,6 @@ export async function POST(request: NextRequest) {
   const rejected: Rejection[] = [];
   const items = validateLineResults(parsed.mode, parsed.lines, raw, rejected);
   const reasons = rejected.map(r => r.reason.split(' ')[0]).join(',');
-  console.log(`[Magic] ${parsed.mode} model=${model} lines=${parsed.lines.length} applied=${items.length} chars=${inputChars} ms=${Date.now() - started}${reasons ? ` rejected=${reasons}` : ''}`);
+  console.log(`[Magic] ${parsed.mode} model=${model} lines=${parsed.lines.length} applied=${items.length} chars=${inputChars}${promptInfo} ms=${Date.now() - started}${reasons ? ` rejected=${reasons}` : ''}`);
   return jsonResponse({ items, rejected }, 200, request);
 }

@@ -62,8 +62,12 @@ export async function checkRateLimit(
   };
 }
 
+// Cloudflare sets CF-Connecting-IP itself. X-Forwarded-For starts with
+// whatever the client sent (Cloudflare appends to it), so it is only a
+// fallback for requests that do not come through Cloudflare.
 export function getClientIp(request: Request): string {
   return (
+    request.headers.get('cf-connecting-ip')?.trim() ||
     request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ||
     request.headers.get('x-real-ip') ||
     'unknown'
