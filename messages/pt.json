@@ -1017,6 +1017,7 @@
     "whatWeCollectBody1": "Sem conta e sem cadastro. O modo gratuito funciona sem nos fornecer nenhum dado pessoal. Só guardamos dados sobre você no nosso servidor se você comprar créditos, iniciar o teste gratuito ou nos enviar feedback, como descrito abaixo.",
     "whatWeCollectMic": "Modo Microfone (gratuito): a transcrição usa o reconhecimento de fala integrado ao seu navegador (a API Web Speech). No Google Chrome esse serviço é fornecido pelo Google, então o áudio captado pelo seu microfone é enviado ao serviço de fala do Google para ser convertido em texto, conforme a política de privacidade do Google. Nenhum áudio é enviado ou armazenado nos servidores do LessonScriptor. As transcrições ficam apenas no armazenamento local do seu navegador, e não temos acesso a elas.",
     "whatWeCollectTab": "Modo Áudio da aba (modo IA): o áudio da aba é enviado em pequenos trechos, pelo servidor do LessonScriptor, ao Groq (api.groq.com) para transcrição com um modelo Whisper. Se o Groq estiver temporariamente indisponível, o trecho é enviado à OpenAI (api.openai.com). Nosso servidor repassa o áudio e o texto resultante sem armazenar nenhum dos dois. Se a pré-visualização ao vivo estiver ativada (ela vem ativada por padrão), o mesmo áudio também é enviado ao serviço de reconhecimento de fala do navegador (Google, no Chrome) para mostrar um rascunho instantâneo. As transcrições são salvas apenas no seu navegador.",
+    "whatWeCollectMagic": "Mágica (modos IA, para quem compra e durante o teste gratuito): quando você usa uma ferramenta Mágica, o texto da transcrição em que ela é usada e qualquer instrução personalizada que você escrever passam pelo servidor da LessonScriptor até a Groq (api.groq.com), onde um modelo de linguagem de IA formata, limpa, organiza ou resume o texto, ou executa a sua instrução. Nosso servidor não guarda o texto nem a sua instrução; ele registra apenas números, como quantas linhas foram alteradas. O resultado volta para o seu navegador e é salvo só lá.",
     "whatWeCollectNoTracking": "Não usamos ferramentas de análise nem de publicidade, não rastreamos sua navegação e nosso site não usa cookies. A Cloudflare, que protege o site, pode definir um cookie de segurança se precisar verificar que você não é um robô. Não vendemos dados.",
     "localStorage": "Armazenamento local",
     "localStorageBody": "Suas transcrições e as configurações da extensão ficam salvas apenas no seu navegador. O LessonScriptor não guarda nenhuma cópia nos seus servidores; se você limpar os dados do navegador ou desinstalar a extensão, elas são apagadas e não conseguimos recuperá-las.",
@@ -1024,7 +1025,7 @@
     "paymentsBody1": "Os créditos de Áudio de Aba são adquiridos através da Stripe, um processador de pagamentos terceiro. A Stripe trata os seus dados de pagamento — o número do seu cartão e a morada de faturação são processados inteiramente pela Stripe e nunca chegam aos servidores do LessonScriptor.",
     "paymentsBody2": "Ao efetuar a compra, o LessonScriptor gera uma chave de licença associada ao endereço de e-mail fornecido no checkout, para que possamos aplicar os seus créditos e ajudá-lo caso contacte o suporte. Consulte a política de privacidade da Stripe para mais detalhes sobre como tratam os seus dados de pagamento.",
     "thirdParty": "Serviços de terceiros",
-    "thirdPartyGroq": "Processadores de voz: a Groq (api.groq.com) transcreve o áudio do modo IA com um modelo Whisper. Nossa conta na Groq está configurada para retenção zero de dados, então a Groq não guarda o áudio nem o texto. Se a Groq estiver temporariamente indisponível, o trecho de áudio é enviado à OpenAI (api.openai.com); a OpenAI não usa dados da API para treinar seus modelos, mas pode manter registros de monitoramento de abuso por até 30 dias. O modo gratuito e a prévia ao vivo do modo IA usam o reconhecimento de voz integrado ao navegador, que no Chrome é um serviço do Google. Consulte as políticas de privacidade da Groq, da OpenAI e do Google:",
+    "thirdPartyGroq": "Processadores de voz e de IA: a Groq (api.groq.com) transcreve o áudio do modo IA com um modelo Whisper e executa os modelos de linguagem de IA da Mágica. Nossa conta na Groq está configurada para retenção zero de dados, então a Groq não guarda o áudio, o texto nem as suas instruções. Se a Groq estiver temporariamente indisponível, o trecho de áudio é enviado à OpenAI (api.openai.com); a OpenAI não usa dados da API para treinar seus modelos, mas pode manter registros de monitoramento de abuso por até 30 dias. O modo gratuito e a prévia ao vivo do modo IA usam o reconhecimento de voz integrado ao navegador, que no Chrome é um serviço do Google. Consulte as políticas de privacidade da Groq, da OpenAI e do Google:",
     "thirdPartyStripe": "Stripe: trata todos os pagamentos de créditos de Áudio de Aba. Ver a secção Pagamentos acima.",
     "thirdPartyGSC": "Google Search Console: usamos o Google Search Console para monitorizar o desempenho de pesquisa agregado do nosso site (lessonscriptor.com). Limita-se a métricas não identificáveis pessoalmente e não rastreia utilizadores individuais.",
     "thirdPartyNoShare": "Não vendemos seus dados nem os compartilhamos com ninguém além dos fornecedores listados acima, que só os processam para prestar o serviço deles.",
@@ -1045,7 +1046,7 @@
     "englishNote": "Esta Política de Privacidade está traduzida para vários idiomas. Se uma tradução divergir da versão em inglês, prevalece a versão em inglês.",
     "whatWeCollectPurchase": "Se você comprar créditos: o e-mail informado no checkout da Stripe, sua chave de licença, seu saldo de créditos, um registro de compras e de uso de créditos (data e número de segundos, nunca o áudio nem o texto), quando você usou o modo IA pela última vez e se você cancelou a inscrição nos nossos e-mails.",
     "whatWeCollectTrial": "Se você iniciar o teste gratuito: um ID de teste aleatório, um ID de dispositivo aleatório criado pela extensão (para permitir um teste por dispositivo) e os mesmos dados de créditos. Nenhum e-mail é coletado.",
-    "whatWeCollectFeedback": "Se você enviar feedback pela extensão: sua mensagem, a versão e o idioma da extensão, e seu e-mail, se você optar por incluí-lo. As mensagens enviadas pelo formulário de contato chegam até nós por e-mail e não são salvas no nosso banco de dados.",
+    "whatWeCollectFeedback": "Se você enviar feedback pela extensão: sua mensagem, a versão e o idioma da extensão, e seu e-mail, se você optar por incluí-lo. O feedback sobre a Mágica inclui também a sua avaliação 👍 ou 👎 e quantas vezes você usou cada ferramenta Mágica, nunca a sua transcrição; o e-mail da sua conta só é anexado se você marcar “Vocês podem me mandar um e-mail sobre isso”. As mensagens enviadas pelo formulário de contato chegam até nós por e-mail e não são salvas no nosso banco de dados.",
     "thirdPartyResend": "Envia os e-mails de licença e de boas-vindas aos compradores e nos entrega as mensagens do formulário de contato.",
     "thirdPartyHosting": "O site e o banco de dados rodam no nosso próprio servidor. O tráfego passa pela Cloudflare, que processa dados técnicos como endereços IP para entregar e proteger o site. Nossa API limita o número de solicitações por endereço IP usando contadores temporários armazenados na Upstash."
   },
@@ -1434,6 +1435,17 @@
     "subtitle": "Um registo contínuo das mudanças na extensão do Chrome do LessonScriptor.",
     "earlierNote": "As atualizações anteriores focaram-se na precisão da transcrição, infraestrutura de contas, e melhorias de fiabilidade nos bastidores.",
     "releases": [
+      {
+        "version": "1.2.0",
+        "date": "28 de novembro de 2026",
+        "headline": "Mágica: organize, estruture e resuma sua transcrição com um clique",
+        "bullets": [
+          "Novo botão Mágica (beta) nos modos IA. Formatar transforma a transcrição em parágrafos limpos, Limpar remove os “é…”, repetições e frases interrompidas, e Organizar adiciona títulos por tema. As palavras de quem fala continuam as mesmas.",
+          "Anotações escreve um resumo curto, os pontos principais e os termos importantes, a partir do que o professor realmente disse.",
+          "Prompt personalizado: peça o que quiser, como um quiz, flashcards ou uma tradução. Adicione a resposta acima da transcrição ou reescreva a própria transcrição.",
+          "Dá sempre para desfazer, mesmo depois de recarregar. A Mágica está incluída quando você compra horas e durante o teste gratuito. É uma versão beta: conte como está funcionando em “Enviar feedback”, no menu Mágica."
+        ]
+      },
       {
         "version": "1.1.5",
         "date": "22 de outubro de 2026",

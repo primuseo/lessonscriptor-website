@@ -1005,6 +1005,7 @@
     "whatWeCollectBody1": "There is no account and no sign-up. Free mode works without giving us any personal data. We only hold data about you on our server if you buy credits, start the free trial or send us feedback, as described below.",
     "whatWeCollectMic": "Microphone Mode (free): transcription uses your browser's built-in speech recognition (the Web Speech API). In Google Chrome this is provided by Google, so the audio your microphone picks up is sent to Google's speech service to be converted into text, under Google's privacy policy. No audio is sent to or stored on LessonScriptor's servers. Transcripts are stored only in your browser's local storage, and we have no access to them.",
     "whatWeCollectTab": "Tab Audio Mode (AI mode): audio from the browser tab is sent in short chunks through LessonScriptor's server to Groq (api.groq.com) for transcription with a Whisper model. If Groq is temporarily unavailable, the chunk is sent to OpenAI (api.openai.com) instead. Our server relays the audio and the resulting text but does not store either. If the live preview is on (it is by default), the same tab audio is also sent to your browser's speech recognition service (Google, in Chrome) to show instant draft text. Transcripts are saved in your browser only.",
+    "whatWeCollectMagic": "Magic (AI modes, for buyers and during the free trial): when you use a Magic tool, the transcript text you run it on, and any custom prompt you write, are sent through LessonScriptor's server to Groq (api.groq.com), where an AI language model formats, cleans up, organizes or summarizes it, or carries out your prompt. Our server does not store the text or your prompt; it only logs counts, such as how many lines were changed. The result comes back to your browser and is saved there only.",
     "whatWeCollectNoTracking": "We do not use analytics or advertising tools, we do not track your browsing, and our website sets no cookies. Cloudflare, which protects the site, may set a security cookie if it needs to check that you are not a bot. We do not sell data.",
     "localStorage": "Local Storage",
     "localStorageBody": "Your transcripts and extension settings are stored only in your browser. LessonScriptor keeps no copy of your transcripts or settings on its servers, so if you clear your browser data or uninstall the extension, they are deleted and we cannot recover them.",
@@ -1012,7 +1013,7 @@
     "paymentsBody1": "Tab Audio credits are purchased through Stripe, a third-party payment processor. Stripe handles your payment details — your card number and billing address are processed entirely by Stripe and never reach LessonScriptor's servers.",
     "paymentsBody2": "Upon purchase, LessonScriptor generates a license key linked to the email address you provide at checkout, so we can apply your credits and help you if you contact support. Please review Stripe's privacy policy for details on how they handle your payment data.",
     "thirdParty": "Third-Party Services",
-    "thirdPartyGroq": "Speech processors: Groq (api.groq.com) transcribes AI-mode audio with a Whisper model. Our Groq account is set to zero data retention, so Groq does not keep the audio or the text. If Groq is temporarily unavailable, the audio chunk is sent to OpenAI (api.openai.com) instead; OpenAI does not use API data to train its models but may keep abuse-monitoring logs for up to 30 days. Free mode and the AI-mode live preview use your browser's built-in speech recognition, which in Chrome is a Google service. Please review the privacy policies of Groq, OpenAI and Google for details:",
+    "thirdPartyGroq": "Speech and AI processors: Groq (api.groq.com) transcribes AI-mode audio with a Whisper model and runs the AI language models behind Magic. Our Groq account is set to zero data retention, so Groq does not keep the audio, the text or your prompts. If Groq is temporarily unavailable, the audio chunk is sent to OpenAI (api.openai.com) instead; OpenAI does not use API data to train its models but may keep abuse-monitoring logs for up to 30 days. Free mode and the AI-mode live preview use your browser's built-in speech recognition, which in Chrome is a Google service. Please review the privacy policies of Groq, OpenAI and Google for details:",
     "thirdPartyStripe": "Stripe: Handles all payment processing for Tab Audio credit purchases. See the Payments section above.",
     "thirdPartyGSC": "Google Search Console: We use Google Search Console to monitor aggregate search performance of our website (lessonscriptor.com). This is limited to non-personally-identifiable search metrics and does not track individual users.",
     "thirdPartyNoShare": "We do not sell your data, and we share it with no one other than the providers listed above, which process it only to provide their service.",
@@ -1033,7 +1034,7 @@
     "englishNote": "This Privacy Policy is translated into several languages. If a translation differs from the English version, the English version prevails.",
     "whatWeCollectPurchase": "If you buy credits: the email address you enter at Stripe checkout, your license key, your credit balance, a log of purchases and credit usage (date and number of seconds, never the audio or the text), when you last used AI mode, and whether you unsubscribed from our emails.",
     "whatWeCollectTrial": "If you start the free trial: a random trial ID, a random device ID created by the extension (so each device gets one trial), and the same credit data. No email address is collected.",
-    "whatWeCollectFeedback": "If you send feedback from the extension: your message, the extension version and language, and your email address if you choose to add it. Messages sent through our contact form are delivered to our inbox by email and are not stored in our database.",
+    "whatWeCollectFeedback": "If you send feedback from the extension: your message, the extension version and language, and your email address if you choose to add it. Magic feedback also includes your 👍 or 👎 rating and how many times you used each Magic tool, never your transcript; your account email is attached only if you tick “You can email me about this”. Messages sent through our contact form are delivered to our inbox by email and are not stored in our database.",
     "thirdPartyResend": "Sends license and welcome emails to buyers and delivers contact-form messages to us.",
     "thirdPartyHosting": "The website and database run on our own server. Traffic passes through Cloudflare, which processes technical data such as IP addresses to deliver and protect the site. Our API limits how many requests each IP address can make, using short-lived counters stored with Upstash."
   },
@@ -1323,6 +1324,17 @@
     "subtitle": "A running log of what's changed in the LessonScriptor Chrome extension.",
     "earlierNote": "Earlier updates focused on core transcription accuracy, account infrastructure, and behind-the-scenes reliability improvements.",
     "releases": [
+      {
+        "version": "1.2.0",
+        "date": "November 28, 2026",
+        "headline": "Magic: tidy, organize and summarize your transcript in one click",
+        "bullets": [
+          "New Magic button (beta) in AI modes. Format turns your transcript into clean paragraphs, Clean up removes ums, repeats and false starts, and Organize adds topic headings. The speaker's words stay the same.",
+          "Notes writes a short summary, the key points and the key terms, all from what the lecturer actually said.",
+          "Custom prompt: ask for anything, like a quiz, flashcards or a translation. Add the answer above your transcript, or rewrite the transcript itself.",
+          "Undo is always there, even after you reload. Magic is included when you buy hours and during the free trial. It's a beta, so tell us how it works with “Send feedback” in the Magic menu."
+        ]
+      },
       {
         "version": "1.1.5",
         "date": "October 22, 2026",

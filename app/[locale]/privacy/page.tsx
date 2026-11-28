@@ -32,7 +32,7 @@ export default async function PrivacyPage({ params: { locale } }: { params: { lo
           {t('h1')}
         </h1>
         <p className="text-foreground/60 italic">
-          {t('lastUpdated')}: October 29, 2026
+          {t('lastUpdated')}: November 28, 2026
         </p>
       </header>
 
@@ -50,6 +50,7 @@ export default async function PrivacyPage({ params: { locale } }: { params: { lo
           <p><strong>{t('whatWeCollectBody1')}</strong></p>
           <p>{t('whatWeCollectMic')}</p>
           <p>{t('whatWeCollectTab')}</p>
+          <p>{t('whatWeCollectMagic')}</p>
           <p>{t('whatWeCollectPurchase')}</p>
           <p>{t('whatWeCollectTrial')}</p>
           <p>{t('whatWeCollectFeedback')}</p>
