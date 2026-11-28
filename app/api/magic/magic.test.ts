@@ -1,6 +1,8 @@
 import { describe, it, expect } from 'vitest'
 import {
   type Rejection,
+  asksTranslation,
+  copiedSource,
   buildMessages,
   letterCount,
   notesLanguageOk,
@@ -410,5 +412,27 @@ describe('custom prompts', () => {
       { id: 'l1', paragraphs: ['Second half: the cell is the unit of life.'] },
     ] }
     expect(validateLineResults('custom_rewrite', lines, raw)[0].paragraphs).toHaveLength(2)
+  })
+})
+
+describe('translation requests', () => {
+  const en = "has no chance in actually doing this because they don't even know the math behind how to accomplish their goals, right? And so that's what we're gonna break down today."
+  it('recognises translation requests in several languages', () => {
+    for (const p of ['translate to french', 'Traduis en français', 'Übersetze ins Deutsche', 'traducir al español', '翻译成中文', 'अनुवाद करें']) {
+      expect(asksTranslation(p)).toBe(true)
+    }
+    expect(asksTranslation('make a quiz')).toBe(false)
+    expect(asksTranslation(undefined)).toBe(false)
+  })
+  it('flags an untranslated copy, accepts a real translation', () => {
+    expect(copiedSource(en, `## Traduction en français\n\n${en}`)).toBe(true)
+    expect(copiedSource(en, "Il n'a aucune chance de réellement faire cela parce qu'ils ne connaissent même pas les mathématiques nécessaires pour atteindre leurs objectifs, n'est-ce pas ? C'est ce que nous allons détailler aujourd'hui.")).toBe(false)
+  })
+  it('rejects untranslated lines in a translating rewrite', () => {
+    const rejected: Rejection[] = []
+    const raw = { items: [{ id: 'a', paragraphs: [en] }] }
+    expect(validateLineResults('custom_rewrite', [{ id: 'a', text: en }], raw, rejected, true)).toEqual([])
+    expect(rejected).toEqual([{ id: 'a', reason: 'untranslated' }])
+    expect(validateLineResults('custom_rewrite', [{ id: 'a', text: en }], raw, [], false)).toHaveLength(1)
   })
 })

@@ -6,7 +6,7 @@ import { checkRateLimit, getClientIp } from '@/lib/rate-limit';
 import { takeDailySlot } from './daily-cap';
 import { getMagicAccess, takeTrialSlots, type MagicAccess } from './access';
 import { costOf, magicSpend } from './spend';
-import { buildMessages, notesLanguageOk, outputTokenBudget, validateAnswer, validateLineResults, validateNotes, validateRequest, type Notes, type Rejection } from './magic';
+import { buildMessages, notesLanguageOk, outputTokenBudget, validateAnswer, validateLineResults, asksTranslation, copiedSource, validateNotes, validateRequest, type Notes, type Rejection } from './magic';
 
 // "Magic" transcript tools for the extension (Format, Clean up, Organize, Notes,
 // and the user's own custom prompt). Payers, and trials for 7 days with tighter
@@ -165,14 +165,22 @@ export async function POST(request: NextRequest) {
   }
 
   if (parsed.mode === 'custom' || parsed.mode === 'custom_merge') {
-    let answer = validateAnswer(raw);
+    // Merging combines answers that are already translated, so only the first
+    // pass is compared with the transcript.
+    const source = parsed.mode === 'custom' ? parsed.lines.map(l => l.text).join(' ') : '';
+    const translate = parsed.mode === 'custom' && asksTranslation(parsed.prompt);
+    const accept = (out: unknown): string | null => {
+      const a = validateAnswer(out);
+      return a && !(translate && copiedSource(source, a)) ? a : null;
+    };
+    let answer = accept(raw);
     let retried = false;
     const left = CHAIN_BUDGET_MS - (Date.now() - started);
     if (!answer && left > 10_000) {
       retried = true;
       try {
         ({ raw, model } = await complete(messages, maxTokens, email, { budgetMs: left, skip: model }));
-        answer = validateAnswer(raw);
+        answer = accept(raw);
       } catch {
         // Keep the first failure.
       }
@@ -211,7 +219,7 @@ export async function POST(request: NextRequest) {
   }
 
   const rejected: Rejection[] = [];
-  const items = validateLineResults(parsed.mode, parsed.lines, raw, rejected);
+  const items = validateLineResults(parsed.mode, parsed.lines, raw, rejected, parsed.mode === 'custom_rewrite' && asksTranslation(parsed.prompt));
   const reasons = rejected.map(r => r.reason.split(' ')[0]).join(',');
   console.log(`[Magic] ${parsed.mode} model=${model} lines=${parsed.lines.length} applied=${items.length} chars=${inputChars}${promptInfo} ms=${Date.now() - started}${reasons ? ` rejected=${reasons}` : ''}`);
   return jsonResponse({ items, rejected }, 200, request);
