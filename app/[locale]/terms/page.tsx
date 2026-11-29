@@ -1,6 +1,7 @@
 'use client'
 import { useTranslations } from 'next-intl'
 import { useParams } from 'next/navigation'
+import { TERMS_UPDATED, legalDate } from '@/lib/legal-dates'
 
 export default function TermsPage() {
   const t = useTranslations('terms')
@@ -18,7 +19,7 @@ export default function TermsPage() {
           {t('h1')}
         </h1>
         <p className="text-foreground/60 italic">
-          {t('lastUpdated')}: April 27, 2026
+          {t('lastUpdated')}: {legalDate(TERMS_UPDATED)}
         </p>
       </header>
 

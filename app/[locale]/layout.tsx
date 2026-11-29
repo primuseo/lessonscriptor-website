@@ -37,18 +37,8 @@ export async function generateMetadata({ params: { locale } }: { params: { local
       google: 'NWAu36gT5TsT2EkB4qbgsD2KaghAslDeD0Gh1AP9X8c',
     },
     robots: { index: true, follow: true },
-    alternates: {
-      canonical: 'https://lessonscriptor.com',
-      languages: {
-        'x-default': 'https://lessonscriptor.com',
-        'en': 'https://lessonscriptor.com/en',
-        'fr': 'https://lessonscriptor.com/fr',
-        'es': 'https://lessonscriptor.com/es',
-        'pt': 'https://lessonscriptor.com/pt',
-        'de': 'https://lessonscriptor.com/de',
-        'zh': 'https://lessonscriptor.com/zh',
-      }
-    }
+    // No default canonical or hreflang here: a page that sets none would inherit
+    // them and declare another URL as its canonical. Every page sets its own.
   }
 }
 

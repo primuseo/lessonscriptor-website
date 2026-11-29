@@ -2,93 +2,79 @@ import { MetadataRoute } from 'next'
 import { BLOG_SLUGS } from '@/content/blog/_registry'
 import { getLocalizedSlug } from '@/content/blog/_slug-map'
 import { getPathname } from '@/navigation'
+import { getPost } from '@/lib/blog'
+import { LOCALES, SITE_URL } from '@/lib/seo'
+import { PRIVACY_UPDATED, TERMS_UPDATED, isoFromEnglishDate } from '@/lib/legal-dates'
+import enMessages from '@/messages/en.json'
+
+// Every indexable page in every locale, each URL exactly as its canonical tag
+// states it (no redirects).
+//
+// lastModified is only set where a real date exists: a blog post's
+// updated_at (or published_at), the newest post for the blog index, the newest
+// release for What's New, and the legal pages' "Last updated" date. Other pages
+// have no truthful date at build time (.git is not in the Docker build), so they
+// carry none: a build-day date on every URL teaches Google to ignore lastmod.
+// No priority or changefreq: Google ignores both.
+
+type Href = Parameters<typeof getPathname>[0]['href']
+type Locale = (typeof LOCALES)[number]
+
+const STATIC_PAGES = [
+  '/',
+  '/transcribe-youtube-video',
+  '/live-captions-chrome',
+  '/transcribe-video-to-text',
+  '/lecture-transcription',
+  '/compare/otter-ai-alternative',
+  '/for-adhd-students',
+  '/for-teachers',
+  '/blog',
+  '/whats-new',
+  '/contact',
+  '/privacy',
+  '/terms',
+  '/onboarding',
+] as const
+
+const day = (iso?: string) => iso?.slice(0, 10)
+const newest = (dates: (string | undefined)[]) => dates.filter((d): d is string => !!d).sort().pop()
+
+/** Date a blog post last changed in this locale. */
+function postDate(slug: string, locale: string): string | undefined {
+  const post = getPost(slug, locale)
+  return day(post?.updated_at || post?.published_at)
+}
+
+/** The newest release on What's New. Releases are the same in every locale; the English dates parse. */
+function latestReleaseDate(): string | undefined {
+  const releases = (enMessages as unknown as { whatsNew?: { releases?: { date: string }[] } }).whatsNew?.releases ?? []
+  return newest(releases.map((r) => isoFromEnglishDate(r.date)))
+}
+
+function pageDate(page: (typeof STATIC_PAGES)[number], locale: string): string | undefined {
+  if (page === '/blog') return newest(BLOG_SLUGS.map((s) => postDate(s, locale)))
+  if (page === '/whats-new') return latestReleaseDate()
+  if (page === '/privacy') return PRIVACY_UPDATED
+  if (page === '/terms') return TERMS_UPDATED
+  return undefined
+}
+
+const withDate = (url: string, lastModified?: string): MetadataRoute.Sitemap[number] =>
+  lastModified ? { url, lastModified } : { url }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://lessonscriptor.com'
-  const locales = ['en', 'fr', 'es', 'pt', 'de', 'zh']
-  const staticPages = [
-    '/',
-    '/transcribe-youtube-video',
-    '/live-captions-chrome',
-    '/transcribe-video-to-text',
-    '/lecture-transcription',
-    '/compare/otter-ai-alternative',
-    '/blog',
-    '/contact',
-    '/privacy',
-    '/terms',
-    '/onboarding',
-    '/whats-new',
-  ]
-
-  const adhdSlugs: Record<string, string> = {
-    en: 'for-adhd-students',
-    fr: 'etudiants-tdah',
-    es: 'estudiantes-tdah',
-    pt: 'estudantes-tdah',
-    de: 'adhs-studenten',
-    zh: 'for-adhd-students',
+  const out: MetadataRoute.Sitemap = []
+  for (const locale of LOCALES) {
+    for (const page of STATIC_PAGES) {
+      // getPathname resolves localized paths (e.g. /fr/sous-titres-en-direct-chrome).
+      // The home page's canonical is /<locale> with no trailing slash.
+      const url = page === '/' ? `${SITE_URL}/${locale}` : `${SITE_URL}${getPathname({ locale: locale as Locale, href: page as Href })}`
+      out.push(withDate(url, pageDate(page, locale)))
+    }
+    for (const slug of BLOG_SLUGS) {
+      out.push(withDate(`${SITE_URL}/${locale}/blog/${getLocalizedSlug(slug, locale)}`, postDate(slug, locale)))
+    }
   }
-
-  const teacherSlugs: Record<string, string> = {
-    en: 'for-teachers',
-    fr: 'enseignants',
-    es: 'profesores',
-    pt: 'professores',
-    de: 'lehrer',
-    zh: 'for-teachers',
-  }
-
-  const sitemap: MetadataRoute.Sitemap = []
-  const today = new Date().toISOString().split('T')[0]
-
-  function getPriority(page: string, locale: string): number {
-    let base: number
-    if (page === '/') base = 1.0
-    else if (page.includes('youtube') || page.includes('captions') || page.includes('transcribe-video') || page.includes('otter') || page.includes('adhd') || page.includes('lecture')) base = 0.9
-    else if (page.includes('blog')) base = 0.8
-    else base = 0.7
-    return locale === 'en' ? base : base - 0.1
-  }
-
-  locales.forEach((locale) => {
-    const prefix = `/${locale}`
-
-    staticPages.forEach((page) => {
-      sitemap.push({
-        // getPathname resolves localized static paths (e.g. /fr/sous-titres-en-direct-chrome)
-        // so the sitemap never lists a URL that redirects.
-        url: page === '/' ? `${baseUrl}${prefix}` : `${baseUrl}${getPathname({ locale: locale as 'en', href: page as '/blog' })}`,
-        lastModified: today,
-        changeFrequency: page === '/' ? 'weekly' : 'monthly',
-        priority: getPriority(page, locale),
-      })
-    })
-
-    sitemap.push({
-      url: `${baseUrl}${prefix}/${adhdSlugs[locale]}`,
-      lastModified: today,
-      changeFrequency: 'monthly',
-      priority: locale === 'en' ? 0.9 : 0.8,
-    })
-
-    sitemap.push({
-      url: `${baseUrl}${prefix}/${teacherSlugs[locale]}`,
-      lastModified: today,
-      changeFrequency: 'monthly',
-      priority: locale === 'en' ? 0.9 : 0.8,
-    })
-
-    BLOG_SLUGS.forEach((slug) => {
-      const localSlug = getLocalizedSlug(slug, locale)
-      sitemap.push({
-        url: `${baseUrl}${prefix}/blog/${localSlug}`,
-        lastModified: today,
-        changeFrequency: 'monthly',
-        priority: locale === 'en' ? 0.8 : 0.7,
-      })
-    })
-  })
-
-  return sitemap
+  return out
 }

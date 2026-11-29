@@ -1,5 +1,6 @@
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server'
 import type { Metadata } from 'next'
+import { PRIVACY_UPDATED, legalDate } from '@/lib/legal-dates'
 
 export async function generateMetadata({ params: { locale } }: { params: { locale: string } }): Promise<Metadata> {
   const path = '/privacy'
@@ -32,7 +33,7 @@ export default async function PrivacyPage({ params: { locale } }: { params: { lo
           {t('h1')}
         </h1>
         <p className="text-foreground/60 italic">
-          {t('lastUpdated')}: November 28, 2026
+          {t('lastUpdated')}: {legalDate(PRIVACY_UPDATED)}
         </p>
       </header>
 

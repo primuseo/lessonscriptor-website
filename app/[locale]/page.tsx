@@ -6,6 +6,7 @@ import FAQSection from '@/components/FAQSection'
 import { getLocalizedSlug } from '@/content/blog/_slug-map'
 import PricingPacks from '@/components/PricingPacks'
 import PricingComparison from '@/components/PricingComparison'
+import { localizedAlternates } from '@/lib/seo'
 import {
   MicrophoneIcon,
   PencilSquareIcon,
@@ -35,6 +36,9 @@ export async function generateMetadata({ params: { locale } }: { params: { local
       type: 'website',
       url,
     },
+    // Its own canonical and hreflang: without them the page inherits the root
+    // layout's, which pointed every locale's home at the redirecting bare domain.
+    alternates: localizedAlternates('/', locale),
   }
 }
 
