@@ -67,7 +67,8 @@
       "h1_line3": "nunca más.",
       "subtitle": "LessonScriptor transcribe tus clases online automáticamente — ya sea en el Campus Virtual de tu universidad o en cualquier plataforma. Deja de copiar apuntes a mano y céntrate en entender. Diseñado para estudiantes, personas con TDAH y cualquiera que aprenda mejor leyendo a la vez.",
       "waitlistNote": "Gratis · Sin spam · Solo aviso de lanzamiento",
-      "githubCTA": "Ver en GitHub"
+      "githubCTA": "Ver en GitHub",
+      "newLink": "Novedad: capturas en Zoom y Meet, y Magia para unos apuntes en limpio"
     },
     "problem": {
       "eyebrow": "El problema",
@@ -91,6 +92,48 @@
         {
           "title": "Sin apuntes = sin estudio",
           "desc": "Sin apuntes escritos, repasar para los parciales significa volver a ver toda la clase grabada."
+        }
+      ]
+    },
+    "newFeatures": {
+      "eyebrow": "Novedades en LessonScriptor",
+      "title": "Diapositivas, videollamadas",
+      "titleEm": "y apuntes en limpio.",
+      "subtitle": "Tres novedades que salen de lo que nos pidieron los estudiantes que usan LessonScriptor.",
+      "freeNote": "El modo gratuito sigue siendo gratis: sin cuenta, sin límite mensual, y las capturas también funcionan en él. El modo IA y Magia son opcionales.",
+      "items": [
+        {
+          "tag": "Modo gratuito e IA",
+          "title": "Captura la diapositiva justo cuando la explican",
+          "desc": "Haz clic en el botón de la cámara y LessonScriptor añade un fotograma del vídeo a tu transcripción, en el punto exacto del clic. Lo que se dijo antes queda encima y lo siguiente aparece debajo.",
+          "points": [
+            "Cada captura lleva el minuto del vídeo: haz clic para volver a ese momento",
+            "Borra cualquier captura con la ×",
+            "La exportación en Markdown conserva las imágenes"
+          ],
+          "alt": "Panel lateral de LessonScriptor con una diapositiva capturada entre dos líneas de la transcripción"
+        },
+        {
+          "tag": "Zoom · Google Meet",
+          "title": "En clases por videollamada, captura la pantalla compartida",
+          "desc": "¿Seminario por Zoom o Google Meet en Chrome? Ahora la captura muestra las diapositivas compartidas, no la cámara de un participante ni toda la ventana de la reunión.",
+          "points": [
+            "Funciona con Zoom y Google Meet en el navegador (no con la aplicación de escritorio de Zoom)",
+            "Elige lo que más espacio ocupa en pantalla: la presentación, no las caras",
+            "La transcripción y las diapositivas, en los mismos apuntes"
+          ],
+          "alt": "Una videollamada en Chrome con una diapositiva compartida, y la misma diapositiva capturada en la transcripción de LessonScriptor"
+        },
+        {
+          "tag": "Beta · modos IA",
+          "title": "Magia convierte una transcripción en bruto en apuntes limpios",
+          "desc": "Un clic en el menú Magia. Dar formato crea párrafos limpios, Limpiar quita las muletillas, repeticiones y frases a medias, y Organizar añade títulos por tema. Las palabras del profesor no cambian y siempre puedes deshacer.",
+          "points": [
+            "Apuntes: un breve resumen, los puntos clave y los términos importantes, a partir de lo que realmente se dijo",
+            "Prompt personalizado: pide un cuestionario, tarjetas de estudio o una traducción",
+            "Incluida con las horas de IA y durante la prueba gratuita de IA. Magia no gasta tus horas."
+          ],
+          "alt": "El menú Magia de LessonScriptor y la misma transcripción después de Limpiar y Organizar, con títulos por tema"
         }
       ]
     },
@@ -230,11 +273,13 @@
         "Edición completa — resaltado, negrita, encabezados, viñetas",
         "Exportar .txt, .md, portapapeles",
         "14 idiomas",
-        "Historial de sesiones y guardado automático"
+        "Historial de sesiones y guardado automático",
+        "Capturas del vídeo en la transcripción"
       ],
       "freeMuted": [
         "Funciona con auriculares",
-        "Precisión de IA en la nube"
+        "Precisión de IA en la nube",
+        "Magia (beta)"
       ],
       "freeCaveat": "El audio debe sonar por los altavoces — el micrófono necesita oírlo.",
       "premiumLabel": "Modo IA — Pago por uso",
@@ -267,6 +312,7 @@
       ],
       "premiumFeatures": [
         "Todo lo del plan gratuito, incluida la edición completa",
+        "Magia (beta): Dar formato, Limpiar, Organizar, Apuntes y prompts personalizados, sin gastar tus horas",
         "Motor de IA en la nube — precisión muy superior al reconocimiento de voz del navegador",
         "Audio directo de la pestaña — funciona con cualquier auricular",
         "Mayor precisión con acentos y ruido de fondo",

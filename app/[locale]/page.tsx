@@ -21,6 +21,9 @@ import {
   BoltIcon,
   GlobeAltIcon,
   SpeakerWaveIcon,
+  CameraIcon,
+  VideoCameraIcon,
+  CheckIcon,
 } from '@heroicons/react/24/outline'
 
 export async function generateMetadata({ params: { locale } }: { params: { locale: string } }): Promise<Metadata> {
@@ -96,7 +99,10 @@ export default async function HomePage({ params: { locale } }: { params: { local
       'Rich note editing with highlights, bold, and bullet points',
       'Export to .txt, .md, clipboard, or Google Drive',
       'Per-line timestamps and session history',
-      'Privacy-first: fully local processing in free mode',
+      'Video screenshots inside the transcript, anchored to the moment they were taken',
+      'Screenshots of the shared screen in Zoom and Google Meet in the browser',
+      'Magic (beta, AI modes): format, clean up, organize and summarize the transcript',
+      'Privacy-first: no account, transcripts saved in your browser',
     ],
     offers: [
       { '@type': 'Offer', name: 'Free — Browser Speech Recognition', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/PreOrder' },
@@ -134,6 +140,11 @@ export default async function HomePage({ params: { locale } }: { params: { local
   const problemIcons = [HandRaisedIcon, SparklesIcon, GlobeAltIcon, BoltIcon]
   const featureIcons = [MicrophoneIcon, PencilSquareIcon, ArrowDownTrayIcon, LanguageIcon, ShieldCheckIcon, ClockIcon]
   const whoIcons = [AcademicCapIcon, SparklesIcon, GlobeAltIcon, ComputerDesktopIcon]
+  const newFeatureVisuals = [
+    { icon: CameraIcon, src: '/images/home-screenshots.webp', width: 2000, height: 1203, narrow: false },
+    { icon: VideoCameraIcon, src: '/images/home-meeting.webp', width: 2000, height: 1203, narrow: false },
+    { icon: SparklesIcon, src: '/images/home-magic.webp', width: 2000, height: 1542, narrow: true },
+  ]
 
   return (
     <>
@@ -169,6 +180,14 @@ export default async function HomePage({ params: { locale } }: { params: { local
               {site('installCTA')}
             </a>
             <p className="text-xs text-foreground/30 mt-4">{t('hero.waitlistNote')}</p>
+            <a
+              href="#new"
+              className="inline-flex items-center gap-2 mt-6 text-sm font-semibold text-accent hover:text-accent-hover no-underline transition-colors"
+            >
+              <span className="w-1.5 h-1.5 rounded-full bg-accent" />
+              {t('hero.newLink')}
+              <span aria-hidden="true">&darr;</span>
+            </a>
           </div>
 
           {/* Full-width browser context screenshot */}
@@ -210,6 +229,61 @@ export default async function HomePage({ params: { locale } }: { params: { local
               )
             })}
           </div>
+        </div>
+      </section>
+
+      {/* ── NEW FEATURES (screenshots, Zoom/Meet shares, Magic) ── */}
+      <section className="bg-background py-20 px-4 border-b border-border scroll-mt-16" id="new">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-16">
+            <p className="text-xs font-extrabold tracking-[2.5px] uppercase text-accent mb-4">{t('newFeatures.eyebrow')}</p>
+            <h2 className="font-serif text-4xl md:text-5xl font-semibold text-foreground tracking-tight leading-tight">
+              {t('newFeatures.title')}{' '}
+              <em className="italic text-accent">{t('newFeatures.titleEm')}</em>
+            </h2>
+            <p className="text-[15px] text-foreground/60 mt-4 max-w-xl mx-auto leading-relaxed">{t('newFeatures.subtitle')}</p>
+          </div>
+          <div className="flex flex-col gap-20">
+            {t.raw('newFeatures.items').map((item: { tag: string; title: string; desc: string; points: string[]; alt: string }, i: number) => {
+              const visual = newFeatureVisuals[i]
+              const Icon = visual.icon
+              return (
+                <div key={i} className="max-w-5xl mx-auto w-full">
+                  <div className="grid md:grid-cols-2 gap-6 md:gap-12 mb-8 md:items-end">
+                    <div>
+                      <span className="inline-flex items-center gap-1.5 bg-accent/10 text-accent text-[10px] font-bold tracking-wider uppercase py-1 px-3 rounded-full mb-4">
+                        <Icon className="w-3.5 h-3.5" />
+                        {item.tag}
+                      </span>
+                      <h3 className="font-serif text-2xl md:text-3xl font-semibold text-foreground tracking-tight leading-snug mb-4">{item.title}</h3>
+                      <p className="text-[15px] text-foreground/60 leading-relaxed m-0">{item.desc}</p>
+                    </div>
+                    <ul className="flex flex-col gap-2.5 list-none p-0 m-0">
+                      {item.points.map((point: string, j: number) => (
+                        <li key={j} className="text-sm text-foreground/70 flex items-start gap-2.5 leading-snug">
+                          <CheckIcon className="w-4 h-4 text-accent flex-shrink-0 mt-0.5" />
+                          {point}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                  <div className={`bg-card p-2 sm:p-3 rounded-2xl sm:rounded-3xl shadow-lg border border-border ${visual.narrow ? 'max-w-3xl mx-auto' : ''}`}>
+                    <Image
+                      src={visual.src}
+                      alt={item.alt}
+                      width={visual.width}
+                      height={visual.height}
+                      sizes="(min-width: 1024px) 1000px, 100vw"
+                      className="w-full h-auto rounded-xl sm:rounded-2xl"
+                    />
+                  </div>
+                </div>
+              )
+            })}
+          </div>
+          <p className="text-center text-sm text-foreground/60 mt-16 max-w-xl mx-auto leading-relaxed bg-muted border border-border rounded-2xl py-4 px-6">
+            {t('newFeatures.freeNote')}
+          </p>
         </div>
       </section>
 

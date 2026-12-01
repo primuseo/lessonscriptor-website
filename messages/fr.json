@@ -67,7 +67,8 @@
       "h1_line3": ".",
       "subtitle": "LessonScriptor transcrit vos CM et cours en ligne automatiquement — pour que vous puissiez vous concentrer sur la compréhension, pas sur la prise de notes. Que ce soit sur l'ENT de votre fac ou sur FUN-MOOC, conçu pour les étudiants, les personnes TDAH et tous ceux qui apprennent mieux en lisant en même temps.",
       "waitlistNote": "Gratuit · Pas de spam · Alerte de lancement uniquement",
-      "githubCTA": "Voir sur GitHub"
+      "githubCTA": "Voir sur GitHub",
+      "newLink": "Nouveau : captures dans Zoom et Meet, et Magie pour des notes au propre"
     },
     "problem": {
       "eyebrow": "Le problème",
@@ -91,6 +92,48 @@
         {
           "title": "Pas de notes = partiel dans le flou",
           "desc": "Sans notes écrites, réviser pour le partiel signifie se retaper l'intégralité du cours en vidéo. Bon courage pour le rattrapage."
+        }
+      ]
+    },
+    "newFeatures": {
+      "eyebrow": "Nouveau dans LessonScriptor",
+      "title": "Les diapos, les visios",
+      "titleEm": "et des notes au propre.",
+      "subtitle": "Trois nouveautés, nées des demandes des étudiants qui utilisent LessonScriptor.",
+      "freeNote": "Le mode gratuit reste gratuit : sans compte, sans limite mensuelle, et les captures d'écran y fonctionnent aussi. Le mode IA et Magie sont facultatifs.",
+      "items": [
+        {
+          "tag": "Modes gratuit et IA",
+          "title": "Capturez la diapo au moment où elle est expliquée",
+          "desc": "Cliquez sur le bouton appareil photo : LessonScriptor ajoute une image de la vidéo dans votre transcription, à l'endroit exact du clic. Ce qui a été dit avant reste au-dessus, la suite s'écrit en dessous.",
+          "points": [
+            "Chaque capture porte le minutage de la vidéo : cliquez dessus pour y revenir",
+            "Supprimez une capture d'un clic sur ×",
+            "L'export Markdown garde les images"
+          ],
+          "alt": "Panneau latéral de LessonScriptor avec une diapositive de cours capturée entre deux lignes de transcription"
+        },
+        {
+          "tag": "Zoom · Google Meet",
+          "title": "En cours en visio, c'est l'écran partagé qui est capturé",
+          "desc": "Un séminaire sur Zoom ou Google Meet dans Chrome ? La capture prend maintenant les diapos partagées, et non la caméra d'un participant ou toute la fenêtre de la réunion.",
+          "points": [
+            "Fonctionne avec Zoom et Google Meet dans le navigateur (pas avec l'application Zoom pour ordinateur)",
+            "LessonScriptor choisit ce qui occupe le plus de place à l'écran : le partage, pas les visages",
+            "La transcription et les diapos réunies dans les mêmes notes"
+          ],
+          "alt": "Une visioconférence dans Chrome avec une diapositive partagée, et la même diapositive capturée dans la transcription LessonScriptor"
+        },
+        {
+          "tag": "Bêta · modes IA",
+          "title": "Magie transforme une transcription brute en notes propres",
+          "desc": "Un clic dans le menu Magie. Mettre en forme découpe le texte en paragraphes propres, Nettoyer retire les euh, les répétitions et les faux départs, et Organiser ajoute des titres par thème. Les mots de l'intervenant restent les mêmes, et vous pouvez toujours annuler.",
+          "points": [
+            "Notes : un court résumé, les points clés et les termes importants, à partir de ce qui a vraiment été dit",
+            "Prompt personnalisé : demandez un quiz, des fiches ou une traduction",
+            "Inclus avec les heures IA et pendant l'essai IA gratuit. Magie ne consomme pas vos heures."
+          ],
+          "alt": "Le menu Magie de LessonScriptor, puis la même transcription après Nettoyer et Organiser, avec des titres par thème"
         }
       ]
     },
@@ -230,11 +273,13 @@
         "Édition complète — surlignage, gras, titres, puces",
         "Export .txt, .md, presse-papiers",
         "14 langues",
-        "Historique des sessions et sauvegarde auto"
+        "Historique des sessions et sauvegarde auto",
+        "Captures de la vidéo dans la transcription"
       ],
       "freeMuted": [
         "Fonctionne avec un casque",
-        "Précision IA cloud"
+        "Précision IA cloud",
+        "Magie (bêta)"
       ],
       "freeCaveat": "L'audio doit passer par vos haut-parleurs — le micro a besoin de l'entendre.",
       "premiumLabel": "Mode IA — Paiement à l'usage",
@@ -267,6 +312,7 @@
       ],
       "premiumFeatures": [
         "Tout le mode Gratuit, y compris l'édition complète",
+        "Magie (bêta) : Mettre en forme, Nettoyer, Organiser, Notes et prompts personnalisés, sans consommer vos heures",
         "Moteur IA cloud — bien plus précis que la reconnaissance vocale du navigateur",
         "Audio direct de l'onglet — fonctionne avec n'importe quel casque",
         "Meilleure précision sur les accents et le bruit de fond",

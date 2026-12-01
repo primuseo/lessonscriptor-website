@@ -67,7 +67,8 @@
       "h1_line3": ".",
       "subtitle": "O LessonScriptor transcreve suas aulas automaticamente — sejam aulas EAD no AVA da faculdade ou videoaulas presenciais gravadas. Foque em entender, não em escrever. Feito para estudantes, pessoas com TDAH e todos que aprendem melhor lendo junto.",
       "waitlistNote": "Grátis · Sem spam · Só alerta de lançamento",
-      "githubCTA": "Ver no GitHub"
+      "githubCTA": "Ver no GitHub",
+      "newLink": "Novidade: capturas no Zoom e no Meet, e a Mágica para anotações organizadas"
     },
     "problem": {
       "eyebrow": "O problema",
@@ -91,6 +92,48 @@
         {
           "title": "Sem anotações = sem estudo",
           "desc": "Sem anotações escritas, revisar para a prova significa reassistir toda a aula de novo."
+        }
+      ]
+    },
+    "newFeatures": {
+      "eyebrow": "Novidades no LessonScriptor",
+      "title": "Slides, videochamadas",
+      "titleEm": "e anotações organizadas.",
+      "subtitle": "Três novidades que vieram dos pedidos de quem estuda com o LessonScriptor.",
+      "freeNote": "O modo grátis continua grátis: sem conta, sem limite mensal, e as capturas também funcionam nele. O modo IA e a Mágica são opcionais.",
+      "items": [
+        {
+          "tag": "Modo grátis e IA",
+          "title": "Capture o slide no momento em que ele é explicado",
+          "desc": "Clique no botão da câmera e o LessonScriptor coloca uma imagem do vídeo na sua transcrição, no ponto exato do clique. O que foi dito antes fica acima, e o que vem depois aparece abaixo.",
+          "points": [
+            "Cada captura mostra o tempo do vídeo: clique para voltar àquele momento",
+            "Apague qualquer captura no ×",
+            "A exportação em Markdown mantém as imagens"
+          ],
+          "alt": "Painel lateral do LessonScriptor com um slide da aula capturado entre duas linhas da transcrição"
+        },
+        {
+          "tag": "Zoom · Google Meet",
+          "title": "Em aulas por videochamada, a captura pega a tela compartilhada",
+          "desc": "Seminário no Zoom ou no Google Meet pelo Chrome? Agora a captura mostra os slides compartilhados, e não a câmera de um participante ou a janela inteira da reunião.",
+          "points": [
+            "Funciona com Zoom e Google Meet no navegador (não no aplicativo do Zoom para computador)",
+            "Pega o que ocupa mais espaço na tela: a apresentação, não os rostos",
+            "Transcrição e slides nas mesmas anotações"
+          ],
+          "alt": "Uma videochamada no Chrome com um slide compartilhado, e o mesmo slide capturado na transcrição do LessonScriptor"
+        },
+        {
+          "tag": "Beta · modos IA",
+          "title": "A Mágica transforma a transcrição bruta em anotações limpas",
+          "desc": "Um clique no menu Mágica. Formatar cria parágrafos limpos, Limpar tira os “é…”, as repetições e as frases interrompidas, e Organizar adiciona títulos por tema. As palavras do professor continuam as mesmas, e dá sempre para desfazer.",
+          "points": [
+            "Anotações: um resumo curto, os pontos principais e os termos importantes, a partir do que foi realmente dito",
+            "Prompt personalizado: peça um quiz, flashcards ou uma tradução",
+            "Incluída nas horas de IA e no teste grátis de IA. A Mágica não gasta suas horas."
+          ],
+          "alt": "O menu Mágica do LessonScriptor e a mesma transcrição depois de Limpar e Organizar, com títulos por tema"
         }
       ]
     },
@@ -230,11 +273,13 @@
         "Edição completa — destaques, negrito, títulos, marcadores",
         "Exportar .txt, .md, área de transferência",
         "14 idiomas",
-        "Histórico de sessões e salvamento automático"
+        "Histórico de sessões e salvamento automático",
+        "Capturas do vídeo na transcrição"
       ],
       "freeMuted": [
         "Funciona com fones de ouvido",
-        "Precisão de IA na nuvem"
+        "Precisão de IA na nuvem",
+        "Mágica (beta)"
       ],
       "freeCaveat": "O áudio precisa sair pelos alto-falantes — o microfone precisa ouvi-lo.",
       "premiumLabel": "Modo IA — Pague conforme usar",
@@ -267,6 +312,7 @@
       ],
       "premiumFeatures": [
         "Tudo do Grátis, incluindo edição completa",
+        "Mágica (beta): Formatar, Limpar, Organizar, Anotações e prompts personalizados, sem gastar suas horas",
         "Motor de IA na nuvem — precisão muito superior ao reconhecimento do navegador",
         "Áudio direto da aba — funciona com qualquer fone de ouvido",
         "Maior precisão com sotaques e ruído de fundo",

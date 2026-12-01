@@ -67,7 +67,8 @@
       "h1_line3": "again.",
       "subtitle": "LessonScriptor transcribes your lectures automatically — so you can focus on understanding, not writing. Built for students, ADHD learners, and anyone who learns better by reading along.",
       "waitlistNote": "Free · No spam · Launch alert only",
-      "githubCTA": "View on GitHub"
+      "githubCTA": "View on GitHub",
+      "newLink": "New: slide screenshots in Zoom and Meet, and Magic for tidy notes"
     },
     "problem": {
       "eyebrow": "The problem",
@@ -91,6 +92,48 @@
         {
           "title": "No notes = no studying",
           "desc": "Without written notes, reviewing means watching the whole lecture again."
+        }
+      ]
+    },
+    "newFeatures": {
+      "eyebrow": "New in LessonScriptor",
+      "title": "Slides, live classes",
+      "titleEm": "and tidy notes.",
+      "subtitle": "Three things we added recently, from what students using LessonScriptor asked for.",
+      "freeNote": "Free mode stays free: no account, no monthly cap, and screenshots work there too. AI mode and Magic are optional.",
+      "items": [
+        {
+          "tag": "Free and AI modes",
+          "title": "Capture the slide, right where it was explained",
+          "desc": "Click the camera button and LessonScriptor drops a frame of the video into your transcript, at the moment you clicked. What was said before stays above it, and what comes next appears below.",
+          "points": [
+            "Each screenshot carries the video timestamp: click it to jump back",
+            "Delete any screenshot with ×",
+            "Markdown exports keep the images"
+          ],
+          "alt": "LessonScriptor side panel with a lecture slide captured between two lines of the transcript"
+        },
+        {
+          "tag": "Zoom · Google Meet",
+          "title": "In live classes, it captures the shared screen",
+          "desc": "Seminar on Zoom or Google Meet in Chrome? A screenshot now grabs the slides being shared, not a camera tile or the whole meeting window.",
+          "points": [
+            "Works with Zoom and Google Meet in the browser (not the Zoom desktop app)",
+            "It picks what fills the most screen: the share, not the faces",
+            "Your transcript and the slides end up in the same notes"
+          ],
+          "alt": "A video meeting in Chrome with a shared slide, and the same slide captured in the LessonScriptor transcript"
+        },
+        {
+          "tag": "Beta · AI modes",
+          "title": "Magic turns a raw transcript into clean notes",
+          "desc": "One click in the Magic menu. Format makes clean paragraphs, Clean up removes ums, repeats and false starts, and Organize adds topic headings. The lecturer's words stay the same, and Undo is always there.",
+          "points": [
+            "Notes: a short summary, key points and key terms, from what was actually said",
+            "Custom prompt: ask for a quiz, flashcards or a translation",
+            "Included with AI hours and during the free AI trial. Magic doesn't use your hours."
+          ],
+          "alt": "The Magic menu in LessonScriptor, then the same transcript after Clean up and Organize, with topic headings"
         }
       ]
     },
@@ -230,11 +273,13 @@
         "Full editing — highlights, bold, headers, bullets",
         "Export .txt, .md, clipboard",
         "14 languages",
-        "Session history & auto-save"
+        "Session history & auto-save",
+        "Video screenshots in your transcript"
       ],
       "freeMuted": [
         "Works with headphones",
-        "Cloud AI accuracy"
+        "Cloud AI accuracy",
+        "Magic (beta)"
       ],
       "freeCaveat": "Audio must play through your speakers — the mic needs to hear it.",
       "premiumLabel": "AI Mode — Pay as you go",
@@ -267,6 +312,7 @@
       ],
       "premiumFeatures": [
         "Everything in Free, including full editing",
+        "Magic (beta): Format, Clean up, Organize, Notes and custom prompts, without using your hours",
         "Cloud AI engine — far better accuracy than browser speech",
         "Direct tab audio — works with any headphones",
         "Higher accuracy across accents & background noise",

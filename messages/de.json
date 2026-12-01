@@ -67,7 +67,8 @@
       "h1_line3": "mehr.",
       "subtitle": "LessonScriptor transkribiert Ihre Vorlesungen und Seminare automatisch — ob im Hörsaal, im Fernstudium oder bei der Modulprüfungsvorbereitung. Damit Sie sich aufs Verstehen konzentrieren können, nicht aufs Mitschreiben.",
       "waitlistNote": "Kostenlos · Kein Spam · Nur Benachrichtigung zum Start",
-      "githubCTA": "Auf GitHub ansehen"
+      "githubCTA": "Auf GitHub ansehen",
+      "newLink": "Neu: Screenshots in Zoom und Meet, und Magie für saubere Notizen"
     },
     "problem": {
       "eyebrow": "Das Problem",
@@ -91,6 +92,48 @@
         {
           "title": "Keine Notizen = kein Lernen",
           "desc": "Ohne schriftliche Notizen heißt Wiederholen, die gesamte Vorlesung nochmal anzusehen — ECTS sammelt man so nicht."
+        }
+      ]
+    },
+    "newFeatures": {
+      "eyebrow": "Neu in LessonScriptor",
+      "title": "Folien, Videokonferenzen",
+      "titleEm": "und saubere Notizen.",
+      "subtitle": "Drei Neuerungen, entstanden aus den Wünschen der Studierenden, die LessonScriptor nutzen.",
+      "freeNote": "Der kostenlose Modus bleibt kostenlos: ohne Konto, ohne monatliches Limit, und Screenshots funktionieren auch dort. KI-Modus und Magie sind optional.",
+      "items": [
+        {
+          "tag": "Kostenloser und KI-Modus",
+          "title": "Die Folie festhalten, genau wenn sie erklärt wird",
+          "desc": "Ein Klick auf die Kamera-Schaltfläche, und LessonScriptor fügt ein Bild aus dem Video in Ihr Transkript ein, genau an der Stelle des Klicks. Was vorher gesagt wurde, steht darüber, alles Weitere darunter.",
+          "points": [
+            "Jeder Screenshot trägt die Videozeit: Ein Klick darauf springt zurück",
+            "Screenshots lassen sich mit × löschen",
+            "Der Markdown-Export enthält die Bilder"
+          ],
+          "alt": "Seitenleiste von LessonScriptor mit einer Vorlesungsfolie zwischen zwei Zeilen des Transkripts"
+        },
+        {
+          "tag": "Zoom · Google Meet",
+          "title": "In Online-Seminaren wird der geteilte Bildschirm erfasst",
+          "desc": "Seminar über Zoom oder Google Meet in Chrome? Screenshots zeigen jetzt die geteilten Folien statt der Kamera einer Person oder des ganzen Meeting-Fensters.",
+          "points": [
+            "Funktioniert mit Zoom und Google Meet im Browser (nicht mit der Zoom-Desktop-App)",
+            "Erfasst das Größte auf dem Bildschirm: die Präsentation, nicht die Gesichter",
+            "Transkript und Folien in denselben Notizen"
+          ],
+          "alt": "Eine Videokonferenz in Chrome mit geteilter Folie, daneben dieselbe Folie im LessonScriptor-Transkript"
+        },
+        {
+          "tag": "Beta · KI-Modi",
+          "title": "Magie macht aus einem Rohtranskript saubere Notizen",
+          "desc": "Ein Klick im Magie-Menü. Formatieren macht saubere Absätze, Aufräumen entfernt Ähms, Wiederholungen und abgebrochene Sätze, und Gliedern fügt Themenüberschriften hinzu. Die Worte der Lehrenden bleiben gleich, und Rückgängig geht immer.",
+          "points": [
+            "Notizen: eine kurze Zusammenfassung, Kernpunkte und wichtige Begriffe aus dem, was tatsächlich gesagt wurde",
+            "Eigener Prompt: ein Quiz, Lernkarten oder eine Übersetzung anfordern",
+            "Inklusive bei KI-Stunden und in der kostenlosen KI-Testphase. Magie verbraucht keine Stunden."
+          ],
+          "alt": "Das Magie-Menü in LessonScriptor und dasselbe Transkript nach Aufräumen und Gliedern, mit Themenüberschriften"
         }
       ]
     },
@@ -230,11 +273,13 @@
         "Vollständige Bearbeitung — Markierungen, fett, Überschriften, Aufzählungen",
         "Export als .txt, .md, Zwischenablage",
         "14 Sprachen",
-        "Sitzungsverlauf & Auto-Speicherung"
+        "Sitzungsverlauf & Auto-Speicherung",
+        "Video-Screenshots im Transkript"
       ],
       "freeMuted": [
         "Funktioniert mit Kopfhörern",
-        "Cloud-KI-Genauigkeit"
+        "Cloud-KI-Genauigkeit",
+        "Magie (Beta)"
       ],
       "freeCaveat": "Audio muss über Ihre Lautsprecher abgespielt werden — das Mikrofon muss es hören können.",
       "premiumLabel": "KI-Modus — Zahlen nach Verbrauch",
@@ -267,6 +312,7 @@
       ],
       "premiumFeatures": [
         "Alles aus Kostenlos, inklusive vollständiger Bearbeitung",
+        "Magie (Beta): Formatieren, Aufräumen, Gliedern, Notizen und eigene Prompts, ohne Ihre Stunden zu verbrauchen",
         "Cloud-KI-Engine — deutlich bessere Genauigkeit als Browser-Spracherkennung",
         "Direktes Tab-Audio — funktioniert mit allen Kopfhörern",
         "Höhere Genauigkeit bei Akzenten und Hintergrundgeräuschen",
