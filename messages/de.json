@@ -66,9 +66,9 @@
       "h1_em": "Vorlesungen",
       "h1_line3": "mehr.",
       "subtitle": "LessonScriptor transkribiert Ihre Vorlesungen und Seminare automatisch — ob im Hörsaal, im Fernstudium oder bei der Modulprüfungsvorbereitung. Damit Sie sich aufs Verstehen konzentrieren können, nicht aufs Mitschreiben.",
-      "waitlistNote": "Kostenlos · Kein Spam · Nur Benachrichtigung zum Start",
+      "waitlistNote": "Kostenlos · Ohne Konto · Ohne monatliches Limit",
       "githubCTA": "Auf GitHub ansehen",
-      "newLink": "Neu: Screenshots in Zoom und Meet, und Magie für saubere Notizen"
+      "newLink": "Neu: Screenshots in Zoom, Meet und Teams, und Magie für saubere Notizen"
     },
     "problem": {
       "eyebrow": "Das Problem",
@@ -114,11 +114,11 @@
           "alt": "Seitenleiste von LessonScriptor mit einer Vorlesungsfolie zwischen zwei Zeilen des Transkripts"
         },
         {
-          "tag": "Zoom · Google Meet",
+          "tag": "Zoom · Meet · Teams",
           "title": "In Online-Seminaren wird der geteilte Bildschirm erfasst",
-          "desc": "Seminar über Zoom oder Google Meet in Chrome? Screenshots zeigen jetzt die geteilten Folien statt der Kamera einer Person oder des ganzen Meeting-Fensters.",
+          "desc": "Seminar über Zoom, Google Meet oder Microsoft Teams in Chrome? Screenshots zeigen jetzt die geteilten Folien statt der Kamera einer Person oder des ganzen Meeting-Fensters.",
           "points": [
-            "Funktioniert mit Zoom und Google Meet im Browser (nicht mit der Zoom-Desktop-App)",
+            "Funktioniert mit Zoom, Google Meet und Microsoft Teams im Browser (nicht mit deren Desktop-Apps)",
             "Erfasst das Größte auf dem Bildschirm: die Präsentation, nicht die Gesichter",
             "Transkript und Folien in denselben Notizen"
           ],

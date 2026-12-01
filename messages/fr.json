@@ -66,9 +66,9 @@
       "h1_em": "cours",
       "h1_line3": ".",
       "subtitle": "LessonScriptor transcrit vos CM et cours en ligne automatiquement — pour que vous puissiez vous concentrer sur la compréhension, pas sur la prise de notes. Que ce soit sur l'ENT de votre fac ou sur FUN-MOOC, conçu pour les étudiants, les personnes TDAH et tous ceux qui apprennent mieux en lisant en même temps.",
-      "waitlistNote": "Gratuit · Pas de spam · Alerte de lancement uniquement",
+      "waitlistNote": "Gratuit · Sans compte · Sans limite mensuelle",
       "githubCTA": "Voir sur GitHub",
-      "newLink": "Nouveau : captures dans Zoom et Meet, et Magie pour des notes au propre"
+      "newLink": "Nouveau : captures dans Zoom, Meet et Teams, et Magie pour des notes au propre"
     },
     "problem": {
       "eyebrow": "Le problème",
@@ -114,11 +114,11 @@
           "alt": "Panneau latéral de LessonScriptor avec une diapositive de cours capturée entre deux lignes de transcription"
         },
         {
-          "tag": "Zoom · Google Meet",
+          "tag": "Zoom · Meet · Teams",
           "title": "En cours en visio, c'est l'écran partagé qui est capturé",
-          "desc": "Un séminaire sur Zoom ou Google Meet dans Chrome ? La capture prend maintenant les diapos partagées, et non la caméra d'un participant ou toute la fenêtre de la réunion.",
+          "desc": "Un séminaire sur Zoom, Google Meet ou Microsoft Teams dans Chrome ? La capture prend maintenant les diapos partagées, et non la caméra d'un participant ou toute la fenêtre de la réunion.",
           "points": [
-            "Fonctionne avec Zoom et Google Meet dans le navigateur (pas avec l'application Zoom pour ordinateur)",
+            "Fonctionne avec Zoom, Google Meet et Microsoft Teams dans le navigateur (pas avec leurs applications pour ordinateur)",
             "LessonScriptor choisit ce qui occupe le plus de place à l'écran : le partage, pas les visages",
             "La transcription et les diapos réunies dans les mêmes notes"
           ],

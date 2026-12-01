@@ -66,9 +66,9 @@
       "h1_em": "每一个字",
       "h1_line3": "。",
       "subtitle": "LessonScriptor 自动转录你的网课——无论是远程教育直播还是录播回放，让你专注于理解，而非记录。专为大学生、ADHD 学习者以及所有习惯边读边学的人打造。",
-      "waitlistNote": "免费 · 无垃圾邮件 · 仅发布提醒",
+      "waitlistNote": "免费 · 无需账号 · 没有每月上限",
       "githubCTA": "在 GitHub 上查看",
-      "newLink": "新功能：Zoom 和 Meet 中的课件截图，以及让笔记更整洁的魔法"
+      "newLink": "新功能：Zoom、Meet 和 Teams 中的课件截图，以及让笔记更整洁的魔法"
     },
     "problem": {
       "eyebrow": "痛点",
@@ -114,11 +114,11 @@
           "alt": "LessonScriptor 侧边栏：一页课件截图位于两行转录文字之间"
         },
         {
-          "tag": "Zoom · Google Meet",
+          "tag": "Zoom · Meet · Teams",
           "title": "线上课堂里，截下的是共享屏幕",
-          "desc": "在 Chrome 里用 Zoom 或 Google Meet 上研讨课？现在截图会截取共享的课件，而不是某位参会者的摄像头画面或整个会议窗口。",
+          "desc": "在 Chrome 里用 Zoom、Google Meet 或 Microsoft Teams 上研讨课？现在截图会截取共享的课件，而不是某位参会者的摄像头画面或整个会议窗口。",
           "points": [
-            "适用于浏览器版 Zoom 和 Google Meet（不支持 Zoom 桌面客户端）",
+            "适用于浏览器版 Zoom、Google Meet 和 Microsoft Teams（不支持它们的桌面客户端）",
             "自动选取屏幕上最大的画面：共享内容，而不是人脸",
             "转录和课件保存在同一份笔记里"
           ],

@@ -66,9 +66,9 @@
       "h1_em": "aulas",
       "h1_line3": ".",
       "subtitle": "O LessonScriptor transcreve suas aulas automaticamente — sejam aulas EAD no AVA da faculdade ou videoaulas presenciais gravadas. Foque em entender, não em escrever. Feito para estudantes, pessoas com TDAH e todos que aprendem melhor lendo junto.",
-      "waitlistNote": "Grátis · Sem spam · Só alerta de lançamento",
+      "waitlistNote": "Grátis · Sem conta · Sem limite mensal",
       "githubCTA": "Ver no GitHub",
-      "newLink": "Novidade: capturas no Zoom e no Meet, e a Mágica para anotações organizadas"
+      "newLink": "Novidade: capturas no Zoom, no Meet e no Teams, e a Mágica para anotações organizadas"
     },
     "problem": {
       "eyebrow": "O problema",
@@ -114,11 +114,11 @@
           "alt": "Painel lateral do LessonScriptor com um slide da aula capturado entre duas linhas da transcrição"
         },
         {
-          "tag": "Zoom · Google Meet",
+          "tag": "Zoom · Meet · Teams",
           "title": "Em aulas por videochamada, a captura pega a tela compartilhada",
-          "desc": "Seminário no Zoom ou no Google Meet pelo Chrome? Agora a captura mostra os slides compartilhados, e não a câmera de um participante ou a janela inteira da reunião.",
+          "desc": "Seminário no Zoom, no Google Meet ou no Microsoft Teams pelo Chrome? Agora a captura mostra os slides compartilhados, e não a câmera de um participante ou a janela inteira da reunião.",
           "points": [
-            "Funciona com Zoom e Google Meet no navegador (não no aplicativo do Zoom para computador)",
+            "Funciona com Zoom, Google Meet e Microsoft Teams no navegador (não nos aplicativos para computador)",
             "Pega o que ocupa mais espaço na tela: a apresentação, não os rostos",
             "Transcrição e slides nas mesmas anotações"
           ],

@@ -100,7 +100,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
       'Export to .txt, .md, clipboard, or Google Drive',
       'Per-line timestamps and session history',
       'Video screenshots inside the transcript, anchored to the moment they were taken',
-      'Screenshots of the shared screen in Zoom and Google Meet in the browser',
+      'Screenshots of the shared screen in Zoom, Google Meet and Microsoft Teams in the browser',
       'Magic (beta, AI modes): format, clean up, organize and summarize the transcript',
       'Privacy-first: no account, transcripts saved in your browser',
     ],

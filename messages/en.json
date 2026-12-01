@@ -66,9 +66,9 @@
       "h1_em": "lectures",
       "h1_line3": "again.",
       "subtitle": "LessonScriptor transcribes your lectures automatically — so you can focus on understanding, not writing. Built for students, ADHD learners, and anyone who learns better by reading along.",
-      "waitlistNote": "Free · No spam · Launch alert only",
+      "waitlistNote": "Free · No account · No monthly cap",
       "githubCTA": "View on GitHub",
-      "newLink": "New: slide screenshots in Zoom and Meet, and Magic for tidy notes"
+      "newLink": "New: slide screenshots in Zoom, Meet and Teams, and Magic for tidy notes"
     },
     "problem": {
       "eyebrow": "The problem",
@@ -114,11 +114,11 @@
           "alt": "LessonScriptor side panel with a lecture slide captured between two lines of the transcript"
         },
         {
-          "tag": "Zoom · Google Meet",
+          "tag": "Zoom · Meet · Teams",
           "title": "In live classes, it captures the shared screen",
-          "desc": "Seminar on Zoom or Google Meet in Chrome? A screenshot now grabs the slides being shared, not a camera tile or the whole meeting window.",
+          "desc": "Seminar on Zoom, Google Meet or Microsoft Teams in Chrome? A screenshot now grabs the slides being shared, not a camera tile or the whole meeting window.",
           "points": [
-            "Works with Zoom and Google Meet in the browser (not the Zoom desktop app)",
+            "Works with Zoom, Google Meet and Microsoft Teams in the browser (not their desktop apps)",
             "It picks what fills the most screen: the share, not the faces",
             "Your transcript and the slides end up in the same notes"
           ],
