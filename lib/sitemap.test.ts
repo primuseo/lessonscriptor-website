@@ -3,7 +3,7 @@ import fs from 'fs'
 import path from 'path'
 import sitemap from '@/app/sitemap'
 import { BLOG_SLUGS } from '@/content/blog/_registry'
-import { getLocalizedSlug } from '@/content/blog/_slug-map'
+import { BLOG_LOCALES, getLocalizedSlug } from '@/content/blog/_slug-map'
 import { LOCALES, SITE_URL } from '@/lib/seo'
 import { PRIVACY_UPDATED, TERMS_UPDATED, isoFromEnglishDate, legalDate } from '@/lib/legal-dates'
 
@@ -13,7 +13,9 @@ const STATIC_PAGE_COUNT = 14
 
 describe('sitemap.xml', () => {
   it('lists every page in every locale, once', () => {
-    expect(entries).toHaveLength((STATIC_PAGE_COUNT + BLOG_SLUGS.length) * LOCALES.length)
+    // Locales without translated posts (it) list neither the blog index nor posts.
+    const noBlog = LOCALES.length - BLOG_LOCALES.length
+    expect(entries).toHaveLength(STATIC_PAGE_COUNT * LOCALES.length - noBlog + BLOG_SLUGS.length * BLOG_LOCALES.length)
     expect(byUrl.size).toBe(entries.length)
   })
 
@@ -28,6 +30,14 @@ describe('sitemap.xml', () => {
     expect(byUrl.has(`${SITE_URL}/de/lehrer`)).toBe(true)
     expect(byUrl.has(`${SITE_URL}/fr/sous-titres-en-direct-chrome`)).toBe(true)
     expect(byUrl.has(`${SITE_URL}/fr/live-captions-chrome`)).toBe(false)
+    expect(byUrl.has(`${SITE_URL}/it/sbobinare-lezioni`)).toBe(true)
+    expect(byUrl.has(`${SITE_URL}/it/lecture-transcription`)).toBe(false)
+  })
+
+  it('lists no Italian blog URLs while the posts are English only', () => {
+    expect(BLOG_LOCALES).not.toContain('it')
+    expect(entries.some((e) => e.url.startsWith(`${SITE_URL}/it/blog`))).toBe(false)
+    expect(byUrl.has(`${SITE_URL}/it`)).toBe(true)
   })
 
   it('leaves out noindex and utility pages', () => {

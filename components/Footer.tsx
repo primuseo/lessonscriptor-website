@@ -1,13 +1,12 @@
 import { useTranslations } from 'next-intl'
 import NextLink from 'next/link'
 import { Link } from '@/navigation'
-import { getLocalizedSlug } from '@/content/blog/_slug-map'
+import { blogIndexPath, blogPostPath } from '@/content/blog/_slug-map'
 
 export default function Footer({ locale }: { locale: string }) {
   const t = useTranslations('footer')
   const s = useTranslations('site')
   const updates = useTranslations('whatsNew')
-  const base = `/${locale}`
 
   return (
     <footer className="bg-primary dark:bg-card text-primary-foreground/40 dark:text-card-foreground/40 py-14 px-4">
@@ -47,11 +46,11 @@ export default function Footer({ locale }: { locale: string }) {
           <div>
             <div className="text-primary-foreground dark:text-card-foreground font-semibold text-sm mb-4">{t('resources')}</div>
             <ul className="space-y-2 text-sm">
-              <li><Link href="/blog" className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">{t('blog')}</Link></li>
+              <li><NextLink href={blogIndexPath(locale)} className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">{t('blog')}</NextLink></li>
               <li><Link href="/whats-new" className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">{updates('h1')}</Link></li>
-              <li><NextLink href={`${base}/blog/${getLocalizedSlug('how-to-transcribe-lecture-videos', locale)}`} className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">How to Transcribe Lectures</NextLink></li>
-              <li><NextLink href={`${base}/blog/${getLocalizedSlug('how-to-take-notes-with-adhd', locale)}`} className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">Note-taking for ADHD</NextLink></li>
-              <li><NextLink href={`${base}/blog/${getLocalizedSlug('best-chrome-extensions-live-captions', locale)}`} className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">Best Chrome Live Captions</NextLink></li>
+              <li><NextLink href={blogPostPath('how-to-transcribe-lecture-videos', locale)} className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">How to Transcribe Lectures</NextLink></li>
+              <li><NextLink href={blogPostPath('how-to-take-notes-with-adhd', locale)} className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">Note-taking for ADHD</NextLink></li>
+              <li><NextLink href={blogPostPath('best-chrome-extensions-live-captions', locale)} className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">Best Chrome Live Captions</NextLink></li>
               <li><Link href="/onboarding" className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">{t('guide')}</Link></li>
               <li><Link href="/contact" className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">{t('support')}</Link></li>
               <li><Link href="/privacy" className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">{t('privacy')}</Link></li>
@@ -67,6 +66,7 @@ export default function Footer({ locale }: { locale: string }) {
               <li><Link href="/" locale="es" className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">Español</Link></li>
               <li><Link href="/" locale="pt" className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">Português</Link></li>
               <li><Link href="/" locale="de" className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">Deutsch</Link></li>
+              <li><Link href="/" locale="it" className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">Italiano</Link></li>
               <li><Link href="/" locale="zh" className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">中文</Link></li>
             </ul>
           </div>

@@ -4,7 +4,7 @@ import { signUnsubscribeToken } from './unsubscribe-token'
 const SITE_URL = 'https://lessonscriptor.com'
 const CHROME_STORE_URL = 'https://chromewebstore.google.com/detail/lessonscriptor/apofgfejefeeepabfbaabdijnokbpcgp'
 
-export const SUPPORTED_LOCALES = ['en', 'fr', 'es', 'de', 'pt', 'zh'] as const
+export const SUPPORTED_LOCALES = ['en', 'fr', 'es', 'de', 'pt', 'it', 'zh'] as const
 export type Locale = (typeof SUPPORTED_LOCALES)[number]
 
 export function resolveLocale(raw: unknown): Locale {
@@ -119,6 +119,24 @@ const TEMPLATES: Record<Locale, Template> = {
     signoff: 'Pierre e Victoria',
     unsubscribe: 'Prefere não receber mais e-mails nossos? {url}',
   },
+  it: {
+    subject: 'Ti diamo il benvenuto su LessonScriptor 🎓: un saluto da Pierre e Victoria',
+    greetingNamed: 'Ciao {name},',
+    greetingAnon: 'Ciao,',
+    intro: 'Siamo Pierre e Victoria, le due persone dietro LessonScriptor. Grazie di cuore per aver preso un pacchetto di crediti Audio scheda. Siamo un team piccolissimo: ogni persona che si fida di noi ci fa davvero piacere.',
+    ready: 'È tutto pronto: i tuoi crediti ti aspettano quando vuoi.',
+    keyIntro: "La tua chiave di licenza: {key}. Incollala nell'estensione LessonScriptor per attivare la trascrizione con l'IA.",
+    leadIn: 'Hai appena iniziato, quindi non ti chiediamo ancora una recensione :) Però costruiamo LessonScriptor su quello che ci raccontano le persone che lo usano, quindi tienilo a mente:',
+    bullets: [
+      "Qualcosa non è chiaro o non funziona? Rispondi pure a questa email.",
+      'Qualcosa che lo renderebbe più adatto al tuo modo di studiare o lavorare? Vogliamo saperlo.',
+      'Anche una prima impressione di una riga ci aiuta.',
+    ],
+    replies: 'Le risposte arrivano direttamente a noi due, e rispondiamo personalmente a ognuna.',
+    closing: "Grazie per esserci fin dall'inizio: per noi conta molto.",
+    signoff: 'Pierre e Victoria',
+    unsubscribe: 'Preferisci non ricevere più email da noi? {url}',
+  },
   zh: {
     subject: '欢迎使用 LessonScriptor 🎓 — 来自 Pierre 和 Victoria 的问候',
     greetingNamed: '你好 {name}，',
@@ -206,6 +224,17 @@ const REPEAT_TEMPLATES: Record<Locale, RepeatTemplate> = {
     closing: 'Obrigado novamente por confiar em nós pela segunda vez — isso significa muito.',
     signoff: 'Pierre e Victoria',
     unsubscribe: 'Prefere não receber mais e-mails nossos? {url}',
+  },
+  it: {
+    subject: 'Grazie di aver scelto di nuovo LessonScriptor 🎓',
+    greetingNamed: 'Ciao {name},',
+    greetingAnon: 'Ciao,',
+    intro: 'Siamo ancora Pierre e Victoria: grazie davvero per aver preso un altro pacchetto di crediti Audio scheda. Rivederti qui per noi significa tanto.',
+    keyReminder: 'Ecco di nuovo la tua chiave di licenza, se ti serve: {key}',
+    reviewAsk: 'Se LessonScriptor ti è stato utile per lo studio o il lavoro, una breve recensione sul Chrome Web Store ci aiuterebbe davvero: {storeUrl}',
+    closing: 'Grazie ancora per aver scelto di fidarti di noi una seconda volta.',
+    signoff: 'Pierre e Victoria',
+    unsubscribe: 'Preferisci non ricevere più email da noi? {url}',
   },
   zh: {
     subject: '感谢你再次选择 LessonScriptor 🎓',

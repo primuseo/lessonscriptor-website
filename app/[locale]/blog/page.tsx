@@ -1,11 +1,15 @@
 import { Metadata } from 'next'
+import { notFound } from 'next/navigation'
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server'
 import { getAllPostsMeta } from '@/lib/blog'
 import { BLOG_CATEGORIES } from '@/content/blog/_registry'
 import CategoryFilter from '@/components/blog/CategoryFilter'
 import CTASection from '@/components/CTASection'
+import { BLOG_LOCALES } from '@/content/blog/_slug-map'
 
-const LOCALES = ['en', 'fr', 'es', 'pt', 'de', 'zh']
+// Only locales with translated posts (see BLOG_LOCALES); the middleware sends the
+// others to /en/blog.
+const LOCALES: readonly string[] = BLOG_LOCALES
 
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({ locale }))
@@ -47,6 +51,7 @@ export default async function BlogHubPage({
 }: {
   params: { locale: string }
 }) {
+  if (!LOCALES.includes(locale)) notFound()
   unstable_setRequestLocale(locale)
   const t = await getTranslations('blog.hub')
   const posts = getAllPostsMeta(locale)

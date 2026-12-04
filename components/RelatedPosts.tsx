@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { getPost } from '@/lib/blog'
-import { getLocalizedSlug } from '@/content/blog/_slug-map'
+import { blogLocale, blogPostPath } from '@/content/blog/_slug-map'
 
 export default function RelatedPosts({
   slugs,
@@ -14,7 +14,7 @@ export default function RelatedPosts({
   readMore: string
 }) {
   const posts = slugs
-    .map(slug => ({ slug, post: getPost(slug, locale) }))
+    .map(slug => ({ slug, post: getPost(slug, blogLocale(locale)) }))
     .filter(({ post }) => post !== null)
 
   if (posts.length === 0) return null
@@ -25,7 +25,7 @@ export default function RelatedPosts({
         <h2 className="text-2xl font-bold text-foreground mb-8 text-center">{heading}</h2>
         <div className="grid md:grid-cols-3 gap-6">
           {posts.map(({ slug, post }) => {
-            const href = `/${locale}/blog/${getLocalizedSlug(slug, locale)}`
+            const href = blogPostPath(slug, locale)
             const intro = typeof post!.intro === 'string'
               ? post!.intro
               : (post!.intro as any).text || (post!.intro as any).paragraph_1 || ''

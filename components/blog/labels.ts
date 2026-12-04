@@ -8,6 +8,7 @@ const LABELS: Record<string, LabelSet> = {
   es: { platform: 'Plataforma', freeTier: 'Plan gratuito', price: 'Precio', bestFor: 'Ideal para', limitations: 'Limitaciones', effort: 'Esfuerzo', cost: 'Coste', setup: 'Configuración' },
   pt: { platform: 'Plataforma', freeTier: 'Plano gratuito', price: 'Preço', bestFor: 'Ideal para', limitations: 'Limitações', effort: 'Esforço', cost: 'Custo', setup: 'Configuração' },
   de: { platform: 'Plattform', freeTier: 'Kostenlose Version', price: 'Preis', bestFor: 'Ideal für', limitations: 'Einschränkungen', effort: 'Aufwand', cost: 'Kosten', setup: 'Einrichtung' },
+  it: { platform: 'Piattaforma', freeTier: 'Versione gratuita', price: 'Prezzo', bestFor: 'Ideale per', limitations: 'Limiti', effort: 'Impegno', cost: 'Costo', setup: 'Configurazione' },
   zh: { platform: '平台', freeTier: '免费版', price: '价格', bestFor: '适合', limitations: '局限', effort: '投入', cost: '费用', setup: '设置' },
 }
 

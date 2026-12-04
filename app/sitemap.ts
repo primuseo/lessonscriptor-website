@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next'
 import { BLOG_SLUGS } from '@/content/blog/_registry'
-import { getLocalizedSlug } from '@/content/blog/_slug-map'
+import { BLOG_LOCALES, getLocalizedSlug } from '@/content/blog/_slug-map'
 import { getPathname } from '@/navigation'
 import { getPost } from '@/lib/blog'
 import { LOCALES, SITE_URL } from '@/lib/seo'
@@ -66,13 +66,16 @@ const withDate = (url: string, lastModified?: string): MetadataRoute.Sitemap[num
 export default function sitemap(): MetadataRoute.Sitemap {
   const out: MetadataRoute.Sitemap = []
   for (const locale of LOCALES) {
+    const hasBlog = (BLOG_LOCALES as readonly string[]).includes(locale)
     for (const page of STATIC_PAGES) {
+      // A locale without translated posts has no blog of its own (it redirects to /en/blog).
+      if (page === '/blog' && !hasBlog) continue
       // getPathname resolves localized paths (e.g. /fr/sous-titres-en-direct-chrome).
       // The home page's canonical is /<locale> with no trailing slash.
       const url = page === '/' ? `${SITE_URL}/${locale}` : `${SITE_URL}${getPathname({ locale: locale as Locale, href: page as Href })}`
       out.push(withDate(url, pageDate(page, locale)))
     }
-    for (const slug of BLOG_SLUGS) {
+    for (const slug of hasBlog ? BLOG_SLUGS : []) {
       out.push(withDate(`${SITE_URL}/${locale}/blog/${getLocalizedSlug(slug, locale)}`, postDate(slug, locale)))
     }
   }

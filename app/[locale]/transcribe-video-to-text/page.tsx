@@ -5,7 +5,7 @@ import CTASection from '@/components/CTASection'
 import RelatedPosts from '@/components/RelatedPosts'
 import { getPathname } from '@/navigation'
 
-const LOCALES = ['en', 'fr', 'es', 'pt', 'de', 'zh'] as const
+const LOCALES = ['en', 'fr', 'es', 'pt', 'de', 'it', 'zh'] as const
 const CANONICAL_PATH = '/transcribe-video-to-text'
 const BASE = 'https://lessonscriptor.com'
 

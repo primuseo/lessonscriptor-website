@@ -40,6 +40,13 @@ const MESSAGES: Record<Locale, { title: string; done: string; invalid: string; c
     confirm: 'Remover {email} dos e-mails da LessonScriptor?',
     button: 'Confirmar cancelamento',
   },
+  it: {
+    title: 'LessonScriptor',
+    done: 'Disiscrizione completata. Non riceverai più email da noi a questo indirizzo.',
+    invalid: 'Questo link di disiscrizione non è valido o è scaduto.',
+    confirm: 'Vuoi disiscrivere {email} dalle email di LessonScriptor?',
+    button: 'Conferma la disiscrizione',
+  },
   zh: {
     title: 'LessonScriptor',
     done: '已为你取消订阅，我们不会再向该地址发送邮件。',

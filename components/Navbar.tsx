@@ -1,9 +1,12 @@
 'use client'
 import { useTranslations } from 'next-intl'
-import { Link, useRouter } from '@/navigation'
+import { Link, useRouter, routing } from '@/navigation'
 import { useState } from 'react'
 import { ChevronDownIcon } from '@heroicons/react/24/outline'
 import ThemeToggle from './ThemeToggle'
+import { blogLocale } from '@/content/blog/_slug-map'
+
+type SiteLocale = (typeof routing.locales)[number]
 
 const LOCALES = [
   { code: 'en', label: 'EN' },
@@ -11,6 +14,7 @@ const LOCALES = [
   { code: 'es', label: 'ES' },
   { code: 'pt', label: 'PT' },
   { code: 'de', label: 'DE' },
+  { code: 'it', label: 'IT' },
   { code: 'zh', label: '中文' },
 ]
 
@@ -38,7 +42,7 @@ export default function Navbar({ locale }: { locale: string }) {
             <Link href="/live-captions-chrome" className="whitespace-nowrap text-foreground/60 no-underline hover:text-foreground transition-colors">{t('liveCaptions')}</Link>
             <Link href="/for-adhd-students" className="whitespace-nowrap text-foreground/60 no-underline hover:text-foreground transition-colors">{t('forAdhd')}</Link>
             <Link href="/for-teachers" className="whitespace-nowrap text-foreground/60 no-underline hover:text-foreground transition-colors">{t('forTeachers')}</Link>
-            <Link href="/blog" className="whitespace-nowrap text-foreground/60 no-underline hover:text-foreground transition-colors">{t('blog')}</Link>
+            <Link href="/blog" locale={blogLocale(locale) as SiteLocale} className="whitespace-nowrap text-foreground/60 no-underline hover:text-foreground transition-colors">{t('blog')}</Link>
             <Link href="/contact" className="whitespace-nowrap text-foreground/60 no-underline hover:text-foreground transition-colors">{t('contact')}</Link>
           </div>
 
@@ -91,7 +95,7 @@ export default function Navbar({ locale }: { locale: string }) {
           <Link href="/live-captions-chrome" className="block text-sm text-foreground/60 hover:text-foreground py-2">{t('liveCaptions')}</Link>
           <Link href="/for-adhd-students" className="block text-sm text-foreground/60 hover:text-foreground py-2">{t('forAdhd')}</Link>
           <Link href="/for-teachers" className="block text-sm text-foreground/60 hover:text-foreground py-2">{t('forTeachers')}</Link>
-          <Link href="/blog" className="block text-sm text-foreground/60 hover:text-foreground py-2">{t('blog')}</Link>
+          <Link href="/blog" locale={blogLocale(locale) as SiteLocale} className="block text-sm text-foreground/60 hover:text-foreground py-2">{t('blog')}</Link>
           <Link href="/contact" className="block text-sm text-foreground/60 hover:text-foreground py-2">{t('contact')}</Link>
           <div className="flex items-center gap-2 pt-2">
             {LOCALES.map(l => (

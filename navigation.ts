@@ -2,7 +2,7 @@ import { createNavigation } from 'next-intl/navigation'
 import { defineRouting } from 'next-intl/routing'
 
 export const routing = defineRouting({
-  locales: ['en', 'fr', 'es', 'pt', 'de', 'zh'],
+  locales: ['en', 'fr', 'es', 'pt', 'de', 'it', 'zh'],
   defaultLocale: 'en',
   localePrefix: 'always',
   // Every URL carries its locale, so the NEXT_LOCALE cookie adds nothing;
@@ -16,6 +16,7 @@ export const routing = defineRouting({
       es: '/transcribir-video-youtube',
       pt: '/transcrever-video-youtube',
       de: '/youtube-video-transkribieren',
+      it: '/trascrivere-video-youtube',
       zh: '/transcribe-youtube-video',
     },
     '/live-captions-chrome': {
@@ -24,6 +25,7 @@ export const routing = defineRouting({
       es: '/subtitulos-en-directo-chrome',
       pt: '/legendas-ao-vivo-chrome',
       de: '/live-untertitel-chrome',
+      it: '/sottotitoli-in-tempo-reale-chrome',
       zh: '/live-captions-chrome',
     },
     '/transcribe-video-to-text': {
@@ -32,6 +34,7 @@ export const routing = defineRouting({
       es: '/transcribir-video-a-texto',
       pt: '/transcrever-video-para-texto',
       de: '/video-in-text-transkribieren',
+      it: '/trascrivere-video-in-testo',
       zh: '/transcribe-video-to-text',
     },
     '/compare/otter-ai-alternative': {
@@ -40,6 +43,7 @@ export const routing = defineRouting({
       es: '/comparar/alternativa-otter-ai',
       pt: '/comparar/alternativa-otter-ai',
       de: '/vergleich/otter-ai-alternative',
+      it: '/confronto/alternativa-otter-ai',
       zh: '/compare/otter-ai-alternative',
     },
     '/for-adhd-students': {
@@ -48,6 +52,7 @@ export const routing = defineRouting({
       es: '/estudiantes-tdah',
       pt: '/estudantes-tdah',
       de: '/adhs-studenten',
+      it: '/studenti-adhd',
       zh: '/for-adhd-students',
     },
     '/for-teachers': {
@@ -56,6 +61,7 @@ export const routing = defineRouting({
       es: '/profesores',
       pt: '/professores',
       de: '/lehrer',
+      it: '/insegnanti',
       zh: '/for-teachers',
     },
     '/lecture-transcription': {
@@ -64,6 +70,7 @@ export const routing = defineRouting({
       es: '/transcripcion-de-clases',
       pt: '/transcricao-de-aulas',
       de: '/vorlesung-transkribieren',
+      it: '/sbobinare-lezioni',
       zh: '/lecture-transcription',
     },
     '/blog': '/blog',

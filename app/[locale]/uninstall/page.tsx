@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 import { Suspense } from 'react'
 import UninstallForm from '@/components/UninstallForm'
 
-const locales = ['en', 'fr', 'es', 'pt', 'de', 'zh']
+const locales = ['en', 'fr', 'es', 'pt', 'de', 'it', 'zh']
 
 export async function generateMetadata({ params: { locale } }: { params: { locale: string } }): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'uninstall' })

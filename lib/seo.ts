@@ -1,8 +1,8 @@
 import { getPathname } from '@/navigation'
-import { getLocalizedSlug } from '@/content/blog/_slug-map'
+import { blogPostPath } from '@/content/blog/_slug-map'
 
 export const SITE_URL = 'https://lessonscriptor.com'
-export const LOCALES = ['en', 'fr', 'es', 'pt', 'de', 'zh'] as const
+export const LOCALES = ['en', 'fr', 'es', 'pt', 'de', 'it', 'zh'] as const
 
 type Href = Parameters<typeof getPathname>[0]['href']
 
@@ -33,7 +33,7 @@ export function localizeHref(url: string | undefined, locale: string): string | 
   const path = '/' + parts.join('/')
   if (parts[0] === 'images' || parts[0] === 'downloads') return url
   if (parts[0] === 'blog' && parts[1]) {
-    return `/${locale}/blog/${getLocalizedSlug(parts[1], locale)}${suffix}`
+    return `${blogPostPath(parts[1], locale)}${suffix}`
   }
   try {
     return getPathname({ locale: locale as (typeof LOCALES)[number], href: path as Href }) + suffix

@@ -3,14 +3,16 @@ import { notFound } from 'next/navigation'
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server'
 import { getPost } from '@/lib/blog'
 import { BLOG_SLUGS } from '@/content/blog/_registry'
-import { getCanonicalSlug, getLocalizedSlug } from '@/content/blog/_slug-map'
+import { BLOG_LOCALES, getCanonicalSlug, getLocalizedSlug } from '@/content/blog/_slug-map'
 import BlogSectionRenderer from '@/components/blog/BlogSectionRenderer'
 import TldrSection from '@/components/blog/TldrSection'
 import SummarySection from '@/components/blog/SummarySection'
 import { Paragraphs } from '@/components/blog/InlineMarkdown'
 import CTASection from '@/components/CTASection'
 
-const LOCALES = ['en', 'fr', 'es', 'pt', 'de', 'zh']
+// Only locales with translated posts (see BLOG_LOCALES); the middleware sends the
+// others to /en/blog.
+const LOCALES: readonly string[] = BLOG_LOCALES
 
 export function generateStaticParams() {
   return BLOG_SLUGS.flatMap((slug) =>
@@ -129,6 +131,7 @@ export default async function BlogPostPage({
 }: {
   params: { locale: string; slug: string }
 }) {
+  if (!LOCALES.includes(locale)) notFound()
   unstable_setRequestLocale(locale)
   const t = await getTranslations('blog')
   const canonical = getCanonicalSlug(slug, locale) || slug

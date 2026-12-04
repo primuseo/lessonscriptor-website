@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 import { Link } from '@/navigation'
 import ThankYouLicenseKey from '@/components/ThankYouLicenseKey'
 
-const locales = ['en', 'fr', 'es', 'pt', 'de', 'zh']
+const locales = ['en', 'fr', 'es', 'pt', 'de', 'it', 'zh']
 
 export async function generateMetadata({ params: { locale } }: { params: { locale: string } }): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'thankYou' })

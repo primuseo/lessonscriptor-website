@@ -239,3 +239,23 @@ export function getCanonicalSlug(localizedSlug: string, locale: string): string 
   }
   return null
 }
+
+// Locales whose blog posts are translated. A site locale missing here (it) has
+// no blog of its own yet: its pages link to the English posts, the middleware
+// sends /it/blog/* to /en/blog/* with a temporary redirect, and the sitemap and
+// hreflang leave it out. Add the locale here once its posts exist.
+export const BLOG_LOCALES = ['en', 'fr', 'es', 'pt', 'de', 'zh'] as const
+
+export function blogLocale(locale: string): string {
+  return (BLOG_LOCALES as readonly string[]).includes(locale) ? locale : 'en'
+}
+
+/** Path of a post in the reader's locale, or in English when that locale has no blog. */
+export function blogPostPath(canonicalSlug: string, locale: string): string {
+  const l = blogLocale(locale)
+  return `/${l}/blog/${getLocalizedSlug(canonicalSlug, l)}`
+}
+
+export function blogIndexPath(locale: string): string {
+  return `/${blogLocale(locale)}/blog`
+}

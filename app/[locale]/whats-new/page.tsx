@@ -10,7 +10,7 @@ type Release = {
 
 export async function generateMetadata({ params: { locale } }: { params: { locale: string } }): Promise<Metadata> {
   const path = '/whats-new'
-  const locales = ['en', 'fr', 'es', 'pt', 'de', 'zh']
+  const locales = ['en', 'fr', 'es', 'pt', 'de', 'it', 'zh']
   const t = await getTranslations({ locale, namespace: 'whatsNew' })
   return {
     title: t('h1'),
@@ -26,7 +26,7 @@ export async function generateMetadata({ params: { locale } }: { params: { local
 }
 
 export async function generateStaticParams() {
-  return ['en', 'fr', 'es', 'pt', 'de', 'zh'].map(locale => ({ locale }))
+  return ['en', 'fr', 'es', 'pt', 'de', 'it', 'zh'].map(locale => ({ locale }))
 }
 
 export default async function WhatsNewPage({ params: { locale } }: { params: { locale: string } }) {

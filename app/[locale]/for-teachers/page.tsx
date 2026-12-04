@@ -11,6 +11,7 @@ export async function generateMetadata({ params: { locale } }: { params: { local
     es: 'profesores',
     pt: 'professores',
     de: 'lehrer',
+    it: 'insegnanti',
     zh: 'for-teachers',
   }
   const t = await getTranslations({ locale, namespace: 'forTeachers' })

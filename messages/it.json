@@ -1,0 +1,1681 @@
+{
+  "site": {
+    "name": "LessonScriptor",
+    "domain": "lessonscriptor.com",
+    "tagline": "Trascrizione accurata delle lezioni per chi studia online",
+    "description": "LessonScriptor trascrive le tue lezioni in automatico. Gratis per sempre. Pensato per chi studia, per studenti con ADHD e per chiunque impari meglio leggendo mentre ascolta.",
+    "installCTA": "Installa gratis — Estensione per Chrome",
+    "learnMore": "Scopri di più",
+    "free": "Gratis",
+    "premium": "Premium",
+    "tryFree": "Prova gratis",
+    "cta": {
+      "title": "Perché studiare non dovrebbe voler dire scrivere tutto",
+      "titleEm": "a mano",
+      "subtitle": "Gratis da installare. Gratis da usare. Pensato per chi studia e merita strumenti migliori."
+    },
+    "faqSection": {
+      "eyebrow": "Assistenza",
+      "title": "Domande frequenti",
+      "titleEm": ""
+    },
+    "footerInstall": "Installa gratis",
+    "footerPrivacy": "Nessun tracciamento · Nessun cookie"
+  },
+  "nav": {
+    "features": "Funzionalità",
+    "pricing": "Prezzi",
+    "youtube": "YouTube",
+    "liveCaptions": "Sottotitoli in tempo reale",
+    "transcribeVideo": "Trascrivi video",
+    "blog": "Blog",
+    "compare": "vs Otter.ai",
+    "forAdhd": "Studenti con ADHD",
+    "contact": "Contatti",
+    "toggleDarkMode": "Attiva/disattiva tema scuro",
+    "forTeachers": "Per docenti"
+  },
+  "footer": {
+    "product": "Prodotto",
+    "resources": "Risorse",
+    "languages": "Lingue",
+    "privacy": "Privacy",
+    "terms": "Condizioni",
+    "github": "GitHub",
+    "support": "Assistenza",
+    "guide": "Guida all'uso",
+    "copyright": "© 2026 LessonScriptor",
+    "tagline": "Smetti di scrivere. Inizia a imparare.",
+    "blog": "Blog"
+  },
+  "home": {
+    "meta": {
+      "title": "trascrizione accurata delle lezioni per chi studia online",
+      "ogTitle": "non perdere più una parola delle tue lezioni"
+    },
+    "editing": {
+      "eyebrow": "Modifica in tempo reale",
+      "title": "Modifica mentre",
+      "titleEm": "guardi",
+      "desc": "Evidenzia in 5 colori, metti in grassetto i termini chiave, aggiungi titoli ed elenchi puntati: trasforma una trascrizione grezza in appunti pronti per lo studio, senza lasciare il video."
+    },
+    "hero": {
+      "badge": "Estensione gratuita per Chrome",
+      "h1_line1": "Non perdere più",
+      "h1_line2": "una parola delle tue",
+      "h1_em": "lezioni",
+      "h1_line3": "online",
+      "subtitle": "LessonScriptor trascrive le tue lezioni in automatico, così puoi concentrarti sul capire e non sullo scrivere. Che la lezione sia sulla piattaforma e-learning del tuo ateneo o su YouTube, è pensato per chi studia, per studenti con ADHD e per chiunque impari meglio leggendo mentre ascolta.",
+      "waitlistNote": "Gratis · Senza account · Nessun limite mensile",
+      "githubCTA": "Vedi su GitHub",
+      "newLink": "Novità: screenshot delle slide in Zoom, Meet e Teams, e Magia per appunti in ordine"
+    },
+    "problem": {
+      "eyebrow": "Il problema",
+      "title_line1": "Il cervello fa fatica a scrivere e",
+      "title_line2": "ascoltare",
+      "title_em": "nello stesso momento",
+      "subtitle": "Le lezioni vanno veloci. Gli appunti restano indietro. Finisci per scegliere tra capire e prendere nota, e in entrambi i casi qualcosa si perde.",
+      "items": [
+        {
+          "title": "Mano stanca, parole perse",
+          "desc": "Per stare al passo scrivi così in fretta che gli appunti restano incompleti, o illeggibili."
+        },
+        {
+          "title": "Con l'ADHD è ancora più difficile",
+          "desc": "Dividere l'attenzione tra ascoltare e scrivere sfinisce. Qualcosa sfugge sempre."
+        },
+        {
+          "title": "Lezioni in un'altra lingua",
+          "desc": "Seguire una lezione veloce in una lingua che non è la tua raddoppia il carico cognitivo."
+        },
+        {
+          "title": "Niente appunti, niente studio",
+          "desc": "Senza appunti scritti, ripassare per l'appello vuol dire riguardare tutta la lezione da capo."
+        }
+      ]
+    },
+    "newFeatures": {
+      "eyebrow": "Novità in LessonScriptor",
+      "title": "Slide, lezioni dal vivo",
+      "titleEm": "e appunti in ordine",
+      "subtitle": "Tre cose che abbiamo aggiunto di recente, partendo da quello che ci hanno chiesto gli studenti che usano LessonScriptor.",
+      "freeNote": "La modalità gratuita resta gratuita: senza account, senza limite mensile, e gli screenshot funzionano anche lì. La modalità IA e Magia sono facoltative.",
+      "items": [
+        {
+          "tag": "Modalità gratuita e IA",
+          "title": "Cattura la slide nel punto in cui viene spiegata",
+          "desc": "Clicca sul pulsante della fotocamera e LessonScriptor inserisce un fotogramma del video nella trascrizione, nel momento esatto del clic. Quello che è stato detto prima resta sopra, quello che viene dopo compare sotto.",
+          "points": [
+            "Ogni screenshot riporta il minutaggio del video: cliccalo per tornare a quel punto",
+            "Elimina qualsiasi screenshot con ×",
+            "Gli export in Markdown mantengono le immagini"
+          ],
+          "alt": "Pannello laterale di LessonScriptor con una slide della lezione catturata tra due righe della trascrizione"
+        },
+        {
+          "tag": "Zoom · Meet · Teams",
+          "title": "Nelle lezioni dal vivo cattura lo schermo condiviso",
+          "desc": "Un seminario su Zoom, Google Meet o Microsoft Teams in Chrome? Ora lo screenshot prende le slide condivise, non il riquadro di una webcam o l'intera finestra della riunione.",
+          "points": [
+            "Funziona con Zoom, Google Meet e Microsoft Teams nel browser (non con le app desktop)",
+            "Sceglie ciò che occupa più spazio sullo schermo: la condivisione, non i volti",
+            "Trascrizione e slide finiscono negli stessi appunti"
+          ],
+          "alt": "Una videochiamata in Chrome con una slide condivisa, e la stessa slide catturata nella trascrizione di LessonScriptor"
+        },
+        {
+          "tag": "Beta · modalità IA",
+          "title": "Magia trasforma una trascrizione grezza in appunti puliti",
+          "desc": "Basta un clic nel menu Magia. Formatta crea paragrafi ordinati, Ripulisci toglie gli ehm, le ripetizioni e le frasi lasciate a metà, e Organizza aggiunge titoli per argomento. Le parole di chi tiene la lezione restano le stesse, e puoi sempre annullare.",
+          "points": [
+            "Appunti: un breve riassunto, i punti chiave e i termini chiave, a partire da quello che è stato detto davvero",
+            "Prompt personalizzato: chiedi un quiz, delle flashcard o una traduzione",
+            "Inclusa con le ore IA e durante la prova gratuita della modalità IA. Magia non consuma le tue ore."
+          ],
+          "alt": "Il menu Magia di LessonScriptor e poi la stessa trascrizione dopo Ripulisci e Organizza, con i titoli per argomento"
+        }
+      ]
+    },
+    "origin": {
+      "eyebrow": "La nostra storia",
+      "title_line1": "Nato sul",
+      "title_em": "tavolo della cucina",
+      "lede": "Siamo Victoria e Pierre, una coppia del sud della Francia. Victoria studia antropologia online: ogni lezione, ogni seminario, ogni workshop seguito da casa in streaming. Pierre ama creare cose con il codice. È nato come progetto parallelo, per vedere se una piccola estensione per Chrome potesse dare una mano, ed è diventato qualcosa che secondo noi dovrebbe essere alla portata di tutti.",
+      "p1": "Le giornate di Victoria sono ore e ore di videolezioni una dopo l'altra. Prendere appunti mentre guardava voleva dire perdere il filo. Tornare indietro, riscrivere, riguardare. Appunti troppo scarni per studiarci sopra, o troppo frettolosi per rileggerli. In più Victoria ha l'ADHD, e dividere l'attenzione tra ascoltare e scrivere per lei non è solo difficile: è sfiancante.",
+      "p2": "Così Pierre ha iniziato a scrivere codice e Victoria ha provato ogni versione: ha rotto cose, ha dato il suo parere, ha spiegato cosa mancava davvero. Sera dopo sera, un portatile accanto all'altro.",
+      "close": "Questo è il risultato. Lo mettiamo a disposizione di tutti perché nessuno dovrebbe dover scegliere tra ascoltare e scrivere. Se ti è utile anche solo una volta, ne è valsa la pena.",
+      "sig": "Victoria e Pierre · Sud della Francia · 2026"
+    },
+    "who": {
+      "eyebrow": "Per chi è",
+      "title": "Pensato per chi impara leggendo mentre ascolta",
+      "items": [
+        {
+          "title": "Studenti",
+          "desc": "Lezioni universitarie, corsi online, MOOC: cattura tutto senza perdere il filo di quello che viene detto.",
+          "tag": "La modalità gratuita basta e avanza"
+        },
+        {
+          "title": "Studenti con ADHD",
+          "desc": "Leggere mentre ascolti riduce molto il carico cognitivo. Basta perdere il filo a metà lezione.",
+          "tag": "Accessibilità prima di tutto"
+        },
+        {
+          "title": "Chi studia in un'altra lingua",
+          "desc": "Segui lezioni in una seconda lingua? La trascrizione che compare in tempo reale ti aiuta a seguire senza perdere una parola.",
+          "tag": "Qualsiasi lingua"
+        },
+        {
+          "title": "Corsi online e università telematiche",
+          "desc": "Udemy, Coursera, tutorial su YouTube, le videolezioni della tua università telematica: trasforma qualsiasi video in appunti modificabili in cui puoi cercare, in automatico.",
+          "tag": "Qualsiasi sito video"
+        }
+      ]
+    },
+    "features": {
+      "eyebrow": "Cosa fa",
+      "title_line1": "Tutto quello che ti serve.",
+      "title_line2": "Niente di superfluo",
+      "items": [
+        {
+          "title": "Una precisione di cui fidarti",
+          "desc": "L'audio viene inviato a blocchi: 10 secondi in modalità Normale, 30 secondi in modalità Ottimale per una precisione ancora maggiore. Un breve ritardo, ma un testo molto più preciso di qualsiasi alternativa in tempo reale.",
+          "chips": [
+            "Modalità Normale",
+            "Modalità Ottimale",
+            "Alta precisione"
+          ]
+        },
+        {
+          "title": "Un vero editor di appunti",
+          "desc": "Non limitarti a leggere: lavora direttamente sulla trascrizione. Evidenzia le frasi chiave, metti i termini in grassetto, aggiungi titoli ed elenchi puntati, togli le parti che non ti servono. La maggior parte degli studenti finisce gli appunti prima che la lezione sia finita.",
+          "chips": [
+            "Evidenziatore",
+            "Grassetto",
+            "Titoli",
+            "• Elenchi puntati",
+            "Salvataggio automatico"
+          ]
+        },
+        {
+          "title": "Esporta dove vuoi",
+          "desc": "Scarica in .txt o .md, oppure copia negli appunti. I tuoi appunti, nel formato che preferisci.",
+          "chips": [
+            ".txt",
+            ".md",
+            "Appunti di sistema"
+          ]
+        },
+        {
+          "title": "14 lingue",
+          "desc": "Inglese, francese, spagnolo, arabo, hindi e altre ancora. Trascrivi nella lingua della lezione: ideale se segui lezioni in una lingua che non è la tua.",
+          "chips": [
+            "Arabo incluso",
+            "Hindi incluso"
+          ]
+        },
+        {
+          "title": "Privacy prima di tutto",
+          "desc": "Nessun account, nessuna registrazione conservata. In modalità gratuita il lavoro lo fa il riconoscimento vocale di Chrome e nulla arriva ai nostri server. Le tue trascrizioni restano nel tuo browser.",
+          "chips": [
+            "Salvato nel browser",
+            "Senza registrazione"
+          ]
+        },
+        {
+          "title": "Cronologia delle sessioni",
+          "desc": "Tutte le trascrizioni passate vengono salvate in automatico. Riprendi da dove avevi lasciato: non si perde mai nulla.",
+          "chips": [
+            "Salvataggio automatico",
+            "Cronologia delle sessioni"
+          ]
+        }
+      ]
+    },
+    "worksEverywhere": {
+      "eyebrow": "Compatibilità",
+      "title_line1": "Funziona ovunque",
+      "title_line2": "ci sia audio",
+      "subtitle": "Piattaforme interne dell'università, video protetti, siti pubblici: se l'audio esce dal tuo computer, possiamo trascriverlo.",
+      "platforms": [
+        {
+          "title": "Piattaforme universitarie",
+          "desc": "Moodle, Canvas, Blackboard, Panopto: quelle senza download, senza sottotitoli e senza aiuto. Se il video si riproduce nel browser, lo trascriviamo."
+        },
+        {
+          "title": "Siti video pubblici",
+          "desc": "YouTube, Coursera, Udemy: tutti i classici. Ma anche qualsiasi player incorporato su qualsiasi sito, per quanto poco conosciuto o fuori standard."
+        },
+        {
+          "title": "Funziona con le cuffie",
+          "desc": "La modalità IA cattura l'audio della scheda direttamente dal browser: niente microfono, niente altoparlanti. Studia alle 2 di notte senza disturbare nessuno."
+        }
+      ],
+      "explainerEyebrow": "Come le due modalità catturano l'audio",
+      "explainerFree": "La modalità gratuita usa il microfono per captare l'audio che esce dagli altoparlanti. Funziona su tutte le piattaforme, ma il volume conta: alza il volume del sistema per una precisione migliore.",
+      "explainerAI": "La modalità IA cattura direttamente l'audio della scheda del browser, senza passare dal microfono. Audio pulito con le cuffie, a qualsiasi volume, su qualsiasi piattaforma protetta."
+    },
+    "pricing": {
+      "eyebrow": "Prezzi",
+      "title_line1": "Gratis per sempre. Paghi solo",
+      "title_line2": "quello che trascrivi",
+      "subtitle": "Inizia gratis con il microfono. Ricarica quando ti serve la trascrizione con l'IA: nessun abbonamento, nessuna scadenza.",
+      "whyPay": "Perché la modalità IA è a pagamento?",
+      "whyPayDesc": "La modalità gratuita usa il riconoscimento vocale integrato nel browser, che Google fornisce a Chrome senza costi per noi: per questo è immediata e gratuita. La modalità IA invia l'audio a un modello di IA nel cloud di ultima generazione, e questa elaborazione ha un costo reale. Te lo giriamo in modo trasparente: i crediti si consumano secondo per secondo dal tuo pacchetto, non scadono mai, e scegli tu quanto in fretta usarli in base alla modalità di trascrizione.",
+      "freeLabel": "Gratis",
+      "freeEngine": "Riconoscimento vocale del browser",
+      "freePrice": "0 $",
+      "freePriceSuffix": "per sempre",
+      "freeDesc": "Usa il motore vocale integrato nel browser e il tuo microfono. Nulla viene inviato ai server di LessonScriptor.",
+      "freeFeatures": [
+        "Trascrizione tramite microfono",
+        "Modifica completa: evidenziatore, grassetto, titoli, elenchi puntati",
+        "Export in .txt, .md, appunti di sistema",
+        "14 lingue",
+        "Cronologia delle sessioni e salvataggio automatico",
+        "Screenshot del video nella trascrizione"
+      ],
+      "freeMuted": [
+        "Funziona con le cuffie",
+        "Precisione dell'IA nel cloud",
+        "Magia (beta)"
+      ],
+      "freeCaveat": "L'audio deve uscire dagli altoparlanti: il microfono deve sentirlo.",
+      "premiumLabel": "Modalità IA: paghi solo quello che usi",
+      "premiumEngine": "Trascrizione con l'IA",
+      "noSubCallout": "Nessun abbonamento. Nessun \"ho dimenticato di disdire\". I crediti non scadono mai.",
+      "costCallout": "Compri un pacchetto una volta sola. Le ore si consumano secondo per secondo mentre trascrivi, quindi quando ti fermi non sprechi nulla. Più grande è il pacchetto, più basso è il prezzo all'ora.",
+      "headphonesCallout": "Funziona con le cuffie. L'audio della scheda viene catturato direttamente: niente microfono, niente altoparlanti.",
+      "packs": [
+        {
+          "hours": "5h",
+          "basePrice": 5,
+          "basePer": 1,
+          "per": "pagamento unico · nessuna scadenza"
+        },
+        {
+          "hours": "15h",
+          "basePrice": 12,
+          "basePer": 0.8,
+          "per": "pagamento unico · nessuna scadenza",
+          "save": 3
+        },
+        {
+          "hours": "30h",
+          "basePrice": 21,
+          "basePer": 0.7,
+          "per": "pagamento unico · nessuna scadenza",
+          "badge": "Il più scelto",
+          "save": 9
+        }
+      ],
+      "premiumFeatures": [
+        "Tutto quello che c'è nella versione gratuita, modifica completa inclusa",
+        "Magia (beta): Formatta, Ripulisci, Organizza, Appunti e prompt personalizzati, senza consumare le tue ore",
+        "Motore IA nel cloud: molto più preciso del riconoscimento vocale del browser",
+        "Audio diretto dalla scheda: funziona con qualsiasi paio di cuffie",
+        "Più precisione con accenti diversi e rumori di fondo",
+        "Ore consumate secondo per secondo: quando ti fermi non sprechi nulla",
+        "I crediti non scadono mai: ricarica quando vuoi",
+        "10 minuti di tolleranza se i crediti finiscono a metà lezione"
+      ],
+      "currencyDisclaimer": "I prezzi indicati sono stime. L'importo finale viene convertito da Stripe al tasso di cambio del momento, al pagamento.",
+      "paymentProcessor": "Pagamenti elaborati in modo sicuro da Stripe.",
+      "footnote": "Compri una volta, usi quando vuoi. Un semestre intero a 2 ore a settimana (30 h) è un solo pacchetto da 30 h: 21 $ (≈ 19 €), meno di un pasto in mensa a settimana.",
+      "installFreeBtn": "Installa gratis",
+      "getAIBtn": "Acquista ore IA →",
+      "comparison": {
+        "eyebrow": "Confronto",
+        "title": "Quanto costa davvero un semestre di lezioni",
+        "subtitle": "30 ore di trascrizione con l'IA: 2 ore di lezione a settimana per un semestre di 15 settimane. Concorrenti al prezzo mensile di listino.",
+        "semesterRow": "Costo per un semestre (30 h)",
+        "packsDetail": "Un pacchetto da 30 h, pagato una volta",
+        "monthsDetail": "{months} mesi × {price}",
+        "rows": [
+          {
+            "label": "Abbonamento",
+            "ls": "Nessuno, paghi una volta",
+            "otter": "Mensile o annuale",
+            "notta": "Mensile o annuale",
+            "turboscribe": "Mensile o annuale"
+          },
+          {
+            "label": "Paghi anche d'estate e durante le pause",
+            "ls": "Mai",
+            "otter": "Sì, con il piano annuale",
+            "notta": "Sì, con il piano annuale",
+            "turboscribe": "Sì, con il piano annuale"
+          },
+          {
+            "label": "Ore non usate",
+            "ls": "Non scadono mai",
+            "otter": "Si azzerano ogni mese",
+            "notta": "Si azzerano ogni mese",
+            "turboscribe": "Illimitate finché l'abbonamento è attivo"
+          },
+          {
+            "label": "Piano gratuito",
+            "ls": "Illimitato (riconoscimento vocale del browser)",
+            "otter": "300 min/mese, 30 min per registrazione",
+            "notta": "120 min/mese, 3 min per registrazione",
+            "turboscribe": "3 file al giorno, 30 min ciascuno"
+          }
+        ],
+        "honestNote": "Trascrivi più di 30 ore al mese? Un abbonamento illimitato come TurboScribe può costare meno. LessonScriptor è pensato per chi studia e non vuole pagare i mesi senza lezioni.",
+        "sources": "Prezzi mensili di listino in USD, verificati a ottobre 2026 su otter.ai, notta.ai e turboscribe.ai. I prezzi dei concorrenti possono cambiare. Otter.ai, Notta e TurboScribe sono marchi dei rispettivi proprietari."
+      }
+    },
+    "quickstart": {
+      "eyebrow": "Inizia subito",
+      "title_line1": "Pronto all'uso",
+      "title_line2": "in 60 secondi",
+      "subtitle": "Nessun account. Nessuna configurazione. Installi e parti.",
+      "schemaName": "Come iniziare a trascrivere le lezioni con LessonScriptor",
+      "steps": [
+        {
+          "n": "1",
+          "title": "Installa l'estensione",
+          "desc": "Aggiungila a Chrome dal Chrome Web Store. Non serve registrarsi.",
+          "tag": "Chrome Web Store"
+        },
+        {
+          "n": "2",
+          "title": "Apri un video qualsiasi",
+          "desc": "Vai su YouTube, Coursera, Udemy: qualsiasi sito con una videolezione.",
+          "tag": "Qualsiasi sito video"
+        },
+        {
+          "n": "3",
+          "title": "Premi Avvia",
+          "desc": "Clicca sull'icona dell'estensione, apri il pannello laterale e premi Avvia. Tutto qui.",
+          "tag": "Si apre il pannello laterale"
+        }
+      ]
+    },
+    "resources": {
+      "eyebrow": "Risorse utili",
+      "title_line1": "Vai più a fondo.",
+      "title_line2": "Scopri di più",
+      "subtitle": "Guide pratiche su come prendere appunti, concentrarsi e scegliere gli strumenti di studio, scritte per chi ragiona in modo diverso.",
+      "browseAll": "Vedi tutti gli articoli",
+      "posts": [
+        {
+          "slug": "best-apps-adhd-students-2026",
+          "title": "Le 12 migliori app per studenti con ADHD nel 2026",
+          "desc": "Un kit completo per appunti, concentrazione, gestione delle attività e memoria."
+        },
+        {
+          "slug": "how-to-take-notes-with-adhd",
+          "title": "Come prendere appunti con l'ADHD",
+          "desc": "Perché il cervello non riesce ad ascoltare e scrivere nello stesso momento, e cosa fare invece."
+        },
+        {
+          "slug": "how-to-focus-online-lectures-adhd",
+          "title": "Come mantenere la concentrazione durante le lezioni online con l'ADHD",
+          "desc": "6 strategie basate su studi scientifici e gli strumenti migliori per non perdere il filo."
+        },
+        {
+          "slug": "adhd-note-taking-template",
+          "title": "Il modello per prendere appunti con l'ADHD",
+          "desc": "Un modello gratuito, pensato per chi ha l'ADHD e ispirato al metodo Cornell."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "FAQ e risoluzione dei problemi",
+      "title_line1": "Domande frequenti",
+      "title_em": "",
+      "items": [
+        {
+          "q": "Come funzionano i crediti?",
+          "a": "Acquista un pacchetto di crediti e riceverai una chiave di licenza via email. Apri le impostazioni dell'estensione, inserisci la chiave e i crediti si attivano subito. Si consumano secondo per secondo mentre trascrivi: quando ti fermi non sprechi nulla."
+        },
+        {
+          "q": "Ho perso il codice di attivazione. Cosa faccio?",
+          "a": "Controlla la tua casella di posta: la chiave ti è stata inviata al momento dell'acquisto. La chiave non è legata a un dispositivo: funziona su qualsiasi computer, resta valida anche se reinstalli l'estensione e i crediti rimasti vengono sempre conservati. Pensala come un credito prepagato, non come una licenza per un singolo dispositivo."
+        },
+        {
+          "q": "La trascrizione è nella lingua sbagliata.",
+          "a": "Prima di iniziare, controlla di aver scelto la lingua giusta nelle impostazioni dell'estensione. Se hai cambiato lingua a metà sessione, ferma la trascrizione, scegli la lingua giusta e ricomincia. Per cambiare lingua il motore vocale ha bisogno di ripartire da zero."
+        },
+        {
+          "q": "La trascrizione non funziona proprio.",
+          "a": "Prova questi passaggi nell'ordine: (1) Controlla che l'estensione sia aggiornata: cerca gli aggiornamenti in chrome://extensions. (2) Ricarica l'estensione disattivandola e riattivandola. (3) Ricarica la pagina con il video. (4) Controlla la connessione a internet: la modalità IA ne ha bisogno. (5) Se usi la modalità microfono, controlla che il volume del sistema sia abbastanza alto (80% o più) e di aver dato all'estensione il permesso di usare il microfono."
+        },
+        {
+          "q": "La modalità microfono non capta l'audio.",
+          "a": "Quasi sempre è un problema di volume. La modalità gratuita funziona se il microfono sente gli altoparlanti: più alto è il volume del sistema, meglio capta. Su un MacBook Air di solito serve un volume più alto che su un MacBook Pro. Controlla anche di aver consentito all'estensione l'accesso al microfono."
+        },
+        {
+          "q": "Posso trascrivere più video nello stesso momento?",
+          "a": "Sì, ma solo con la modalità IA. La modalità IA cattura l'audio scheda per scheda, quindi ogni video va per conto suo. La modalità gratuita (microfono) capta tutto quello che esce dagli altoparlanti, quindi mescolare più fonti audio confonde la trascrizione."
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "Scrivici",
+      "title_line1": "Aiutaci a creare qualcosa",
+      "title_line2": "che ti piaccia",
+      "title_em": "davvero",
+      "subtitle": "Questa estensione è nata da un bisogno reale. Se hai idee, trovi un bug o vuoi solo salutarci, scrivici: leggiamo tutto.",
+      "options": [
+        {
+          "title": "Suggerimenti di funzionalità",
+          "desc": "Manca qualcosa? Dicci cosa la renderebbe più utile per te."
+        },
+        {
+          "title": "Segnalazione di bug",
+          "desc": "Qualcosa non funziona? Vogliamo saperlo: più dettagli ci dai, meglio è."
+        },
+        {
+          "title": "Solo un saluto",
+          "desc": "Ci fa davvero piacere sapere come la usi. Lasciaci due righe."
+        }
+      ],
+      "form": {
+        "name": "Il tuo nome",
+        "email": "tua@email.com",
+        "topic": "Argomento…",
+        "feature": "Suggerimento di funzionalità",
+        "bug": "Segnalazione di bug",
+        "question": "Domanda",
+        "hi": "Solo un saluto",
+        "message": "Il tuo messaggio…",
+        "send": "Invia →"
+      }
+    }
+  },
+  "youtube": {
+    "h1": "Trascrizione video YouTube in tempo reale, direttamente in Chrome",
+    "subtitle": "Ottieni una trascrizione live e modificabile di qualsiasi video YouTube direttamente in Chrome, senza copia e incolla e senza cambiare scheda. Modalità gratuita inclusa.",
+    "answer": "LessonScriptor è un'estensione gratuita per Chrome che trascrive i video YouTube in tempo reale. Installala dal Chrome Web Store, apri un video YouTube, clicca sull'icona di LessonScriptor per aprire il pannello laterale e avvia il video. La trascrizione compare subito accanto al video: puoi modificarla, evidenziarla ed esportarla in Markdown o negli appunti. Funziona anche su Coursera, Udemy e in qualsiasi altra scheda di Chrome, non solo su YouTube.",
+    "useCases": {
+      "title": "Chi usa LessonScriptor per trascrivere video YouTube?",
+      "items": [
+        {
+          "icon": "🎓",
+          "title": "Chi studia all'università con le lezioni registrate",
+          "desc": "Molti atenei pubblicano le lezioni registrate su YouTube o le linkano su Moodle. LessonScriptor le trascrive in tempo reale: ottieni appunti in cui cercare senza dover rivedere tutto."
+        },
+        {
+          "icon": "🌍",
+          "title": "Chi impara una lingua con YouTube",
+          "desc": "Guardi video in inglese, spagnolo o tedesco? LessonScriptor trascrive in più di 14 lingue e la trascrizione ti aiuta con il lessico e con la comprensione allo stesso tempo."
+        },
+        {
+          "icon": "📚",
+          "title": "Chi segue corsi online su Coursera e Udemy",
+          "desc": "I video di Coursera e Udemy si riproducono in Chrome proprio come quelli di YouTube. LessonScriptor funziona su entrambi e ti dà una trascrizione modificabile per ogni corso a pagamento che segui."
+        }
+      ]
+    },
+    "methods": {
+      "title": "Come ottenere la trascrizione di un video YouTube: tutti i metodi a confronto",
+      "items": [
+        {
+          "method": "Sottotitoli integrati di YouTube",
+          "pros": "Gratis, niente da installare",
+          "cons": "Solo lettura, non modificabili, non disponibili su tutti i video, imprecisi quando sono generati automaticamente",
+          "verdict": "Vanno bene per seguire il testo"
+        },
+        {
+          "method": "LessonScriptor (questo strumento)",
+          "pros": "Modifica in diretta, evidenziazione, esportazione, funziona su qualsiasi video e non solo su YouTube, più di 14 lingue, modalità gratuita",
+          "cons": "Richiede l'installazione dell'estensione per Chrome",
+          "verdict": "Il migliore per studiare e imparare"
+        },
+        {
+          "method": "Strumenti che copiano la trascrizione",
+          "pros": "Rapidi per avere una copia statica",
+          "cons": "Niente trascrizione live, non in tempo reale, nessuna modifica, solo YouTube",
+          "verdict": "Vanno bene per archiviare"
+        }
+      ]
+    },
+    "steps": {
+      "title": "Passo per passo: trascrivere un video YouTube con LessonScriptor",
+      "items": [
+        "Installa LessonScriptor dal Chrome Web Store (gratis, un clic, senza registrazione).",
+        "Apri un video YouTube in Chrome.",
+        "Clicca sull'icona di LessonScriptor nella barra degli strumenti di Chrome per aprire il pannello laterale.",
+        "Avvia il video: la trascrizione parte da sola.",
+        "Modifica mentre guardi: clicca per aggiungere note, evidenzia i passaggi importanti, cancella le digressioni.",
+        "Alla fine esporta in Markdown: i tuoi appunti formattati sono pronti."
+      ]
+    },
+    "faq": {
+      "items": [
+        {
+          "q": "Posso scaricare la trascrizione di un video YouTube?",
+          "a": "Sì. Con LessonScriptor puoi esportare la trascrizione come file Markdown (.md) oppure copiarla negli appunti e incollarla in Notion, Google Docs o Obsidian. L'esportazione mantiene tutta la formattazione: grassetto, evidenziazioni, titoli."
+        },
+        {
+          "q": "C'è un modo per avere la trascrizione completa di un video YouTube?",
+          "a": "Sì. La trascrizione integrata di YouTube (clic su \"…\" → Mostra trascrizione) ti dà una copia in sola lettura, non modificabile, dei sottotitoli generati automaticamente, e non è disponibile per tutti i video. LessonScriptor crea una trascrizione completa e modificabile mentre il video va avanti, funziona su qualsiasi video e alla fine ti permette di esportare tutto il testo."
+        },
+        {
+          "q": "Che differenza c'è tra i sottotitoli automatici di YouTube e LessonScriptor?",
+          "a": "I sottotitoli automatici di YouTube sono in sola lettura, compaiono sopra il video senza poterli modificare e non sono disponibili su tutti i video. LessonScriptor trascrive in tempo reale in un pannello laterale modificabile: puoi correggere gli errori, evidenziare passaggi, aggiungere note ed esportare in Markdown. Funziona anche su Coursera, Udemy e qualsiasi altro video in Chrome, non solo su YouTube."
+        },
+        {
+          "q": "Funziona sui video YouTube senza sottotitoli?",
+          "a": "Sì. LessonScriptor non si basa sui sottotitoli di YouTube: trascrive l'audio vero e proprio in tempo reale. Quindi funziona sia che YouTube abbia generato i sottotitoli automatici per quel video, sia che non li abbia."
+        },
+        {
+          "q": "Posso trascrivere un video YouTube in francese o in spagnolo?",
+          "a": "Sì. LessonScriptor supporta più di 14 lingue. Nelle impostazioni dell'estensione scegli la lingua del video e la trascrizione segue quella lingua: utile per imparare una lingua o per le lezioni internazionali."
+        },
+        {
+          "q": "Posso trascrivere un video YouTube privato?",
+          "a": "Sì, se hai accesso al video. LessonScriptor trascrive qualsiasi video in riproduzione in una scheda di Chrome, compresi i video YouTube non in elenco o privati che puoi vedere con il tuo account. Non aggira nessuna restrizione di accesso: cattura solo l'audio di quello che è già in riproduzione sul tuo schermo."
+        },
+        {
+          "q": "C'è un limite di durata per i video YouTube?",
+          "a": "Nessun limite fisso. LessonScriptor trascrive in tempo reale mentre il video va avanti, quindi funziona con qualsiasi durata: da un tutorial di 5 minuti a una lezione di 3 ore."
+        }
+      ]
+    },
+    "metaTitle": "Trascrivere video YouTube in tempo reale, gratis in Chrome",
+    "metaDesc": "Trascrizione live e modificabile di qualsiasi video YouTube in Chrome. Modalità gratuita inclusa. Funziona anche su Coursera, Udemy e ogni scheda video."
+  },
+  "liveCaptions": {
+    "h1": "Sottotitoli in tempo reale su Chrome: modificabili, esportabili, multilingue",
+    "subtitle": "Aggiungi sottotitoli automatici in tempo reale, e modificabili, a qualsiasi video che guardi in Chrome. Gratis, privati e su ogni piattaforma, non solo YouTube.",
+    "answer": "LessonScriptor aggiunge sottotitoli live generati dall'IA a qualsiasi video in Chrome, in un pannello laterale. A differenza dei Sottotitoli in tempo reale integrati in Chrome, puoi modificarli ed esportarli, e funzionano in più di 14 lingue, anche con il lessico universitario che i sottotitoli del browser sbagliano.",
+    "vsChrome": {
+      "title": "LessonScriptor e i Sottotitoli in tempo reale di Chrome a confronto",
+      "rows": [
+        [
+          "Funzione",
+          "Sottotitoli in tempo reale di Chrome",
+          "LessonScriptor"
+        ],
+        [
+          "Trascrizione modificabile",
+          "No",
+          "Sì: clicca dove vuoi per modificare"
+        ],
+        [
+          "Esportazione degli appunti",
+          "No",
+          "Sì: Markdown, appunti"
+        ],
+        [
+          "Evidenziazione e formattazione",
+          "No",
+          "Sì: 5 colori, grassetto, titoli"
+        ],
+        [
+          "Vocabolario personalizzato",
+          "No",
+          "Sì: dizionario personale"
+        ],
+        [
+          "Lingue supportate",
+          "Solo inglese",
+          "Più di 14 lingue"
+        ],
+        [
+          "Funziona con le cuffie",
+          "Sì",
+          "Sì (modalità IA)"
+        ],
+        [
+          "Funziona su tutte le piattaforme video",
+          "Sì",
+          "Sì"
+        ],
+        [
+          "Prezzo",
+          "Gratis",
+          "Modalità gratuita + modalità IA a consumo"
+        ]
+      ]
+    },
+    "steps": {
+      "title": "Come attivare i sottotitoli in tempo reale su Chrome, passo per passo",
+      "items": [
+        "Installa LessonScriptor dal Chrome Web Store. È gratis, ci vogliono 10 secondi e non serve registrarsi.",
+        "Apri un video qualsiasi in Chrome: YouTube, Coursera, una registrazione Zoom, Google Meet, qualsiasi piattaforma.",
+        "Clicca sull'icona di LessonScriptor nella barra degli strumenti di Chrome per aprire il pannello laterale accanto al video.",
+        "Avvia il video. I sottotitoli compaiono da soli, in tempo reale, nel pannello laterale.",
+        "Clicca in qualsiasi punto della trascrizione per modificarla, correggere una parola o aggiungere una nota mentre guardi.",
+        "Usa le evidenziazioni per segnare i momenti chiave: 5 colori, grassetto e titoli per dare struttura agli appunti.",
+        "Alla fine esporta: copia negli appunti o scarica in Markdown, pronto per Notion, Obsidian o Google Docs."
+      ]
+    },
+    "useCases": {
+      "title": "Per cosa usare i sottotitoli in tempo reale su Chrome",
+      "items": [
+        {
+          "title": "Lezioni universitarie",
+          "description": "Segui le lezioni registrate o in diretta senza perdere una parola, anche sulla piattaforma e-learning del tuo ateneo. Modifica la trascrizione in tempo reale, evidenzia i concetti chiave ed esporta appunti ordinati quando la lezione finisce."
+        },
+        {
+          "title": "Video didattici su YouTube",
+          "description": "Trascrivi tutorial, corsi o documentari su YouTube mentre li guardi. Niente pause per riscrivere: evidenzi quello che conta e salti il resto."
+        },
+        {
+          "title": "Registrazioni Zoom e Teams",
+          "description": "LessonScriptor funziona su qualsiasi video riprodotto in una scheda di Chrome, comprese le registrazioni cloud di Zoom e i video di Teams. Hai i sottotitoli anche quando non è stata generata nessuna trascrizione."
+        },
+        {
+          "title": "Imparare le lingue",
+          "description": "Guarda video in una lingua straniera e ottieni i sottotitoli live in quella lingua. Supporta francese, spagnolo, tedesco, portoghese, cinese mandarino e altre 9 lingue: utile per capire gli accenti e arricchire il lessico."
+        },
+        {
+          "title": "ADHD e accessibilità",
+          "description": "Leggere i sottotitoli mentre ascolti aiuta molto a capire e a ricordare, per chi ha l'ADHD o difficoltà di elaborazione uditiva e per chi si trova in un ambiente rumoroso."
+        },
+        {
+          "title": "Corsi online e webinar",
+          "description": "Trascrivi Coursera, edX, Udemy o qualsiasi webinar live in Chrome. Dopo la sessione esporta gli appunti, con tutte le modifiche e le evidenziazioni."
+        }
+      ]
+    },
+    "faq": {
+      "items": [
+        {
+          "q": "Come si aggiungono i sottotitoli in tempo reale su Chrome?",
+          "a": "Installa LessonScriptor dal Chrome Web Store. Apri un video, clicca sull'icona dell'estensione per aprire il pannello laterale e avvia il video. I sottotitoli compaiono da soli, in tempo reale."
+        },
+        {
+          "q": "Chrome ha i sottotitoli in tempo reale integrati?",
+          "a": "Sì, Chrome ha una funzione di base per i sottotitoli live in Impostazioni → Accessibilità → Sottotitoli in tempo reale. Però supporta solo l'inglese, mostra un flusso di testo in sola lettura che non puoi modificare né esportare e se la cava male con il lessico tecnico. LessonScriptor supporta più di 14 lingue e ti dà una trascrizione completamente modificabile ed esportabile."
+        },
+        {
+          "q": "Come attivo gratis i sottotitoli in tempo reale su Chrome?",
+          "a": "Hai due opzioni. I Sottotitoli in tempo reale integrati in Chrome sono gratuiti, ma solo in inglese e non modificabili (Impostazioni → Accessibilità → Sottotitoli in tempo reale). Anche LessonScriptor ha una modalità gratuita: installalo dal Chrome Web Store e funziona subito, senza account. La modalità gratuita usa il microfono del tuo dispositivo per trascrivere."
+        },
+        {
+          "q": "I sottotitoli in tempo reale di Chrome funzionano con le cuffie?",
+          "a": "Sì. I Sottotitoli in tempo reale integrati in Chrome trascrivono l'audio riprodotto da Chrome stesso, non il microfono, quindi funzionano con le cuffie. Il limite è che il testo sparisce dopo due righe. Anche la modalità IA di LessonScriptor cattura l'audio della scheda e funziona con le cuffie, in più conserva una trascrizione modificabile ed esportabile. La modalità gratuita di LessonScriptor è diversa: ascolta dal microfono, quindi devi tenere accese le casse."
+        },
+        {
+          "q": "Posso avere i sottotitoli in tempo reale in lingue diverse dall'inglese su Chrome?",
+          "a": "I sottotitoli integrati in Chrome sono solo in inglese. LessonScriptor supporta più di 14 lingue, tra cui francese, spagnolo, tedesco, portoghese, cinese mandarino, italiano, olandese, polacco e altre. Scegli la lingua nelle impostazioni dell'estensione prima di avviare la trascrizione."
+        },
+        {
+          "q": "Perché i sottotitoli in tempo reale di Chrome sono imprecisi?",
+          "a": "I sottotitoli in tempo reale di Chrome usano un modello di riconoscimento vocale più vecchio, che gira sul dispositivo ed è pensato per il parlato generico, non per il lessico universitario o tecnico. La modalità IA di LessonScriptor usa un modello di IA più preciso e supporta un dizionario personale: puoi aggiungere nomi, termini e sigle che deve sempre riconoscere."
+        },
+        {
+          "q": "Posso esportare i sottotitoli in tempo reale di Chrome?",
+          "a": "I sottotitoli integrati in Chrome non si possono esportare né salvare: il testo sparisce quando il video si ferma. LessonScriptor salva la trascrizione completa man mano e ti permette di esportarla in Markdown, copiarla negli appunti o tenerla nell'estensione per dopo."
+        },
+        {
+          "q": "I sottotitoli in tempo reale di Chrome funzionano sulle registrazioni Zoom?",
+          "a": "I sottotitoli integrati in Chrome funzionano con qualsiasi audio riprodotto nel browser, comprese le registrazioni Zoom. Anche LessonScriptor funziona su qualsiasi video in riproduzione in una scheda di Chrome, con in più una trascrizione modificabile ed esportabile."
+        },
+        {
+          "q": "I sottotitoli in tempo reale di Chrome sono privati?",
+          "a": "I sottotitoli integrati in Chrome elaborano l'audio sul dispositivo: niente esce dal computer. La modalità gratuita di LessonScriptor è diversa: usa il servizio di riconoscimento vocale di Chrome, che invia l'audio a Google. La modalità IA invia l'audio a un modello di trascrizione nel cloud per una precisione maggiore, e nessun audio viene conservato dopo la trascrizione."
+        },
+        {
+          "q": "Perché la modalità gratuita non sente l'audio del video?",
+          "a": "La modalità gratuita ascolta dal microfono del dispositivo, e molti sistemi applicano una cancellazione dell'eco che filtra il suono in uscita dalle tue casse: così il microfono sente te, ma perde il video. Prova ad alzare la sensibilità in ingresso del microfono o a disattivare \"cancellazione dell'eco\" o \"soppressione del rumore\" nelle impostazioni del microfono del sistema o del browser. Se ancora non sente l'audio del video, passa alla modalità IA: cattura direttamente l'audio della scheda e non dipende dall'hardware del microfono."
+        }
+      ]
+    },
+    "metaTitle": "Sottotitoli in tempo reale su Chrome: modifica ed esporta",
+    "metaDesc": "Sottotitoli automatici in tempo reale e modificabili per qualsiasi video in Chrome. Gratis, privati, su ogni piattaforma, non solo YouTube.",
+    "relatedHeading": "Scopri di più sui sottotitoli in tempo reale in Chrome",
+    "readMore": "Leggi tutto"
+  },
+  "transcribeVideo": {
+    "h1": "Trascrivere video in testo: gratis e in tempo reale su Chrome",
+    "subtitle": "Trasforma qualsiasi video in testo mentre lo guardi: YouTube, lezioni registrate, Coursera, chiamate Zoom. Senza caricare file, senza account, senza abbonamento. Funziona direttamente in Chrome.",
+    "answer": "Il modo più veloce per trascrivere un video in testo è LessonScriptor, un'estensione gratuita per Chrome che converte in testo, in tempo reale, qualsiasi video riprodotto nel browser. Senza caricare file, senza account, senza abbonamento. Funziona anche su Coursera, Udemy, registrazioni Zoom e piattaforme universitarie come Moodle e Canvas. La modalità gratuita usa il riconoscimento vocale integrato in Chrome; la modalità IA usa modelli cloud della classe di Whisper, più precisi con accenti e lessico tecnico, in 14 lingue.",
+    "useCases": {
+      "title": "Quali video puoi trascrivere in testo?",
+      "items": [
+        {
+          "icon": "🎓",
+          "title": "Lezioni universitarie registrate",
+          "desc": "Trascrivi in tempo reale le videolezioni su Moodle, Canvas, Panopto o Blackboard, o sulla piattaforma e-learning del tuo ateneo. Niente da scaricare: se il video si riproduce in Chrome, LessonScriptor lo cattura."
+        },
+        {
+          "icon": "▶️",
+          "title": "Tutorial e corsi su YouTube",
+          "desc": "Converti in testo qualsiasi video YouTube mentre lo guardi. Modifica la trascrizione, evidenzia i punti chiave ed esporta in Notion, Obsidian o Google Docs."
+        },
+        {
+          "icon": "📹",
+          "title": "Registrazioni Zoom e Teams",
+          "desc": "Apri in Chrome una registrazione cloud di Zoom o un video di Microsoft Teams e trascrivilo direttamente. Funziona anche se l'originale non aveva sottotitoli."
+        },
+        {
+          "icon": "📁",
+          "title": "File MP4 e video sul computer",
+          "desc": "Trascina un file MP4 o MOV in una scheda di Chrome. LessonScriptor trascrive i file locali come i video online, senza caricare niente."
+        }
+      ]
+    },
+    "howItWorks": {
+      "title": "Come generare la trascrizione di un video YouTube in Chrome",
+      "subtitle": "Niente caricamenti. Niente attese. Niente abbonamenti.",
+      "steps": [
+        {
+          "n": "1",
+          "title": "Installa LessonScriptor dal Chrome Web Store",
+          "desc": "Gratis, un clic, senza registrazione. Ci vogliono meno di 30 secondi e funziona su qualsiasi browser Chrome."
+        },
+        {
+          "n": "2",
+          "title": "Apri un video e avvialo",
+          "desc": "Vai su YouTube, Coursera, una registrazione Zoom o qualsiasi video in Chrome. Clicca sull'icona di LessonScriptor per aprire il pannello laterale, poi avvia il video."
+        },
+        {
+          "n": "3",
+          "title": "Modifica ed esporta la trascrizione",
+          "desc": "La trascrizione compare in tempo reale. Clicca per modificarla, evidenzia i passaggi chiave, aggiungi titoli. Alla fine esporta in Markdown o copia negli appunti."
+        }
+      ]
+    },
+    "faq": {
+      "items": [
+        {
+          "q": "Qual è il miglior generatore gratuito di trascrizioni per YouTube?",
+          "a": "LessonScriptor è il miglior generatore gratuito di trascrizioni per YouTube. Installa l'estensione per Chrome, apri un video YouTube, clicca sull'icona per aprire il pannello laterale e avvia il video: la trascrizione si genera in tempo reale. Puoi modificarla, evidenziarla ed esportarla in Markdown. La modalità gratuita è gratis per sempre, senza registrazione."
+        },
+        {
+          "q": "Posso convertire un MP4 in testo?",
+          "a": "Sì. Apri il file MP4 in Chrome (trascinalo in una scheda di Chrome oppure aprilo da File → Apri file) e usa LessonScriptor per trascriverlo in tempo reale mentre lo riproduci."
+        },
+        {
+          "q": "Qual è il generatore di trascrizioni per YouTube più preciso?",
+          "a": "La modalità IA di LessonScriptor è il generatore di trascrizioni per YouTube più preciso: usa OpenAI Whisper, addestrato su 680.000 ore di parlato. La modalità gratuita usa la Web Speech API, precisa con contenuti generici e audio chiaro. Entrambe funzionano senza abbonamento."
+        },
+        {
+          "q": "Quanto tempo ci vuole per trascrivere un video?",
+          "a": "LessonScriptor trascrive in tempo reale: il testo compare mentre il video va avanti, quindi non devi aspettare. Per trascrivere un video di 1 ora ci vuole 1 ora."
+        },
+        {
+          "q": "LessonScriptor funziona offline?",
+          "a": "No. Entrambe le modalità hanno bisogno di una connessione a internet. La modalità gratuita usa il riconoscimento vocale integrato in Chrome, che gira sui server di Google, e la modalità IA invia l'audio a un modello di trascrizione nel cloud. Le trascrizioni salvate e la cronologia restano nel browser, quindi puoi aprirle ed esportarle anche offline."
+        },
+        {
+          "q": "Su quali piattaforme video funziona LessonScriptor?",
+          "a": "LessonScriptor funziona su qualsiasi video riprodotto in una scheda di Chrome: YouTube, Coursera, Udemy, registrazioni cloud di Zoom, registrazioni di Microsoft Teams, Moodle, Canvas, Panopto, Blackboard e file MP4 o MOV locali aperti in Chrome."
+        },
+        {
+          "q": "In quali lingue posso trascrivere un video?",
+          "a": "LessonScriptor supporta più di 14 lingue, tra cui inglese, francese, spagnolo, tedesco, portoghese, italiano, olandese, polacco, cinese mandarino, giapponese, arabo, hindi e altre. Scegli la lingua nelle impostazioni dell'estensione prima di avviare il video."
+        },
+        {
+          "q": "Posso sbobinare le lezioni su Moodle o sulla piattaforma e-learning del mio ateneo?",
+          "a": "Sì. LessonScriptor funziona con qualsiasi video in riproduzione in una scheda di Chrome, comprese le piattaforme universitarie protette da password come Moodle, Canvas, Panopto o Blackboard. Non devi estrarre nessun file."
+        },
+        {
+          "q": "LessonScriptor è meglio dei sottotitoli automatici di YouTube?",
+          "a": "Sui video YouTube entrambi funzionano in tempo reale. La differenza è che LessonScriptor crea una trascrizione esportabile e modificabile, mentre i sottotitoli di YouTube spariscono quando chiudi il video. LessonScriptor funziona anche su Coursera, Zoom, Udemy e sui file locali, non solo su YouTube."
+        },
+        {
+          "q": "Perché la modalità gratuita non sente l'audio del video?",
+          "a": "La modalità gratuita ascolta dal microfono del dispositivo, e molti sistemi applicano una cancellazione dell'eco che filtra il suono in uscita dalle tue casse: così il microfono sente te, ma perde il video. Prova ad alzare la sensibilità in ingresso del microfono o a disattivare \"cancellazione dell'eco\" o \"soppressione del rumore\" nelle impostazioni del microfono del sistema o del browser. Se ancora non sente l'audio del video, passa alla modalità IA: cattura direttamente l'audio della scheda e non dipende dall'hardware del microfono."
+        }
+      ]
+    },
+    "metaTitle": "Da video a testo: trascrizione video gratis e live in Chrome",
+    "metaDesc": "Trascrivere video in testo in tempo reale con l'IA: YouTube, lezioni, Coursera, Zoom. Estensione Chrome gratuita, senza upload né account. 50+ piattaforme.",
+    "relatedHeading": "Scopri di più sulla trascrizione video",
+    "readMore": "Leggi tutto",
+    "heroAriaLabel": "Introduzione: trascrivere video in testo",
+    "answerAriaLabel": "Risposta diretta",
+    "whyRealtime": {
+      "title": "Perché trascrivere un video in tempo reale?",
+      "intro": "La trascrizione in tempo reale cambia il modo di studiare. A differenza degli strumenti che ti fanno aspettare l'elaborazione in blocco, LessonScriptor genera il testo mentre il video va avanti: come i sottotitoli, ma esportabile e modificabile.",
+      "items": [
+        {
+          "title": "Niente attese, niente caricamenti",
+          "desc": "Con gli strumenti di trascrizione in blocco devi scaricare il video, aspettare l'elaborazione (a volte diversi minuti) e poi importare il testo. LessonScriptor trascrive direttamente nel browser, senza passaggi intermedi."
+        },
+        {
+          "title": "Privacy: nessuna registrazione, nessun account",
+          "desc": "LessonScriptor non salva mai file audio o video, e la modalità gratuita non richiede un account. La modalità gratuita usa il riconoscimento vocale integrato in Chrome (un servizio di Google) e le tue trascrizioni restano nel browser."
+        },
+        {
+          "title": "Funziona con le piattaforme universitarie protette",
+          "desc": "I video ospitati su una piattaforma e-learning universitaria (Moodle, Canvas, Panopto, Blackboard) non si possono scaricare. LessonScriptor li trascrive direttamente dalla scheda di Chrome, senza aggirare nessuna protezione."
+        },
+        {
+          "title": "Esporta in Notion, Obsidian o Google Docs",
+          "desc": "Alla fine esporta in Markdown o copia con un clic. Compatibile con tutti gli strumenti per prendere appunti: Notion, Obsidian, Google Docs o l'editor che preferisci."
+        }
+      ]
+    },
+    "comparison": {
+      "title": "LessonScriptor e altri strumenti di trascrizione video a confronto",
+      "intro": "Ci sono diversi modi per trascrivere un video in testo. Ecco come si colloca LessonScriptor rispetto alle alternative più diffuse:",
+      "colTool": "Strumento",
+      "colMethod": "Metodo",
+      "colFree": "Gratis?",
+      "colRealtime": "In tempo reale?",
+      "rows": [
+        {
+          "tool": "LessonScriptor",
+          "method": "Estensione per Chrome, trascrive durante la riproduzione",
+          "free": "✅ Sì (piano gratuito illimitato)",
+          "realtime": "✅ Sì"
+        },
+        {
+          "tool": "Otter.ai",
+          "method": "Registrazione audio, elaborazione nel cloud",
+          "free": "⚠️ Limitato (300 min/mese)",
+          "realtime": "✅ Sì (con l'app)"
+        },
+        {
+          "tool": "Sottotitoli di YouTube",
+          "method": "Solo sottotitoli automatici di YouTube",
+          "free": "✅ Sì",
+          "realtime": "✅ Sì (solo YouTube)"
+        },
+        {
+          "tool": "Whisper (in locale)",
+          "method": "Download + elaborazione offline",
+          "free": "✅ Sì (open source)",
+          "realtime": "❌ No"
+        },
+        {
+          "tool": "Rev / Trint",
+          "method": "Caricamento del file, trascrizione umana o con IA",
+          "free": "❌ A pagamento",
+          "realtime": "❌ No"
+        }
+      ],
+      "note": "Confronto aggiornato a maggio 2025. Prezzi e funzioni verificati sui siti ufficiali dei concorrenti."
+    }
+  },
+  "otterAlt": {
+    "h1": "La migliore alternativa a Otter.ai per chi studia",
+    "subtitle": "Cerchi un'alternativa a Otter.ai che funzioni nel browser, senza abbonamento e gratis per l'uso di tutti i giorni? È LessonScriptor.",
+    "answer": "Otter.ai costa 17 $ al mese e limita il piano gratuito a 300 minuti al mese: bastano più o meno per 5 lezioni. LessonScriptor è un'estensione di Chrome con una modalità gratuita senza limite mensile e una modalità IA a pagamento da circa 1 € all'ora, senza abbonamento. A differenza di Otter.ai, pensato per riunioni e chiamate Zoom, LessonScriptor funziona con qualsiasi video in Chrome: YouTube, Coursera, Udemy, portali universitari come Moodle o la piattaforma e-learning del tuo ateneo, e file video locali.",
+    "whenToUse": {
+      "title": "Quando scegliere Otter.ai e quando LessonScriptor?",
+      "otter": {
+        "heading": "Usa Otter.ai se…",
+        "items": [
+          "Devi trascrivere riunioni dal vivo su Zoom, Google Meet o Microsoft Teams",
+          "Vuoi riassunti automatici delle riunioni e azioni da fare generate dall'IA",
+          "Lavori in un team che condivide le note delle riunioni nel workspace di Otter",
+          "Registri soprattutto la tua voce: l'app mobile di Otter è ottima per dettare"
+        ]
+      },
+      "lessonscriptor": {
+        "heading": "Usa LessonScriptor se…",
+        "items": [
+          "Devi trascrivere videolezioni su YouTube, Coursera, Udemy o sui portali universitari",
+          "Vuoi uno strumento gratuito senza limite mensile di minuti",
+          "Preferisci pagare a consumo (~1 €/ora) invece di un abbonamento mensile fisso",
+          "Devi trascrivere in 14+ lingue, non solo in inglese",
+          "Vuoi modificare ed evidenziare la trascrizione mentre il video va avanti"
+        ]
+      }
+    },
+    "comparison": {
+      "title": "Otter.ai o LessonScriptor: confronto dettagliato",
+      "rows": [
+        [
+          "",
+          "Otter.ai",
+          "Notta",
+          "Tactiq",
+          "LessonScriptor"
+        ],
+        [
+          "Piano gratuito",
+          "Limitato (300 min/mese)",
+          "Limitato",
+          "Limitato",
+          "Modalità gratuita illimitata"
+        ],
+        [
+          "Abbonamento obbligatorio",
+          "Sì (da 17 $/mese)",
+          "Sì (da 14 $/mese)",
+          "Sì (da 12 $/mese)",
+          "No, paghi a consumo"
+        ],
+        [
+          "Funziona con qualsiasi video",
+          "No (solo riunioni)",
+          "No (solo riunioni)",
+          "No (solo riunioni)",
+          "Sì, qualsiasi video in Chrome"
+        ],
+        [
+          "Modifica in tempo reale",
+          "Base",
+          "No",
+          "No",
+          "Editor completo: evidenziatore, grassetto, titoli"
+        ],
+        [
+          "Formati di esportazione",
+          "TXT, DOCX, PDF",
+          "TXT, DOCX, PDF",
+          "TXT, DOCX",
+          "Markdown, appunti"
+        ],
+        [
+          "Estensione di Chrome",
+          "Sì (riunioni)",
+          "No",
+          "Sì (riunioni)",
+          "Sì, qualsiasi video"
+        ],
+        [
+          "Costo per 12 ore a semestre",
+          "~20 $/mese, ogni mese",
+          "~14 $/mese, ogni mese",
+          "~12 $/mese, ogni mese",
+          "~12 € in tutto"
+        ],
+        [
+          "Privacy (audio)",
+          "Inviato ai server di Otter",
+          "Inviato ai server di Notta",
+          "Inviato ai server di Tactiq",
+          "Modalità gratuita: riconoscimento vocale di Chrome (Google). Modalità IA: IA nel cloud, audio non conservato"
+        ]
+      ]
+    },
+    "faq": {
+      "items": [
+        {
+          "q": "Qual è la migliore alternativa gratuita a Otter.ai?",
+          "a": "LessonScriptor è la migliore alternativa gratuita a Otter.ai per chi studia. La modalità gratuita resta gratis per sempre, senza limite mensile di minuti: usa il microfono per captare l'audio di qualsiasi video in Chrome. Nessun abbonamento, nessuna registrazione."
+        },
+        {
+          "q": "Esiste un'alternativa a Otter.ai completamente gratuita e senza limiti?",
+          "a": "Sì. La modalità gratuita di LessonScriptor non ha un limite mensile di minuti, a differenza del piano gratuito di Otter.ai, fermo a 300 minuti al mese. La modalità gratuita di LessonScriptor usa il microfono e il riconoscimento vocale integrato in Chrome, che non ha limiti di utilizzo."
+        },
+        {
+          "q": "Esiste un'alternativa a Otter.ai che funziona su YouTube?",
+          "a": "Sì: LessonScriptor. A differenza di Otter.ai, pensato per riunioni e chiamate, LessonScriptor funziona con qualsiasi video in Chrome, tra cui YouTube, Coursera, Udemy, registrazioni Zoom e portali universitari."
+        },
+        {
+          "q": "Otter.ai funziona su YouTube?",
+          "a": "No. Otter.ai è pensato per le riunioni dal vivo: Zoom, Google Meet, Microsoft Teams e registrazioni in presenza con l'app mobile. Non trascrive video di YouTube, corsi Coursera o altri contenuti video nel browser. LessonScriptor funziona con tutti questi."
+        },
+        {
+          "q": "Chi è più preciso: Otter.ai o LessonScriptor?",
+          "a": "Per trascrivere riunioni, Otter.ai è nato apposta e funziona bene quando chi parla si sente chiaramente. Per i contenuti video (YouTube, lezioni, corsi) la modalità IA di LessonScriptor usa un modello di IA ad alta precisione, ottimizzato per questo contesto. La modalità gratuita di LessonScriptor usa la Web Speech API, un po' meno precisa di entrambi negli ambienti rumorosi."
+        },
+        {
+          "q": "Perché Otter.ai costa troppo per chi studia?",
+          "a": "Il piano Pro di Otter.ai parte da 17 $ al mese. Per chi deve trascrivere le lezioni solo durante il semestre, si arriva a oltre 100 $ all'anno. La modalità IA di LessonScriptor costa circa 1 € all'ora, senza abbonamento: un semestre intero da 12 ore costa circa 12 €."
+        }
+      ]
+    },
+    "metaTitle": "Alternativa gratis a Otter.ai per studenti, senza abbonamento",
+    "metaDesc": "LessonScriptor è la migliore alternativa gratuita a Otter.ai per chi studia: nessun limite mensile, funziona con ogni video in Chrome, IA a consumo."
+  },
+  "blog": {
+    "hub": {
+      "metaTitle": "Blog: studiare con l'ADHD, neurodivergenza e trascrizione",
+      "metaDesc": "Articoli basati su studi su appunti e ADHD, strumenti di studio per persone neurodivergenti e trascrizione video. Risorse gratuite per chi impara a modo suo.",
+      "eyebrow": "Blog",
+      "title": "Impara meglio, a modo tuo",
+      "subtitle": "Guide basate su studi scientifici su strategie di studio per l'ADHD, strumenti per chi impara in modo neurodivergente e consigli per trascrivere video.",
+      "all": "Tutti",
+      "readMore": "Leggi di più",
+      "minRead": "min di lettura"
+    },
+    "byAuthor": "Di {author}"
+  },
+  "contact": {
+    "h1": "Contattaci",
+    "subtitle": "Domande, feedback o ti serve aiuto? Ci fa piacere sentirti. Mandaci un messaggio e ti risponderemo il prima possibile.",
+    "name": "Nome",
+    "namePlaceholder": "Nome e cognome",
+    "email": "Email",
+    "emailPlaceholder": "tua@email.com",
+    "subject": "Oggetto",
+    "subjectPlaceholder": "Di cosa si tratta?",
+    "message": "Messaggio",
+    "messagePlaceholder": "Raccontaci cosa ti passa per la testa…",
+    "submit": "Invia messaggio",
+    "sending": "Invio in corso…",
+    "success": "Grazie, il tuo messaggio è stato inviato. Ti risponderemo presto.",
+    "error": "Qualcosa è andato storto. Controlla i dati inseriti e riprova.",
+    "directEmail": "Oppure scrivici direttamente a contact@lessonscriptor.com"
+  },
+  "privacy": {
+    "h1": "Informativa sulla privacy",
+    "lastUpdated": "Ultimo aggiornamento",
+    "whoWeAre": "Chi siamo",
+    "whoWeAreBody": "LessonScriptor è un'estensione di Chrome sviluppata e gestita da Pierre Girardot. Ci impegniamo a proteggere la tua privacy e a rispettare il Regolamento generale europeo sulla protezione dei dati (GDPR) e le altre leggi sulla privacy applicabili. Per qualsiasi domanda sulla privacy, scrivici a contact@lessonscriptor.com.",
+    "whatWeCollect": "Quali dati raccogliamo",
+    "whatWeCollectBody1": "Non c'è nessun account e nessuna registrazione. La modalità gratuita funziona senza che tu ci fornisca alcun dato personale. Conserviamo dati che ti riguardano sul nostro server solo se acquisti crediti, avvii la prova gratuita o ci invii un feedback, come descritto di seguito.",
+    "whatWeCollectMic": "Modalità microfono (gratuita): la trascrizione usa il riconoscimento vocale integrato nel browser (la Web Speech API). In Google Chrome questo servizio è fornito da Google, quindi l'audio captato dal microfono viene inviato al servizio vocale di Google per essere convertito in testo, secondo l'informativa sulla privacy di Google. Nessun audio viene inviato ai server di LessonScriptor né conservato su di essi. Le trascrizioni vengono salvate solo nella memoria locale del browser e non abbiamo accesso a esse.",
+    "whatWeCollectTab": "Modalità audio della scheda (modalità IA): l'audio della scheda del browser viene inviato a brevi blocchi, tramite il server di LessonScriptor, a Groq (api.groq.com) per essere trascritto con un modello Whisper. Se Groq non è temporaneamente disponibile, il blocco viene inviato invece a OpenAI (api.openai.com). Il nostro server inoltra l'audio e il testo risultante, ma non conserva né l'uno né l'altro. Se l'anteprima in tempo reale è attiva (lo è per impostazione predefinita), lo stesso audio della scheda viene inviato anche al servizio di riconoscimento vocale del browser (Google, in Chrome) per mostrare subito una bozza del testo. Le trascrizioni vengono salvate solo nel browser.",
+    "whatWeCollectMagic": "Magia (modalità IA, per chi acquista e durante la prova gratuita): quando usi uno strumento di Magia, il testo della trascrizione su cui lo usi e l'eventuale prompt personalizzato che scrivi vengono inviati, tramite il server di LessonScriptor, a Groq (api.groq.com), dove un modello linguistico di IA formatta, ripulisce, organizza o riassume il testo, oppure esegue il tuo prompt. Il nostro server non conserva il testo né il tuo prompt; registra solo dei conteggi, per esempio quante righe sono state modificate. Il risultato torna al browser e viene salvato solo lì.",
+    "whatWeCollectNoTracking": "Non usiamo strumenti di analisi o di pubblicità, non tracciamo la tua navigazione e il nostro sito non imposta cookie. Cloudflare, che protegge il sito, può impostare un cookie di sicurezza se deve verificare che tu non sia un bot. Non vendiamo dati.",
+    "localStorage": "Archiviazione locale",
+    "localStorageBody": "Le tue trascrizioni e le impostazioni dell'estensione sono salvate solo nel browser. LessonScriptor non conserva alcuna copia delle trascrizioni o delle impostazioni sui propri server: se cancelli i dati del browser o disinstalli l'estensione, vengono eliminate e non possiamo recuperarle.",
+    "paymentsTitle": "Pagamenti e chiavi di licenza",
+    "paymentsBody1": "I crediti per l'audio della scheda si acquistano tramite Stripe, un servizio di pagamento di terze parti. Stripe gestisce i tuoi dati di pagamento: il numero della carta e l'indirizzo di fatturazione sono trattati interamente da Stripe e non arrivano mai ai server di LessonScriptor.",
+    "paymentsBody2": "Al momento dell'acquisto, LessonScriptor genera una chiave di licenza collegata all'indirizzo email che inserisci al checkout, così possiamo applicare i tuoi crediti e aiutarti se contatti l'assistenza. Consulta l'informativa sulla privacy di Stripe per sapere come tratta i tuoi dati di pagamento.",
+    "thirdParty": "Servizi di terze parti",
+    "thirdPartyGroq": "Responsabili del trattamento per voce e IA: Groq (api.groq.com) trascrive l'audio della modalità IA con un modello Whisper ed esegue i modelli linguistici di IA alla base di Magia. Il nostro account Groq è impostato su zero data retention (nessuna conservazione dei dati), quindi Groq non conserva l'audio, il testo né i tuoi prompt. Se Groq non è temporaneamente disponibile, il blocco audio viene inviato invece a OpenAI (api.openai.com); OpenAI non usa i dati inviati tramite API per addestrare i propri modelli, ma può conservare log di monitoraggio degli abusi per un massimo di 30 giorni. La modalità gratuita e l'anteprima in tempo reale della modalità IA usano il riconoscimento vocale integrato nel browser, che in Chrome è un servizio di Google. Per i dettagli, consulta le informative sulla privacy di Groq, OpenAI e Google:",
+    "thirdPartyStripe": "Stripe: gestisce tutti i pagamenti per l'acquisto di crediti per l'audio della scheda. Vedi la sezione Pagamenti qui sopra.",
+    "thirdPartyGSC": "Google Search Console: usiamo Google Search Console per monitorare il rendimento complessivo del nostro sito (lessonscriptor.com) nei risultati di ricerca. Si tratta solo di metriche di ricerca che non permettono di identificare le persone e non tracciano i singoli utenti.",
+    "thirdPartyNoShare": "Non vendiamo i tuoi dati e non li condividiamo con nessuno oltre ai fornitori elencati sopra, che li trattano solo per fornire il proprio servizio.",
+    "gdprRights": "I tuoi diritti ai sensi del GDPR",
+    "gdprIntro": "Ai sensi del GDPR, hai i seguenti diritti:",
+    "gdprRight1": "Diritto di accesso: hai il diritto di chiedere una copia dei dati personali che conserviamo su di te.",
+    "gdprRight2": "Diritto di rettifica: hai il diritto di correggere i dati personali inesatti.",
+    "gdprRight3": "Diritto alla cancellazione: hai il diritto di chiedere la cancellazione dei tuoi dati personali.",
+    "gdprRight4": "Diritto alla portabilità dei dati: hai il diritto di chiedere i tuoi dati personali in un formato portabile.",
+    "gdprRight5": "Diritto di opposizione: hai il diritto di opporti al trattamento dei tuoi dati personali da parte nostra.",
+    "gdprNote": "Per esercitare uno di questi diritti, scrivi a contact@lessonscriptor.com dall'indirizzo che hai usato al checkout, oppure indica la tua chiave di licenza. Rispondiamo entro un mese. Trattiamo i dati di acquisto per fornirti i crediti che hai pagato (esecuzione di un contratto), i feedback per migliorare il prodotto e, per breve tempo, gli indirizzi IP per prevenire gli abusi (legittimo interesse). Le trascrizioni non sono sui nostri server: puoi vederle, esportarle o eliminarle direttamente nell'estensione. Puoi anche presentare un reclamo all'autorità per la protezione dei dati: in Francia la CNIL, in Italia il Garante per la protezione dei dati personali.",
+    "dataRetention": "Conservazione dei dati",
+    "dataRetentionBody": "Conserviamo i dati relativi ad acquisti, licenze e prove finché i tuoi crediti sono utilizzabili e fino a quando non ci chiedi di eliminarli, tranne i dati di vendita che dobbiamo conservare per obblighi contabili e fiscali. I feedback vengono conservati finché non li eliminiamo o non ci chiedi di farlo. Del nostro database viene fatto un backup ogni giorno, quindi i dati eliminati possono restare in un backup finché quel backup non viene sostituito. Trascrizioni e impostazioni restano nel browser finché le conservi.",
+    "changes": "Modifiche a questa informativa sulla privacy",
+    "changesBody": "Potremmo aggiornare di tanto in tanto questa informativa sulla privacy per riflettere cambiamenti nelle nostre pratiche o negli obblighi di legge. Ti informeremo di eventuali modifiche sostanziali aggiornando la data di ultimo aggiornamento in questa pagina. Se continui a usare LessonScriptor dopo tali modifiche, accetti l'informativa aggiornata.",
+    "contactTitle": "Contattaci",
+    "contactBody": "Per domande, dubbi o richieste su questa informativa sulla privacy o sul modo in cui gestiamo la privacy, scrivici a:",
+    "englishNote": "Questa informativa sulla privacy è tradotta in diverse lingue. In caso di differenze tra una traduzione e la versione inglese, prevale la versione inglese.",
+    "whatWeCollectPurchase": "Se acquisti crediti: l'indirizzo email che inserisci al checkout di Stripe, la tua chiave di licenza, il saldo dei crediti, un registro degli acquisti e dell'uso dei crediti (data e numero di secondi, mai l'audio o il testo), l'ultima volta che hai usato la modalità IA e se hai annullato l'iscrizione alle nostre email.",
+    "whatWeCollectTrial": "Se avvii la prova gratuita: un ID di prova casuale, un ID dispositivo casuale creato dall'estensione (così ogni dispositivo ha una sola prova) e gli stessi dati sui crediti. Non viene raccolto alcun indirizzo email.",
+    "whatWeCollectFeedback": "Se invii un feedback dall'estensione: il tuo messaggio, la versione e la lingua dell'estensione e il tuo indirizzo email, se scegli di aggiungerlo. Il feedback su Magia include anche la tua valutazione 👍 o 👎 e quante volte hai usato ciascuno strumento di Magia, mai la tua trascrizione; l'email del tuo account viene allegata solo se spunti \"Potete scrivermi un'e-mail su questo\". I messaggi inviati tramite il nostro modulo di contatto arrivano nella nostra casella di posta via email e non vengono salvati nel nostro database.",
+    "thirdPartyResend": "Invia le email con la licenza e di benvenuto a chi acquista e ci recapita i messaggi del modulo di contatto.",
+    "thirdPartyHosting": "Il sito e il database girano sul nostro server. Il traffico passa attraverso Cloudflare, che tratta dati tecnici come gli indirizzi IP per distribuire e proteggere il sito. La nostra API limita il numero di richieste per ciascun indirizzo IP, usando contatori temporanei salvati su Upstash."
+  },
+  "terms": {
+    "h1": "Condizioni d'uso",
+    "lastUpdated": "Ultimo aggiornamento"
+  },
+  "adhdStudents": {
+    "hero": {
+      "eyebrow": "Strumenti di studio per l'ADHD",
+      "h1": "LessonScriptor per studenti con ADHD",
+      "subtitle": "Smetti di dividere l'attenzione tra ascoltare e scrivere. LessonScriptor trascrive le lezioni in automatico, così la memoria di lavoro resta libera per ciò che conta: capire.",
+      "answer": "LessonScriptor è un'estensione di Chrome adatta a chi ha l'ADHD: trascrive in automatico e in tempo reale qualsiasi lezione, video di YouTube o corso Coursera. Per molti studenti con ADHD ascoltare e scrivere nello stesso momento sovraccarica la memoria di lavoro: LessonScriptor si occupa della parte scritta, così non devi più dividere l'attenzione tra le due cose.",
+      "cta": "Installa gratis l'estensione Chrome"
+    },
+    "problems": {
+      "title": "Perché prendere appunti è più difficile con l'ADHD",
+      "subtitle": "L'ADHD (disturbo da deficit di attenzione e iperattività) tocca proprio le funzioni cognitive che gli appunti tradizionali mettono più alla prova.",
+      "items": [
+        {
+          "icon": "🧠",
+          "title": "Memoria di lavoro sovraccarica",
+          "description": "L'ADHD riduce la capacità della memoria di lavoro. Scrivere una frase mentre elabori la successiva diventa quasi impossibile: uno dei due compiti ne fa sempre le spese. Secondo alcune ricerche, gli studenti con ADHD ricordano il 40% di informazioni in meno quando devono scrivere e ascoltare nello stesso momento."
+        },
+        {
+          "icon": "⚡",
+          "title": "Attenzione divisa che crolla",
+          "description": "Con l'ADHD l'attenzione fatica a reggere due richieste in competizione. Appena la penna tocca il foglio, la voce del docente diventa rumore di fondo. LessonScriptor spezza questo circolo occupandosi interamente della scrittura."
+        },
+        {
+          "icon": "🌊",
+          "title": "Troppe informazioni",
+          "description": "Le lezioni veloci su Moodle, Coursera o YouTube producono più informazioni di quante la memoria di lavoro riesca a trattenere con l'ADHD. Basta perdere una frase per aprire un buco di comprensione che si allarga, e i cinque minuti successivi diventano difficili da seguire."
+        }
+      ]
+    },
+    "features": {
+      "title": "Come LessonScriptor aiuta gli studenti con ADHD",
+      "subtitle": "Tre funzioni pensate per il modo in cui chi ha l'ADHD elabora le informazioni.",
+      "items": [
+        {
+          "icon": "✍️",
+          "title": "Trascrizione automatica",
+          "description": "LessonScriptor trascrive ogni parola del docente in automatico, in tempo reale, direttamente in Chrome. Niente configurazioni, niente cambi di scheda. Le mani restano libere e l'attenzione resta sul capire, non sullo scrivere."
+        },
+        {
+          "icon": "✏️",
+          "title": "Modifica in tempo reale",
+          "description": "La trascrizione dal vivo si può modificare tutta. Puoi evidenziare i concetti chiave, mettere in grassetto i termini importanti e aggiungere note a margine senza perdere il filo della lezione. L'editor funziona come un normale documento: non c'è niente da imparare."
+        },
+        {
+          "icon": "🕐",
+          "title": "Navigazione con i timestamp",
+          "description": "Ogni parte della trascrizione ha il suo timestamp. Torna indietro di 30 secondi quando l'attenzione ti è scappata. Ritrova il punto esatto in cui la mente è andata altrove, senza riguardare tutto il video. Funziona su YouTube, Coursera, Udemy e qualsiasi video in Chrome."
+        }
+      ]
+    },
+    "quote": {
+      "text": "Appena prendevo la penna restavo indietro. Ora ascolto e basta, e la trascrizione c'è quando mi serve.",
+      "attribution": "Utente di LessonScriptor, studentessa universitaria con ADHD"
+    },
+    "faq": {
+      "items": [
+        {
+          "q": "Quali sono le app migliori per studenti con ADHD?",
+          "a": "Le app più utili per chi ha l'ADHD tolgono di mezzo i compiti che competono con l'ascolto e la comprensione. LessonScriptor elimina del tutto la necessità di prendere appunti, perché trascrive le lezioni in Chrome in automatico. Altri strumenti utili sono i timer per la concentrazione (Pomofocus), i lettori di sintesi vocale (Natural Reader) e i blocchi per le distrazioni (Freedom). LessonScriptor si installa gratis, senza account."
+        },
+        {
+          "q": "Come prendere appunti con l'ADHD?",
+          "a": "La strategia più efficace è smettere del tutto di scrivere durante la lezione. Lascia che LessonScriptor trascriva in automatico, poi rileggi e annota la trascrizione subito dopo, quando la memoria di lavoro non è più divisa tra due compiti. L'approccio si basa sulla ricerca sul doppio compito (dual-task), secondo cui togliere la scrittura aiuta molto chi ha l'ADHD a capire e ricordare quello che ascolta."
+        },
+        {
+          "q": "LessonScriptor è un'app adatta a chi ha l'ADHD?",
+          "a": "Sì. LessonScriptor è nato per chi studia online e fa fatica ad ascoltare e scrivere nello stesso momento, una difficoltà centrale per molte persone con ADHD. Funziona in Chrome su qualsiasi piattaforma video: YouTube, Coursera, Udemy, Canvas, registrazioni Zoom e altro. La modalità gratuita non ha limiti di utilizzo e non richiede un account."
+        },
+        {
+          "q": "Quali strumenti di studio per l'ADHD funzionano con i corsi online?",
+          "a": "Per i corsi online su piattaforme come Coursera, Udemy o Canvas, LessonScriptor è lo strumento di studio per l'ADHD più efficace, perché trascrive il video direttamente in Chrome: nessuna app separata, niente copia e incolla. Aiutano anche il controllo della velocità (presente sulla maggior parte delle piattaforme, a 0,75x), i sottotitoli (attivabili tramite LessonScriptor) e il metodo Cornell applicato alla trascrizione dopo la lezione."
+        },
+        {
+          "q": "LessonScriptor funziona su YouTube per gli studenti con ADHD?",
+          "a": "Sì. LessonScriptor funziona su YouTube, Coursera, Udemy, portali universitari, registrazioni Zoom e qualsiasi video in Chrome. Puoi trascrivere una lezione su YouTube, fermarti a rileggere qualsiasi parte ed esportare la trascrizione completa come documento Word o PDF da rivedere più tardi, senza uscire dal browser."
+        },
+        {
+          "q": "Esiste uno strumento gratuito per prendere appunti con l'ADHD?",
+          "a": "La modalità gratuita di LessonScriptor è del tutto gratuita e senza limite mensile di minuti. Usa la Web Speech API per trascrivere l'audio dal microfono, captando qualsiasi video in riproduzione in Chrome. Niente registrazione, niente abbonamento, niente carta di credito. La modalità IA aggiunge la precisione dell'IA nel cloud per linguaggio tecnico o accenti marcati, a circa 0,60 € all'ora."
+        }
+      ]
+    },
+    "metaTitle": "LessonScriptor per studenti con ADHD: ascolta senza scrivere",
+    "metaDesc": "LessonScriptor, l'estensione Chrome adatta a chi ha l'ADHD, trascrive le lezioni e lascia la memoria di lavoro libera per studiare. Niente da scrivere.",
+    "relatedHeading": "Altre guide per studenti con ADHD",
+    "readMore": "Leggi di più"
+  },
+  "thankYou": {
+    "metaTitle": "Grazie per il tuo acquisto",
+    "metaDesc": "Acquisto confermato. Ti abbiamo inviato via email la chiave di licenza di LessonScriptor: segui questi passaggi per attivare la trascrizione IA.",
+    "eyebrow": "Acquisto confermato",
+    "h1": "È tutto pronto",
+    "subtitle": "Ti abbiamo inviato la chiave di licenza via email. Segui i passaggi qui sotto per attivare la trascrizione IA nell'estensione.",
+    "licenseLabel": "La tua chiave di licenza",
+    "copyButton": "Copia",
+    "copiedButton": "Copiato",
+    "checkingKey": "Verifica dell'ordine…",
+    "noKey": "Stiamo preparando i tuoi crediti: tra poco controlla la tua email, ci trovi la chiave di licenza.",
+    "stepsHeading": "Attiva la licenza in 4 passaggi",
+    "steps": [
+      {
+        "n": "1",
+        "title": "Trova la tua chiave di licenza",
+        "desc": "Controlla l'email che ti abbiamo appena inviato, oppure copiala qui sopra se è già visibile."
+      },
+      {
+        "n": "2",
+        "title": "Apri l'estensione e vai in Impostazioni",
+        "desc": "Clicca sull'icona di LessonScriptor nella barra degli strumenti di Chrome per aprire il pannello laterale, poi clicca sull'icona dell'ingranaggio per aprire le Impostazioni."
+      },
+      {
+        "n": "3",
+        "title": "Imposta la sorgente audio su Audio scheda con IA",
+        "desc": "In Impostazioni, sotto Sorgente audio, seleziona \"Registra audio della scheda con IA\". Puoi scegliere questa modalità anche direttamente nel pannello laterale dell'estensione. Poi incolla la chiave nella sezione Licenza e crediti e clicca su Attiva."
+      },
+      {
+        "n": "4",
+        "title": "Apri un video e inizia a trascrivere",
+        "desc": "Vai su YouTube, Coursera, una registrazione di Zoom o qualsiasi video in Chrome. Premi play: la trascrizione IA parte subito."
+      }
+    ],
+    "onboardingCTA": "Leggi la guida completa",
+    "onboardingDesc": "Scopri tutte le funzioni, le impostazioni e i consigli nella guida di LessonScriptor."
+  },
+  "onboarding": {
+    "metaTitle": "Come usare LessonScriptor: guida completa",
+    "metaDesc": "Scopri come usare LessonScriptor per trascrivere qualsiasi video in Chrome: Audio scheda, microfono, modifica, esportazione, impostazioni e problemi.",
+    "eyebrow": "Guida utente",
+    "h1": "Come usare LessonScriptor",
+    "subtitle": "Tutto quello che ti serve per iniziare e sfruttare al meglio ogni funzione.",
+    "quickstartHeading": "Inizia in 5 minuti",
+    "quickstartSteps": [
+      "Installa LessonScriptor dal Chrome Web Store (gratis, senza registrazione).",
+      "Apri un video qualsiasi in Chrome e clicca sull'icona di LessonScriptor per aprire il pannello laterale.",
+      "Scegli la sorgente audio nel pannello laterale (Microfono = gratuito; Audio scheda = serve una licenza).",
+      "In Impostazioni > Archiviazione e salvataggio, seleziona la cartella del computer in cui vuoi salvare automaticamente le trascrizioni.",
+      "Fai partire il video. In modalità Normale la trascrizione compare dopo 5–10 secondi. In modalità Ottimale, conta circa 30 secondi per il primo blocco."
+    ],
+    "modesHeading": "Modalità di trascrizione",
+    "tabAudioHeading": "Audio scheda: Normale e Ottimale",
+    "tabAudioBody": "Audio scheda cattura direttamente il suono che esce dalla scheda del browser, senza bisogno del microfono. Funziona con qualsiasi video, purché il video abbia l'audio. Puoi anche tenere a zero il volume del computer: basta che il video non sia in muto. Audio scheda richiede una chiave di licenza (acquistata tramite il checkout di Stripe: pagamento unico, non scade mai).\n\nLa modalità Normale invia l'audio in blocchi da 10 secondi. La modalità Ottimale invia blocchi da 30 secondi, così l'IA ha più contesto e la precisione è leggermente migliore. Nella maggior parte dei casi, Normale offre il miglior equilibrio tra velocità e precisione.",
+    "tabAudioNote": "Funziona anche dietro paywall, nei corsi privati e sui portali universitari protetti: se puoi riprodurlo, LessonScriptor può trascriverlo.",
+    "micModeHeading": "Modalità microfono",
+    "micModeBody": "La modalità microfono usa il microfono del dispositivo per captare l'audio che esce dagli altoparlanti. È completamente gratuita e non serve alcuna licenza. L'audio del computer deve essere acceso a un volume adeguato. Attenzione: il microfono capta anche la tua voce e qualsiasi rumore di fondo, quindi funziona meglio in un ambiente silenzioso.",
+    "editingHeading": "Modificare e salvare la trascrizione",
+    "titleBody": "LessonScriptor rileva automaticamente il titolo della pagina e lo usa come nome della trascrizione. Puoi cliccare sul titolo in cima al pannello per rinominarla: questo nome verrà usato quando salvi o esporti.",
+    "saveBody": "Clicca sull'icona del floppy disk per salvare la trascrizione. Puoi impostare una cartella di salvataggio predefinita nelle Impostazioni (sezione Archiviazione e salvataggio). Se non imposti nessuna cartella, la trascrizione viene salvata nella memoria locale del browser.",
+    "historyBody": "Clicca sull'icona dell'orologio per aprire la Cronologia delle trascrizioni. Lì trovi tutte le trascrizioni salvate: clicca su Carica per ripristinarne una. La cronologia è salvata nel browser (o nella cartella locale, se l'hai configurata).",
+    "exportHeading": "Opzioni di esportazione",
+    "exportSubtitle": "Tre modi per esportare la trascrizione:",
+    "exportOptions": [
+      {
+        "label": "Copia negli appunti",
+        "desc": "Incolla direttamente in Google Docs, Notion, Word o Gmail. La formattazione (grassetto, titoli, evidenziazioni) e gli screenshot restano nelle app che accettano immagini; nelle app di solo testo compare al loro posto un segnaposto [Screenshot at 12:34]."
+      },
+      {
+        "label": "Scarica .txt",
+        "desc": "Testo semplice, senza formattazione. Ogni screenshot diventa un segnaposto [Screenshot at 12:34]."
+      },
+      {
+        "label": "Scarica .md (Markdown)",
+        "desc": "Formattazione completa, con gli screenshot incorporati nel file stesso. Aprilo con Obsidian, Typora o qualsiasi lettore Markdown che mostra le immagini."
+      }
+    ],
+    "deleteBody": "Clicca sull'icona del cestino per cancellare la trascrizione corrente. L'operazione non si può annullare.",
+    "syncHeading": "Sincronizzazione con il lettore video (beta)",
+    "syncBody": "Clicca sull'icona del link per attivare la sincronizzazione. Quando è attiva, se fermi la trascrizione si mette in pausa anche il video. È una funzione in beta: funziona con la maggior parte dei lettori, ma potrebbe non essere affidabile su tutte le piattaforme.",
+    "screenshotsHeading": "Come aggiungo screenshot alla trascrizione?",
+    "screenshotsIntro": "Uno screenshot di LessonScriptor è un fotogramma del video acquisito con un clic e inserito nella trascrizione proprio accanto alle parole pronunciate in quel momento: così slide, schemi e appunti alla lavagna finiscono nello stesso documento della lezione.",
+    "screenshotsSteps": [
+      "Clicca sull'icona della fotocamera in cima al pannello laterale. Il fotogramma corrente viene acquisito all'istante e il video continua a scorrere.",
+      "L'immagine compare esattamente dove hai cliccato: il testo pronunciato prima del clic resta sopra, quello che viene dopo appare sotto. Funziona mentre trascrivi in modalità microfono e con Audio scheda, e anche quando la trascrizione è in pausa.",
+      "Ogni screenshot riporta il minuto del video, per esempio [12:34]. Clicca sul tempo per riportare il video a quel momento.",
+      "Passa il mouse su uno screenshot e clicca sulla × nell'angolo in alto a destra per eliminarlo. Gli screenshot vengono salvati con la trascrizione e ricompaiono quando la carichi dalla Cronologia."
+    ],
+    "screenshotsNote": "Alcuni servizi di streaming e lettori protetti da DRM bloccano l'acquisizione delle immagini: LessonScriptor mostra un messaggio di errore oppure l'immagine risulta vuota. La trascrizione continua normalmente.",
+    "settingsHeading": "Guida alle impostazioni",
+    "settingsLangHeading": "Lingua e trascrizione",
+    "settingsLangBody": "Imposta la lingua dell'interfaccia (quella che vedi nell'estensione) e la lingua del video (quella che l'IA deve ascoltare). Indicare la lingua del video migliora molto la precisione della trascrizione per i contenuti non in inglese.",
+    "settingsAudioHeading": "Sorgente audio",
+    "settingsAudioBody": "Passa da Microfono ad Audio scheda Normale o Ottimale. Puoi cambiare anche direttamente dal pannello laterale, senza aprire le Impostazioni.",
+    "settingsDictHeading": "Dizionario personalizzato",
+    "settingsDictBody": "Aggiungi termini tecnici, nomi o abbreviazioni che l'IA continua a sbagliare. Le parole del dizionario hanno la priorità durante la trascrizione: utile per il lessico di un corso, i nomi dei docenti o i termini scientifici.",
+    "settingsDisplayHeading": "Visualizzazione",
+    "settingsDisplayBody": "Regola la dimensione del carattere nel pannello della trascrizione, mostra o nascondi i timestamp su ogni riga e attiva la formattazione automatica per inserire da sola le interruzioni di paragrafo.",
+    "settingsStorageHeading": "Archiviazione e salvataggio",
+    "settingsStorageBody": "Scegli ogni quanto salvare automaticamente la trascrizione, dove salvarla (archivio del browser o cartella locale) e il formato di esportazione predefinito (TXT o Markdown).",
+    "settingsLicenseHeading": "Licenza e crediti",
+    "settingsLicenseBody": "Incolla qui la chiave di licenza e clicca su Attiva. Una volta attivata, vedrai il saldo dei crediti rimanenti e il totale delle ore trascritte.",
+    "troubleshootingHeading": "Risoluzione problemi",
+    "troubleshootingItems": [
+      {
+        "q": "Durante i silenzi la trascrizione mostra \"grazie per la visione\" o \"iscriviti al canale\".",
+        "a": "È un comportamento normale dell'IA. I modelli di trascrizione sono addestrati su video di YouTube, quindi a volte, durante i silenzi o con il rumore di fondo, generano queste frasi dal nulla. Basta cancellare quelle righe: non influiscono sul resto della trascrizione."
+      },
+      {
+        "q": "LessonScriptor non rileva il titolo del video.",
+        "a": "Ricarica la scheda. Per rilevare il titolo, la pagina deve essere caricata completamente: nella maggior parte dei casi basta ricaricarla."
+      },
+      {
+        "q": "La sincronizzazione non mette in pausa il video.",
+        "a": "La sincronizzazione è una funzione in beta con compatibilità limitata. Prova a ricaricare la scheda. Se ancora non funziona, ferma tu la trascrizione con il pulsante Pausa."
+      },
+      {
+        "q": "La trascrizione in modalità microfono si è fermata o sembra bloccata.",
+        "a": "A volte il motore di riconoscimento vocale di Chrome si ferma senza avvisare. Prova ad alzare il volume del computer, così il microfono capta l'audio in modo più chiaro. Se è ancora bloccata, ferma e riavvia la trascrizione."
+      },
+      {
+        "q": "Non funziona niente: la trascrizione non parte.",
+        "a": "Per prima cosa, ricarica la scheda: risolve il 90% dei problemi. Se il problema continua, controlla in chrome://extensions se l'estensione ha bisogno di un aggiornamento."
+      }
+    ],
+    "supportHeading": "Ti serve altro aiuto?",
+    "supportBody": "Se sei ancora in difficoltà, scrivici: di solito rispondiamo entro 24 ore.",
+    "footer": "Guida",
+    "contactCta": "Contattaci"
+  },
+  "uninstall": {
+    "metaTitle": "Ci dispiace vederti andare via",
+    "metaDesc": "Dicci perché hai disinstallato LessonScriptor, così possiamo migliorarlo.",
+    "eyebrow": "Prima di andare",
+    "h1": "Ci dispiace vederti andare via",
+    "subtitle": "Il tuo feedback è anonimo e ci aiuta a migliorare LessonScriptor.",
+    "reasonsLabel": "Perché hai disinstallato l'estensione?",
+    "reasons": [
+      {
+        "id": "too_complex",
+        "label": "Usarla era troppo complicato o poco chiaro"
+      },
+      {
+        "id": "didnt_work",
+        "label": "Non funzionava o aveva dei bug"
+      },
+      {
+        "id": "missing_feature",
+        "label": "Mancava una funzione che mi serviva"
+      },
+      {
+        "id": "not_needed",
+        "label": "Non mi serve più / la stavo solo provando"
+      },
+      {
+        "id": "other",
+        "label": "Altro"
+      }
+    ],
+    "subReasons": [
+      {
+        "id": "mic_no_signal",
+        "label": "La modalità microfono non captava l'audio del video (problema di hardware o di impostazioni del microfono)"
+      },
+      {
+        "id": "wrong_language",
+        "label": "La trascrizione era nella lingua sbagliata"
+      },
+      {
+        "id": "inaccurate",
+        "label": "La trascrizione non era precisa"
+      },
+      {
+        "id": "missing_words",
+        "label": "Nella trascrizione mancavano delle parole"
+      }
+    ],
+    "commentPlaceholder": "Vuoi aggiungere altro? (facoltativo)",
+    "missingFeaturePlaceholder": "Quale funzione ti mancava? (es. riconoscimento di chi parla, esportazione in PDF, modalità offline)",
+    "missingFeatureRequired": "Dicci quale funzione: ci aiuta a decidere le priorità.",
+    "bugPlaceholder": "Cosa è andato storto? Descrivere i passaggi per riprodurre il problema ci aiuta molto.",
+    "submit": "Invia feedback",
+    "sending": "Invio…",
+    "successH1": "Grazie",
+    "successBody": "Il tuo feedback è prezioso per noi. Puoi tornare quando vuoi.",
+    "reinstallCTA": "Reinstalla LessonScriptor",
+    "emailPlaceholder": "La tua email (facoltativa): così possiamo risponderti o avvisarti quando sarà disponibile",
+    "emailInvalid": "Questa email non sembra valida"
+  },
+  "whatsNew": {
+    "eyebrow": "Aggiornamenti del prodotto",
+    "h1": "Novità",
+    "subtitle": "Il registro di tutto quello che è cambiato nell'estensione LessonScriptor per Chrome.",
+    "earlierNote": "Gli aggiornamenti precedenti si sono concentrati sulla precisione della trascrizione, sull'infrastruttura degli account e su miglioramenti di affidabilità dietro le quinte.",
+    "releases": [
+      {
+        "version": "1.2.0",
+        "date": "28 novembre 2026",
+        "headline": "Magia: sistema, organizza e riassumi la trascrizione con un clic",
+        "bullets": [
+          "Nuovo pulsante Magia (beta) nelle modalità IA. Formatta trasforma la trascrizione in paragrafi puliti, Ripulisci toglie gli ehm, le ripetizioni e le false partenze, e Organizza aggiunge titoli per argomento. Le parole di chi parla restano le stesse.",
+          "Appunti scrive un breve riassunto, i punti chiave e i termini chiave, tutto a partire da quello che ha detto davvero chi tiene la lezione.",
+          "Prompt personalizzato: chiedi quello che vuoi, come un quiz, delle flashcard o una traduzione. Aggiungi il risultato sopra la trascrizione oppure riscrivi la trascrizione stessa.",
+          "Puoi sempre annullare, anche dopo aver ricaricato. Magia è inclusa quando acquisti ore e durante la prova gratuita. È in beta, quindi dicci come funziona con \"Invia un feedback\" nel menu Magia.",
+          "In Zoom e Google Meet gli screenshot ora acquisiscono lo schermo condiviso, non il riquadro di una videocamera o l'intera finestra della riunione."
+        ]
+      },
+      {
+        "version": "1.1.5",
+        "date": "22 ottobre 2026",
+        "headline": "Testo in tempo reale nelle modalità IA, screenshot esattamente dove clicchi",
+        "bullets": [
+          "Le modalità IA mostrano testo grigio in tempo reale mentre si parla e dopo pochi secondi lo sostituiscono con la trascrizione IA precisa. L'anteprima non viene mai salvata, esportata né addebitata.",
+          "Nelle modalità IA gli screenshot restano esattamente dove hai cliccato: il testo pronunciato prima del clic resta sopra l'immagine e il parlato successivo compare sotto.",
+          "I timestamp della trascrizione ora seguono la posizione del video, come quelli degli screenshot: cliccando su un timestamp vai al momento giusto, anche se hai iniziato a metà video o l'hai riavvolto.",
+          "Le modalità IA tagliano l'audio nelle pause naturali del parlato invece che a metà frase, così meno parole vengono spezzate tra i segmenti."
+        ]
+      },
+      {
+        "version": "1.1.4",
+        "date": "6 ottobre 2026",
+        "headline": "Screenshot più affidabili, indicazioni più chiare durante la trascrizione",
+        "bullets": [
+          "Elimina gli screenshot che non ti servono con il pulsante ×, anche nelle trascrizioni salvate.",
+          "Acquisisci screenshot del video con più affidabilità, anche quando la riproduzione è partita prima di aprire il pannello laterale o quando il lettore cambia.",
+          "In modalità microfono gli screenshot restano nella posizione del testo visibile quando hai cliccato per acquisirli; il nuovo parlato compare sotto.",
+          "Meno passaggi duplicati in modalità microfono. Il testo non ancora finito resta protetto dalle modifiche: aspetta una pausa nel parlato oppure metti tu il video in pausa, poi attendi la fine dell'elaborazione.",
+          "L'indicatore di elaborazione IA ricompare a ogni invio, anche quando registri più sessioni di seguito.",
+          "Sincronizzazione play/pausa del video più affidabile nelle modalità IA, con indicazioni più chiare quando un comando non riesce.",
+          "Un pulsante Impostazioni più grande e con etichetta, e indicazioni aggiornate in tutte le lingue dell'interfaccia."
+        ]
+      },
+      {
+        "version": "1.1.0",
+        "date": "30 agosto 2026",
+        "headline": "Aggiungi screenshot alla trascrizione",
+        "bullets": [
+          "Acquisisci un fotogramma del video che stai guardando e inseriscilo direttamente nella trascrizione, ancorato al momento in cui è comparso: basta cliccare sull'icona della fotocamera.",
+          "Esporta gli screenshot come immagini incorporate nel file Markdown scaricato, o come riferimento testuale in tutti gli altri formati (testo semplice, appunti)."
+        ]
+      },
+      {
+        "version": "1.0.7",
+        "date": "29 agosto 2026",
+        "headline": "Caricamenti della trascrizione più affidabili",
+        "bullets": [
+          "Caricamenti più affidabili per la trascrizione con Audio scheda, soprattutto nelle sessioni lunghe."
+        ]
+      },
+      {
+        "version": "1.0.6",
+        "date": "26 agosto 2026",
+        "headline": "Prova gratuita di Audio scheda e più lingue",
+        "bullets": [
+          "Prova gratis la modalità Audio scheda, senza account.",
+          "Più lingue supportate, sia per la trascrizione sia per l'interfaccia."
+        ]
+      },
+      {
+        "version": "1.0.5",
+        "date": "4 luglio 2026",
+        "headline": "Scelta della modalità più chiara",
+        "bullets": [
+          "Abbiamo riordinato i riquadri delle modalità nel popup e corretto un bug nella selezione della lingua."
+        ]
+      },
+      {
+        "version": "1.0.4",
+        "date": "30 giugno 2026",
+        "headline": "Piccoli miglioramenti",
+        "bullets": [
+          "Piccoli miglioramenti interni."
+        ]
+      }
+    ]
+  },
+  "forTeachers": {
+    "metaTitle": "LessonScriptor per docenti: ogni lezione diventa testo",
+    "metaDesc": "Estensione Chrome gratuita per insegnanti: trascrivi una lezione dal vivo o registrata, dai agli studenti un testo modificabile e rileggi come insegni.",
+    "hero": {
+      "eyebrow": "Strumenti per docenti",
+      "h1": "LessonScriptor per insegnanti",
+      "subtitle": "Tutto quello che serve ai tuoi studenti lo dici già. LessonScriptor lo scrive mentre insegni: ogni lezione finisce con una trascrizione da condividere, e da rileggere anche tu.",
+      "answer": "LessonScriptor è un'estensione di Chrome gratuita per insegnanti che trascrive qualsiasi lezione in riproduzione in una scheda di Chrome: una lezione dal vivo su Zoom o Google Meet, una lezione registrata, un video di YouTube che assegni. Funziona in un pannello laterale, non richiede un account ed esporta un file di testo modificabile con un clic.",
+      "cta": "Installa gratis l'estensione Chrome"
+    },
+    "problems": {
+      "title": "Perché una lezione sparisce appena finisce",
+      "subtitle": "Passi un'ora a spiegare bene una cosa. Poi resta solo negli appunti di chi è riuscito a starti dietro.",
+      "items": [
+        {
+          "icon": "🙋",
+          "title": "Chi era assente",
+          "description": "\"Cosa abbiamo fatto martedì?\" Una registrazione di 50 minuti non è una risposta. Una trascrizione di due pagine con i titoli sì. Oggi, per prepararla, devi riascoltare la tua lezione."
+        },
+        {
+          "icon": "🌍",
+          "title": "Chi segue in una seconda lingua",
+          "description": "Chi studia in una seconda lingua capisce molto di più se può leggere quello che sente. I sottotitoli dal vivo spariscono. Una trascrizione resta."
+        },
+        {
+          "icon": "🔁",
+          "title": "Non ti senti mai mentre insegni",
+          "description": "Tutti ricevono un riscontro sul proprio lavoro. Gli insegnanti, al massimo un'osservazione all'anno. La pratica riflessiva è raccomandata ovunque e sostenuta quasi da nessuna parte, perché registrarsi e riguardare un'ora di video è troppo da chiedere il martedì sera."
+        }
+      ]
+    },
+    "features": {
+      "title": "Due cose che gli insegnanti fanno con LessonScriptor",
+      "subtitle": "Una trascrizione, due lettori.",
+      "items": [
+        {
+          "icon": "📤",
+          "title": "Dai agli studenti la lezione in testo",
+          "description": "Apri il pannello laterale prima della lezione e insegna come sempre. Mentre gli studenti si scollegano, taglia i primi cinque minuti di preparativi, metti in grassetto i compiti, aggiungi un titolo per argomento. Esporta in .md o .txt, oppure copia negli appunti e incolla su Google Classroom, Moodle, il registro elettronico o un'email."
+        },
+        {
+          "icon": "🪞",
+          "title": "Rileggi la tua lezione",
+          "description": "Una trascrizione è la forma di autovalutazione più economica che un insegnante possa avere. Dieci minuti di lettura mostrano quello che un'ora di video nasconde: quanto durano le tue spiegazioni, a quali parole ti appoggi, se la domanda che pensavi di aver fatto è quella che hai fatto davvero."
+        },
+        {
+          "icon": "✏️",
+          "title": "Modifica in diretta",
+          "description": "La trascrizione è un vero editor, non un riquadro di sottotitoli in sola lettura. Evidenzia in cinque colori, metti in grassetto i termini chiave, aggiungi titoli ed elenchi puntati, cancella le divagazioni. Quasi tutti gli insegnanti finiscono di sistemarla prima che l'ultimo studente lasci la chiamata."
+        }
+      ]
+    },
+    "quote": {
+      "text": "Passavo la domenica sera a scrivere quello che avevo già detto il venerdì. Ora sistemo dieci righe e la pubblico.",
+      "attribution": "Utente di LessonScriptor, insegnante di scuola secondaria"
+    },
+    "faq": {
+      "items": [
+        {
+          "q": "LessonScriptor è una buona estensione di Chrome per insegnanti?",
+          "a": "Sì, se ti serve la trascrizione della tua lezione. Non è uno strumento per valutare né per programmare le lezioni. Trascrive qualsiasi lezione in riproduzione in Chrome, ti permette di modificare il testo mentre appare e lo esporta in .md o .txt. La modalità gratuita non richiede un account e non ha limiti di tempo."
+        },
+        {
+          "q": "Mi serve un account per usarlo?",
+          "a": "No. La modalità gratuita non richiede nessuna registrazione. Se ricarichi la modalità IA, ricevi via email una chiave di licenza da incollare nell'estensione: nessun account, nessun login."
+        },
+        {
+          "q": "I miei studenti devono installare qualcosa?",
+          "a": "No. Sei tu a trascrivere, modificare e condividere un file di testo o un documento incollato. Gli studenti lo leggono e basta."
+        },
+        {
+          "q": "L'audio degli studenti viene registrato o conservato?",
+          "a": "LessonScriptor non registra né conserva mai l'audio. Nella modalità gratuita la trascrizione usa il riconoscimento vocale integrato in Chrome, che invia l'audio al servizio di riconoscimento vocale di Google. Nella modalità IA l'audio della scheda viene inviato in brevi blocchi a un modello di trascrizione nel cloud e non viene conservato. Come per qualsiasi registrazione, prima di catturare la voce degli studenti segui le regole della tua scuola."
+        },
+        {
+          "q": "Funziona con Zoom e Google Meet in una scheda del browser?",
+          "a": "Sì, purché la lezione si svolga in una scheda di Chrome. Google Meet funziona già nel browser. Per Zoom, usa il link \"Partecipa dal browser\". Funziona anche con le lezioni registrate: Panopto, Moodle, Canvas, YouTube, Vimeo e qualsiasi player incorporato."
+        },
+        {
+          "q": "Quanto è preciso con gli accenti o il rumore in classe?",
+          "a": "La modalità IA usa un modello vocale nel cloud pensato per essere più preciso con accenti diversi e rumore di fondo. La modalità gratuita usa il motore vocale integrato nel browser, che funziona bene con una voce chiara vicina al microfono, ma è meno costante con accenti marcati o in un'aula rumorosa."
+        },
+        {
+          "q": "Posso usarlo per registrarmi mentre insegno e rivedere la lezione?",
+          "a": "Sì. Avvialo durante la tua lezione, poi rileggi la trascrizione. Visto che è testo e non video, rivedere una lezione intera richiede una decina di minuti. Evidenzia quello che ha funzionato, segna cosa cambiare ed esporta le note nella tua agenda."
+        },
+        {
+          "q": "In quali lingue trascrive?",
+          "a": "In 14 lingue, tra cui inglese, francese, spagnolo, portoghese, tedesco, arabo e hindi. Scegli una lingua per sessione nelle impostazioni dell'estensione."
+        },
+        {
+          "q": "Cosa ricevono, in pratica, gli studenti?",
+          "a": "Quello che esporti: un file Markdown (.md) o di testo semplice (.txt), oppure il testo incollato direttamente in Google Classroom, Moodle, Notion o un'email. Titoli, grassetto ed evidenziazioni restano."
+        }
+      ]
+    },
+    "relatedHeading": "Altro per insegnanti",
+    "readMore": "Leggi di più"
+  },
+  "lectureTranscription": {
+    "metaTitle": "Sbobinare lezioni universitarie in Chrome, dal vivo e gratis",
+    "metaDesc": "Sbobina le lezioni dal vivo in Chrome: Moodle, Canvas, Panopto, Zoom, YouTube. Testo modificabile con screenshot, senza upload. Gratis o IA sotto 1 $/ora.",
+    "h1": "Sbobinare le lezioni universitarie in diretta su Chrome",
+    "subtitle": "Leggi mentre il docente parla. LessonScriptor trasforma qualsiasi lezione in riproduzione nel browser in una trascrizione modificabile e ricercabile, senza registrazioni da caricare dopo.",
+    "answer": "Sbobinare una lezione significa trascriverla, cioè trasformare il parlato in testo scritto. Per una lezione online il modo più veloce è LessonScriptor, un'estensione di Chrome che trascrive la lezione mentre la segui. Funziona su Moodle, Canvas, Blackboard, Panopto, Zoom e Google Meet nel browser, oltre che su YouTube o Coursera. La modalità gratuita usa il riconoscimento vocale del browser tramite il microfono. La modalità IA cattura direttamente l'audio della scheda, funziona con le cuffie e gestisce molto meglio accenti e lessico tecnico, a 1 $ all'ora o meno, senza abbonamento.",
+    "compare": {
+      "title": "Registratore o trascrizione dal vivo?",
+      "subtitle": "Chi cerca un registratore per le lezioni di solito vuole le parole, non un file audio. Ecco come cambiano le opzioni.",
+      "rows": [
+        [
+          "",
+          "App per memo vocali o registratore di lezioni",
+          "Trascrizione da file caricato (Otter, TurboScribe)",
+          "Sottotitoli automatici della piattaforma e-learning (Panopto, Canvas)",
+          "LessonScriptor"
+        ],
+        [
+          "Quando ottieni il testo",
+          "Mai (solo audio)",
+          "Dopo la lezione, quando carichi il file",
+          "Solo se il docente ha attivato i sottotitoli",
+          "Durante la lezione"
+        ],
+        [
+          "Serve un file da caricare",
+          "Ne crea uno",
+          "Sì",
+          "No",
+          "No"
+        ],
+        [
+          "Funziona sui video protetti dell'università",
+          "Solo registrando l'aula o le casse",
+          "Solo se puoi scaricare il file",
+          "Sì, se attivati",
+          "Sì, tutto ciò che si riproduce in Chrome"
+        ],
+        [
+          "Note modificabili nella trascrizione",
+          "No",
+          "Limitate",
+          "No",
+          "Evidenziatore, grassetto, titoli, screenshot"
+        ],
+        [
+          "Funziona con le cuffie",
+          "n/d",
+          "n/d",
+          "Sì",
+          "Sì (modalità IA)"
+        ],
+        [
+          "Prezzo",
+          "Gratis",
+          "Abbonamento, di solito mensile",
+          "Incluso se paga la tua università",
+          "Modalità gratuita; pacchetti IA da 5 $, senza abbonamento"
+        ]
+      ]
+    },
+    "steps": {
+      "title": "Come sbobinare una lezione in Chrome",
+      "items": [
+        "Installa LessonScriptor dal Chrome Web Store e fissalo alla barra degli strumenti.",
+        "Apri la lezione: una lezione dal vivo su Zoom o Google Meet nel browser, una registrazione su Panopto o Moodle, oppure un video di YouTube.",
+        "Apri il pannello laterale di LessonScriptor e scegli la lingua della lezione (sono supportate 14 lingue).",
+        "Scegli una modalità: la modalità gratuita ascolta dal microfono, quindi tieni il volume delle casse almeno all'80%; la modalità IA cattura direttamente l'audio della scheda e funziona con le cuffie.",
+        "Premi Avvia. La trascrizione compare mentre la lezione va avanti, a blocchi di 10 secondi in modalità Normale o di 30 secondi in modalità Ottimale, più precisa.",
+        "Evidenzia i punti chiave, aggiungi titoli e fai screenshot delle slide mentre procedi, poi esporta in .md o .txt per ripassare."
+      ]
+    },
+    "platforms": {
+      "title": "Funziona sulle piattaforme che il tuo ateneo usa già",
+      "items": [
+        {
+          "title": "Moodle, Canvas e Blackboard",
+          "description": "Le lezioni registrate inserite nella pagina del corso spesso non hanno né un pulsante per scaricarle né i sottotitoli. Se il video si riproduce in Chrome, LessonScriptor può trascriverlo, che tu sia alla Sapienza, al Politecnico di Milano o in un'università telematica."
+        },
+        {
+          "title": "Panopto e Kaltura",
+          "description": "Le piattaforme di registrazione delle lezioni a volte offrono i sottotitoli, ma solo se il docente li attiva. La trascrizione dal vivo ti dà il testo in ogni caso, più le tue evidenziazioni."
+        },
+        {
+          "title": "Zoom, Google Meet e Teams nel browser",
+          "description": "Segui la lezione in Chrome e la modalità IA trascrive la scheda, senza nessun bot che entra nella chiamata. Con l'app desktop di Zoom, la modalità gratuita può captare l'audio dalle casse."
+        },
+        {
+          "title": "YouTube, Coursera e Udemy",
+          "description": "I MOOC e le lezioni registrate sulle piattaforme pubbliche funzionano allo stesso modo, compresi i video senza trascrizione e le lezioni in un'altra lingua."
+        }
+      ]
+    },
+    "recordingRules": {
+      "title": "Si può sbobinare una lezione?",
+      "body": "Le regole dipendono dall'ateneo e dal paese: controlla il regolamento del corso e, se hai dubbi, chiedi al docente. Trascrivere per lo studio personale è una pratica generalmente accettata, e chi ha una disabilità o una diagnosi documentata, come ADHD, dislessia o ipoacusia, spesso ha diritto a un supporto per gli appunti o al permesso di registrare come misura formale, da chiedere al servizio per studenti con disabilità e DSA del proprio ateneo. LessonScriptor tiene le trascrizioni sul tuo dispositivo e non registra né conserva l'audio della lezione, quindi è più facile rispettare la maggior parte dei regolamenti. Non condividere mai pubblicamente una trascrizione senza permesso."
+    },
+    "faq": {
+      "items": [
+        {
+          "q": "Qual è il modo migliore per sbobinare una lezione?",
+          "a": "Per una lezione online o registrata, il modo migliore è la trascrizione dal vivo nel browser: il testo compare mentre guardi, quindi non c'è niente da caricare dopo. LessonScriptor lo fa in Chrome su Moodle, Canvas, Panopto, Zoom, YouTube e altro. Per una lezione in presenza, usa un registratore sul telefono e poi uno strumento che trascrive i file caricati, oppure la modalità gratuita con il microfono del portatile se in aula l'audio è chiaro."
+        },
+        {
+          "q": "Esiste uno strumento gratuito per trascrivere le lezioni?",
+          "a": "Sì. La modalità gratuita di LessonScriptor non costa nulla, non ha limiti mensili e non richiede un account. Usa il riconoscimento vocale integrato nel browser tramite il microfono. La modalità IA è più precisa e funziona con le cuffie; costa 1 $ all'ora o meno con pacchetti una tantum e include una prova gratuita di 30 minuti."
+        },
+        {
+          "q": "LessonScriptor registra l'audio della lezione?",
+          "a": "No. LessonScriptor produce una trascrizione di testo e salva note e screenshot, ma non salva registrazioni audio o video. Se ti serve l'audio, devi usare un registratore a parte."
+        },
+        {
+          "q": "Posso sbobinare una lezione con le cuffie?",
+          "a": "Sì, nella modalità IA, che cattura direttamente l'audio della scheda. La modalità gratuita ha bisogno che il microfono senta le casse, quindi non funziona con le cuffie."
+        },
+        {
+          "q": "Quanto è precisa la trascrizione delle lezioni?",
+          "a": "La precisione dipende dalla qualità dell'audio e dal motore. Il riconoscimento vocale del browser (modalità gratuita) va bene con un audio chiaro. La modalità IA gestisce molto meglio accenti, rumore di fondo e lessico tecnico; la modalità Ottimale accetta un ritardo di 30 secondi in cambio della massima precisione."
+        },
+        {
+          "q": "Posso trascrivere lezioni in inglese, spagnolo o altre lingue?",
+          "a": "Sì. LessonScriptor supporta 14 lingue, tra cui inglese, francese, spagnolo, tedesco, portoghese, cinese, arabo e hindi. Scegli la lingua della lezione prima di iniziare, per esempio per un corso in inglese o un semestre in Erasmus."
+        }
+      ]
+    },
+    "relatedHeading": "Guide per sbobinare e studiare le lezioni",
+    "readMore": "Leggi di più"
+  }
+}

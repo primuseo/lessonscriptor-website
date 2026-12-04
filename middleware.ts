@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import createMiddleware from 'next-intl/middleware'
 import { routing } from './navigation'
-import { SLUG_MAP } from './content/blog/_slug-map'
+import { BLOG_LOCALES, SLUG_MAP } from './content/blog/_slug-map'
 
 const intlMiddleware = createMiddleware(routing)
 const LOCALES = routing.locales as readonly string[]
@@ -35,6 +35,14 @@ export default function middleware(request: NextRequest) {
 
   if (first && !LOCALES.includes(first) && ENGLISH_CONTENT_ROOTS.has(first)) {
     return permanent(request, `/en${pathname}`)
+  }
+
+  // A locale without translated posts (it) reads the English blog. Temporary
+  // (307), so the /it/blog URLs are free once Italian posts exist.
+  if (first && LOCALES.includes(first) && !(BLOG_LOCALES as readonly string[]).includes(first) && parts[1] === 'blog') {
+    const url = request.nextUrl.clone()
+    url.pathname = ['', 'en', ...parts.slice(1)].join('/')
+    return NextResponse.redirect(url, 307)
   }
 
   // /fr/blog/<english-slug> rendered the post through a fallback; send it to

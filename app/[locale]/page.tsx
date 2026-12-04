@@ -3,7 +3,7 @@ import { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import FAQSection from '@/components/FAQSection'
-import { getLocalizedSlug } from '@/content/blog/_slug-map'
+import { blogIndexPath, blogPostPath } from '@/content/blog/_slug-map'
 import PricingPacks from '@/components/PricingPacks'
 import PricingComparison from '@/components/PricingComparison'
 import { localizedAlternates } from '@/lib/seo'
@@ -574,12 +574,10 @@ export default async function HomePage({ params: { locale } }: { params: { local
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-10">
             {t.raw('resources.posts').map((post: { slug: string; title: string; desc: string }, i: number) => {
-              const base = `/${locale}`
-              const localSlug = getLocalizedSlug(post.slug, locale)
               return (
                 <Link
                   key={i}
-                  href={`${base}/blog/${localSlug}`}
+                  href={blogPostPath(post.slug, locale)}
                   className="group block bg-card/80 backdrop-blur-sm border border-border rounded-2xl p-6 no-underline hover:border-accent/30 hover:shadow-md transition-all"
                 >
                   <h3 className="text-sm font-bold text-foreground mb-2 group-hover:text-accent-hover transition-colors leading-snug">
@@ -592,7 +590,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
           </div>
           <div className="text-center">
             <Link
-              href={`${`/${locale}`}/blog`}
+              href={blogIndexPath(locale)}
               className="inline-flex items-center gap-2 text-sm font-semibold text-accent hover:text-accent-hover no-underline transition-colors"
             >
               {t('resources.browseAll')}

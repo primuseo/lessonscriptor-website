@@ -7,7 +7,7 @@ import Footer from '@/components/Footer'
 import ThemeProvider from '@/components/ThemeProvider'
 import '../globals.css'
 
-const locales = ['en', 'fr', 'es', 'pt', 'de', 'zh']
+const locales = ['en', 'fr', 'es', 'pt', 'de', 'it', 'zh']
 
 export function generateStaticParams() {
   return locales.map(locale => ({ locale }))

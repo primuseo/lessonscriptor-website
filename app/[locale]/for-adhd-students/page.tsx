@@ -11,6 +11,7 @@ export async function generateMetadata({ params: { locale } }: { params: { local
     es: 'estudiantes-tdah',
     pt: 'estudantes-tdah',
     de: 'adhs-studenten',
+    it: 'studenti-adhd',
     zh: 'for-adhd-students',
   }
   const t = await getTranslations({ locale, namespace: 'adhdStudents' })
