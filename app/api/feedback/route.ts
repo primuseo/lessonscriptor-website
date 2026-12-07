@@ -1,5 +1,6 @@
 import { NextRequest } from 'next/server';
 import { Resend } from 'resend';
+import { formatFrom } from '@/lib/email-from';
 import { getDb } from '@/lib/db';
 import { handlePreflight, jsonResponse } from '@/lib/cors';
 import { checkRateLimit, getClientIp } from '@/lib/rate-limit';
@@ -70,12 +71,15 @@ export async function POST(request: NextRequest) {
     if (!isEvent && resendKey && toEmail) {
       const resend = new Resend(resendKey);
       const fromEmail = process.env.CONTACT_FROM_EMAIL || 'noreply@lessonscriptor.com';
-      resend.emails.send({
-        from: `LessonScriptor <${fromEmail}>`,
+      const { error: sendError } = await resend.emails.send({
+        from: formatFrom(fromEmail),
         to: toEmail,
         subject: `Uninstall feedback: ${sanitized!.slice(0, 60)}`,
         text: `Source: ${source || 'uninstall'}\nVersion: ${version || '—'}\nLang: ${lang || '—'}\nFollow-up email: ${sanitizedEmail || '—'}\n\n${sanitized}`,
-      }).catch(e => console.error('[Feedback] Resend error:', e));
+      }).catch(e => ({ error: e }));
+      if (sendError) console.error('[Feedback] Resend error:', sendError);
+    } else if (!isEvent) {
+      console.error('[Feedback] Email not sent: RESEND_API_KEY or CONTACT_TO_EMAIL missing');
     }
 
     return jsonResponse({ ok: true }, 200, request);

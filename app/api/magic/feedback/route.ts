@@ -1,5 +1,6 @@
 import { NextRequest } from 'next/server';
 import { Resend } from 'resend';
+import { formatFrom } from '@/lib/email-from';
 import { requireAuth, isAuthError } from '@/lib/auth';
 import { getDb } from '@/lib/db';
 import { handlePreflight, jsonResponse } from '@/lib/cors';
@@ -48,13 +49,16 @@ export async function POST(request: NextRequest) {
   const toEmail = process.env.CONTACT_TO_EMAIL;
   if (resendKey && toEmail) {
     const fromEmail = process.env.CONTACT_FROM_EMAIL || 'noreply@lessonscriptor.com';
-    new Resend(resendKey).emails.send({
-      from: `LessonScriptor <${fromEmail}>`,
+    const { error: sendError } = await new Resend(resendKey).emails.send({
+      from: formatFrom(fromEmail),
       to: toEmail,
       ...(email ? { replyTo: email } : {}),
       subject: `Magic beta feedback ${fb.rating === 'good' ? '👍' : '👎'}${fb.comment ? `: ${fb.comment.slice(0, 50)}` : ''}`,
       text: `Rating: ${fb.rating}\nReply to: ${email || 'not allowed'}\nVersion: ${fb.version || '—'}\nLang: ${fb.lang || '—'}\n\n${text}`,
-    }).catch(e => console.error('[MagicFeedback] Resend error:', e));
+    }).catch(e => ({ error: e }));
+    if (sendError) console.error('[MagicFeedback] Resend error:', sendError);
+  } else {
+    console.error('[MagicFeedback] Email not sent: RESEND_API_KEY or CONTACT_TO_EMAIL missing');
   }
   return jsonResponse({ ok: true }, 200, request);
 }

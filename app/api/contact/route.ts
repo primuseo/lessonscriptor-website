@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { Resend } from 'resend'
+import { formatFrom } from '@/lib/email-from'
 
 interface ContactFormData {
   name?: string
@@ -58,7 +59,7 @@ Message:
 ${message}`
 
     const { error } = await resend.emails.send({
-      from: `LessonScriptor <${fromEmail}>`,
+      from: formatFrom(fromEmail),
       to: toEmail,
       replyTo: email,
       subject: `New Contact Form Submission: ${subject}`,
