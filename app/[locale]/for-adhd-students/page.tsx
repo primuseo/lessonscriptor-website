@@ -48,7 +48,7 @@ export default async function ForAdhdStudentsPage({ params: { locale } }: { para
     'offers': {
       '@type': 'Offer',
       'price': '0',
-      'priceCurrency': 'EUR'
+      'priceCurrency': 'USD'
     }
   }
 

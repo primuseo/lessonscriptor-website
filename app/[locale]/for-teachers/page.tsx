@@ -41,14 +41,14 @@ export default async function ForTeachersPage({ params: { locale } }: { params: 
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
     'name': 'LessonScriptor',
-    'description': 'Free Chrome extension for teachers that transcribes any live or recorded lesson, giving teachers an editable transcript to share with students and to review their own teaching.',
+    'description': 'Chrome extension for teachers, with a free mode, that transcribes any live or recorded lesson, giving teachers an editable transcript to share with students and to review their own teaching.',
     'applicationCategory': 'EducationalApplication',
     'operatingSystem': 'Chrome',
     'url': 'https://lessonscriptor.com',
     'offers': {
       '@type': 'Offer',
       'price': '0',
-      'priceCurrency': 'EUR'
+      'priceCurrency': 'USD'
     }
   }
 
