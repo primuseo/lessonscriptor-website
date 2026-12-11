@@ -203,7 +203,7 @@
       },
       {
         "q": "Will these extensions slow down my browser?",
-        "a": "No. All four extensions are lightweight and designed not to consume significant CPU or memory. Dark Reader and LessonScriptor are particularly efficient because they run locally in your browser without requiring cloud processing. BlockSite's performance impact is negligible. Speechify is slightly heavier if you're using premium features, but the free tier is still fast."
+        "a": "No. All four extensions are lightweight and designed not to consume significant CPU or memory. Dark Reader is particularly efficient because it runs locally. LessonScriptor stays light too: the speech recognition runs on Google's or the AI provider's servers, not on your computer. BlockSite's performance impact is negligible. Speechify is slightly heavier if you're using premium features, but the free tier is still fast."
       },
       {
         "q": "Can I use LessonScriptor on recorded lectures I've already missed?",
