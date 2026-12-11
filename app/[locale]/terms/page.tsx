@@ -36,21 +36,21 @@ export default function TermsPage() {
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">2. Description of Service</h2>
           <p>
-            LessonScriptor is a Chrome extension, with a free mode, that provides real-time transcription of video content viewed in your web browser. The Extension operates in two modes: Free Mode and Premium Mode (described below). The Extension allows you to transcribe, edit, highlight, and export transcripts of video content to which you have authorized access.
+            LessonScriptor is a Chrome extension, with a free mode, that provides real-time transcription of video content viewed in your web browser. The Extension operates in two modes: Free Mode and AI Mode (described below). The Extension allows you to transcribe, edit, highlight, and export transcripts of video content to which you have authorized access.
           </p>
         </section>
 
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">3. Free Mode</h2>
           <p>
-            Free Mode is completely free and has no restrictions on usage. There is no time limit, no transcript limit, and no sign-up required. Free Mode uses the Web Speech API, which processes audio locally on your device. Free Mode is provided indefinitely at no cost.
+            Free Mode is completely free and has no restrictions on usage. There is no time limit, no transcript limit, and no sign-up required. Free Mode uses your browser's built-in speech recognition (the Web Speech API); in Google Chrome, the audio your microphone picks up is sent to Google's speech service to be converted into text. Free Mode is provided indefinitely at no cost.
           </p>
         </section>
 
         <section>
-          <h2 className="text-2xl font-bold text-foreground mb-4">4. Premium Mode — Pay-as-You-Go</h2>
+          <h2 className="text-2xl font-bold text-foreground mb-4">4. AI Mode — Pay-as-You-Go</h2>
           <p>
-            Premium Mode uses advanced transcription powered by Grok (xAI), offering higher accuracy and compatibility with headphones. Premium Mode operates on a pay-as-you-go credit system. You purchase credits in one-time packs (5 hours for $5, 15 hours for $12 or 30 hours for $21), and credits are consumed based on the duration of audio transcribed (from $0.70 per hour).
+            AI Mode uses cloud transcription by Groq (a Whisper speech model, with OpenAI as a fallback), offering higher accuracy and compatibility with headphones. AI Mode operates on a pay-as-you-go credit system. You purchase credits in one-time packs (5 hours for $5, 15 hours for $12 or 30 hours for $21), and credits are consumed based on the duration of audio transcribed (from $0.70 per hour).
           </p>
           <ul className="list-disc list-inside space-y-2 ml-2">
             <li><strong>No Refunds on Used Credits:</strong> Credits used for transcription are non-refundable. You may request a refund for credits purchased in error within 30 days of purchase.</li>
@@ -65,9 +65,9 @@ export default function TermsPage() {
             LessonScriptor is distributed under an "All rights reserved" license.
           </p>
           <ul className="list-disc list-inside space-y-2 ml-2">
-            <li><strong>Personal Use:</strong> The Extension is free for personal, non-commercial use.</li>
-            <li><strong>Student Use:</strong> The Extension is free for students, educators, and academic institutions for educational purposes.</li>
-            <li><strong>Non-Profit Use:</strong> The Extension is free for non-profit organizations.</li>
+            <li><strong>Personal Use:</strong> You may use the Extension for personal, non-commercial use. Free Mode is free; AI Mode is paid, as described in Section 4.</li>
+            <li><strong>Student Use:</strong> Students, educators, and academic institutions may use the Extension for educational purposes. Free Mode is free; AI Mode is paid.</li>
+            <li><strong>Non-Profit Use:</strong> Non-profit organizations may use the Extension. Free Mode is free; AI Mode is paid.</li>
             <li><strong>Commercial Resale Prohibited:</strong> You may not resell, repackage, or commercialize LessonScriptor without explicit written permission from the developer. Commercial use includes using the Extension to provide transcription services for payment.</li>
           </ul>
           <p className="mt-4">
@@ -122,7 +122,7 @@ export default function TermsPage() {
             <li>Any claim arising out of or related to your use of the Extension.</li>
           </ul>
           <p className="mt-4">
-            In no event shall our total liability exceed the amount you have paid for Premium credits (if applicable) in the 12 months preceding the claim.
+            In no event shall our total liability exceed the amount you have paid for AI Mode credits (if applicable) in the 12 months preceding the claim.
           </p>
         </section>
 
