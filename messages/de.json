@@ -45,7 +45,7 @@
     "support": "Support",
     "guide": "Benutzerhandbuch",
     "copyright": "© 2026 LessonScriptor",
-    "tagline": "Hör auf zu schreiben. Fang an zu lernen.",
+    "tagline": "Hören Sie auf zu schreiben. Fangen Sie an zu lernen.",
     "blog": "Blog"
   },
   "home": {
@@ -218,7 +218,7 @@
         },
         {
           "title": "Datenschutz zuerst",
-          "desc": "Kein Konto, keine gespeicherten Aufnahmen. Im kostenlosen Modus arbeitet die Spracherkennung von Chrome, und nichts landet auf unseren Servern. Deine Transkripte bleiben in deinem Browser.",
+          "desc": "Kein Konto, keine gespeicherten Aufnahmen. Im kostenlosen Modus arbeitet die Spracherkennung von Chrome, und nichts landet auf unseren Servern. Ihre Transkripte bleiben in Ihrem Browser.",
           "chips": [
             "Im Browser gespeichert",
             "Keine Anmeldung"
@@ -263,12 +263,12 @@
       "title_line2": "für das, was Sie transkribieren.",
       "subtitle": "Starten Sie kostenlos mit Ihrem Mikrofon. Laden Sie auf, wenn Sie KI-gestützte Transkription brauchen — kein Abo, kein Ablaufdatum.",
       "whyPay": "Warum kostet der KI-Modus Geld?",
-      "whyPayDesc": "Der kostenlose Modus nutzt die integrierte Spracherkennung deines Browsers, die Google für Chrome bereitstellt, ohne dass uns Kosten entstehen: deshalb ist er sofort verfügbar und kostenlos. Der KI-Modus sendet dein Audio an ein modernes Cloud-KI-Modell. Diese Verarbeitung kostet echtes Geld. Wir geben die Kosten transparent weiter: Credits werden sekundengenau von deinem Paket abgezogen, verfallen nie, und du bestimmst über den gewählten Transkriptionsmodus, wie schnell du sie verbrauchst.",
+      "whyPayDesc": "Der kostenlose Modus nutzt die integrierte Spracherkennung Ihres Browsers, die Google für Chrome bereitstellt, ohne dass uns Kosten entstehen: deshalb ist er sofort verfügbar und kostenlos. Der KI-Modus sendet Ihr Audio an ein modernes Cloud-KI-Modell. Diese Verarbeitung kostet echtes Geld. Wir geben die Kosten transparent weiter: Credits werden sekundengenau von Ihrem Paket abgezogen, verfallen nie, und Sie bestimmen über den gewählten Transkriptionsmodus, wie schnell Sie sie verbrauchen.",
       "freeLabel": "Kostenlos",
       "freeEngine": "Browser-Spracherkennung",
       "freePrice": "0 $",
       "freePriceSuffix": "für immer",
-      "freeDesc": "Nutzt die integrierte Sprach-Engine deines Browsers und dein Mikrofon. Es wird nichts an die Server von LessonScriptor gesendet.",
+      "freeDesc": "Nutzt die integrierte Sprach-Engine Ihres Browsers und Ihr Mikrofon. Es wird nichts an die Server von LessonScriptor gesendet.",
       "freeFeatures": [
         "Transkription per Mikrofon",
         "Vollständige Bearbeitung — Markierungen, fett, Überschriften, Aufzählungen",
@@ -602,8 +602,8 @@
   },
   "liveCaptions": {
     "h1": "Live-Untertitel für Chrome — Bearbeitbar, Exportierbar, Mehrsprachig",
-    "subtitle": "Füge Echtzeit-Untertitel zu jedem Video hinzu, das du in Chrome schaust. Mit kostenlosem Modus, privat und auf jeder Plattform verfügbar — nicht nur auf YouTube.",
-    "answer": "LessonScriptor fügt KI-Live-Untertitel zu jedem Video in Chrome über ein Seitenpanel hinzu. Im Gegensatz zu Chromes integrierten Live-Untertiteln sind diese vollständig bearbeitbar, exportierbar und unterstützen 14+ Sprachen — einschließlich Fachvokabular, das dein Browser falsch transkribiert. Ideal für Vorlesungen auf Moodle, ILIAS, Stud.IP oder jeder anderen Lernplattform.",
+    "subtitle": "Fügen Sie Echtzeit-Untertitel zu jedem Video hinzu, das Sie in Chrome schauen. Mit kostenlosem Modus, privat und auf jeder Plattform verfügbar — nicht nur auf YouTube.",
+    "answer": "LessonScriptor fügt KI-Live-Untertitel zu jedem Video in Chrome über ein Seitenpanel hinzu. Im Gegensatz zu Chromes integrierten Live-Untertiteln sind diese vollständig bearbeitbar, exportierbar und unterstützen 14+ Sprachen — einschließlich Fachvokabular, das Ihr Browser falsch transkribiert. Ideal für Vorlesungen auf Moodle, ILIAS, Stud.IP oder jeder anderen Lernplattform.",
     "vsChrome": {
       "title": "LessonScriptor vs Chromes integrierte Live-Untertitel",
       "rows": [
@@ -615,7 +615,7 @@
         [
           "Bearbeitbares Transkript",
           "Nein",
-          "Ja — klicke überall zum Bearbeiten"
+          "Ja — überall zum Bearbeiten klicken"
         ],
         [
           "Notizen exportieren",
@@ -655,35 +655,35 @@
       ]
     },
     "steps": {
-      "title": "Wie du Live-Untertitel in Chrome hinzufügst — Schritt für Schritt",
+      "title": "Wie Sie Live-Untertitel in Chrome hinzufügen — Schritt für Schritt",
       "items": [
-        "Installiere LessonScriptor aus dem Chrome Web Store. Kostenlos, dauert 10 Sekunden, keine Anmeldung erforderlich.",
-        "Öffne ein beliebiges Video in Chrome — YouTube, Coursera, eine Zoom-Aufzeichnung, Google Meet oder deine Lernplattform wie Moodle, ILIAS oder Stud.IP.",
-        "Klicke auf das LessonScriptor-Symbol in der Chrome-Symbolleiste, um das Seitenpanel neben dem Video zu öffnen.",
-        "Starte das Video. Live-Untertitel erscheinen automatisch in Echtzeit im Seitenpanel.",
-        "Klicke auf eine beliebige Stelle im Transkript, um zu bearbeiten, ein Wort zu korrigieren oder eine Notiz hinzuzufügen.",
-        "Nutze Markierungen für wichtige Momente — 5 Farben, Fettschrift, Überschriften zur Strukturierung deiner Notizen.",
-        "Exportiere wenn fertig — in die Zwischenablage kopieren oder als Markdown herunterladen, bereit für Notion, Obsidian oder Google Docs."
+        "Installieren Sie LessonScriptor aus dem Chrome Web Store. Kostenlos, dauert 10 Sekunden, keine Anmeldung erforderlich.",
+        "Öffnen Sie ein beliebiges Video in Chrome — YouTube, Coursera, eine Zoom-Aufzeichnung, Google Meet oder Ihre Lernplattform wie Moodle, ILIAS oder Stud.IP.",
+        "Klicken Sie auf das LessonScriptor-Symbol in der Chrome-Symbolleiste, um das Seitenpanel neben dem Video zu öffnen.",
+        "Starten Sie das Video. Live-Untertitel erscheinen automatisch in Echtzeit im Seitenpanel.",
+        "Klicken Sie auf eine beliebige Stelle im Transkript, um zu bearbeiten, ein Wort zu korrigieren oder eine Notiz hinzuzufügen.",
+        "Nutzen Sie Markierungen für wichtige Momente — 5 Farben, Fettschrift, Überschriften zur Strukturierung Ihrer Notizen.",
+        "Exportieren Sie, wenn Sie fertig sind — in die Zwischenablage kopieren oder als Markdown herunterladen, bereit für Notion, Obsidian oder Google Docs."
       ]
     },
     "useCases": {
-      "title": "Wofür du Chrome Live-Untertitel nutzen kannst",
+      "title": "Wofür Sie Chrome Live-Untertitel nutzen können",
       "items": [
         {
           "title": "Universitätsvorlesungen",
-          "description": "Verfolge aufgezeichnete oder Live-Vorlesungen ohne ein Wort zu verpassen. Bearbeite das Transkript in Echtzeit auf Moodle, ILIAS oder Stud.IP, markiere Schlüsselbegriffe und exportiere strukturierte Mitschriften am Ende der Vorlesung."
+          "description": "Verfolgen Sie aufgezeichnete oder Live-Vorlesungen, ohne ein Wort zu verpassen. Bearbeiten Sie das Transkript in Echtzeit auf Moodle, ILIAS oder Stud.IP, markieren Sie Schlüsselbegriffe und exportieren Sie strukturierte Mitschriften am Ende der Vorlesung."
         },
         {
           "title": "Lehrvideos auf YouTube",
-          "description": "Transkribiere beliebige YouTube-Tutorials, Kurse oder Dokumentationen während der Wiedergabe. Kein Pausieren und Nachtippen — markiere einfach das Wichtige und überspringe den Rest."
+          "description": "Transkribieren Sie beliebige YouTube-Tutorials, Kurse oder Dokumentationen während der Wiedergabe. Kein Pausieren und Nachtippen — markieren Sie einfach das Wichtige und überspringen Sie den Rest."
         },
         {
           "title": "Zoom- und Teams-Aufzeichnungen",
-          "description": "LessonScriptor funktioniert mit jedem Video, das in einem Chrome-Tab abgespielt wird — einschließlich Zoom-Cloud-Aufzeichnungen und Teams-Videos. Erhalte Untertitel auch wenn kein Transkript erstellt wurde."
+          "description": "LessonScriptor funktioniert mit jedem Video, das in einem Chrome-Tab abgespielt wird — einschließlich Zoom-Cloud-Aufzeichnungen und Teams-Videos. Erhalten Sie Untertitel, auch wenn kein Transkript erstellt wurde."
         },
         {
           "title": "Sprachenlernen",
-          "description": "Schau Videos in einer Fremdsprache und erhalte Live-Untertitel in dieser Sprache. Unterstützt Französisch, Spanisch, Deutsch, Portugiesisch, Mandarin und 9 weitere Sprachen."
+          "description": "Schauen Sie Videos in einer Fremdsprache und erhalten Sie Live-Untertitel in dieser Sprache. Unterstützt Französisch, Spanisch, Deutsch, Portugiesisch, Mandarin und 9 weitere Sprachen."
         },
         {
           "title": "ADHS und Barrierefreiheit",
@@ -691,7 +691,7 @@
         },
         {
           "title": "Online-Kurse und Webinare",
-          "description": "Transkribiere Coursera, edX, Udemy oder beliebige Live-Webinare in Chrome. Exportiere deine Notizen nach der Sitzung mit all deinen Bearbeitungen und Markierungen."
+          "description": "Transkribieren Sie Coursera, edX, Udemy oder beliebige Live-Webinare in Chrome. Exportieren Sie Ihre Notizen nach der Sitzung mit all Ihren Bearbeitungen und Markierungen."
         }
       ]
     },
@@ -699,7 +699,7 @@
       "items": [
         {
           "q": "Wie füge ich Live-Untertitel in Chrome hinzu?",
-          "a": "Installiere LessonScriptor aus dem Chrome Web Store. Öffne ein beliebiges Video, klicke auf das Erweiterungssymbol zum Öffnen des Seitenpanels und starte die Wiedergabe. Live-Untertitel erscheinen automatisch in Echtzeit."
+          "a": "Installieren Sie LessonScriptor aus dem Chrome Web Store. Öffnen Sie ein beliebiges Video, klicken Sie auf das Erweiterungssymbol zum Öffnen des Seitenpanels und starten Sie die Wiedergabe. Live-Untertitel erscheinen automatisch in Echtzeit."
         },
         {
           "q": "Hat Chrome integrierte Live-Untertitel?",
@@ -707,7 +707,7 @@
         },
         {
           "q": "Wie schalte ich Live-Untertitel in Chrome kostenlos ein?",
-          "a": "Zwei Möglichkeiten: Chromes integrierte Live-Untertitel sind kostenlos, aber nur auf Englisch und nicht bearbeitbar. LessonScriptor hat ebenfalls einen kostenlosen Modus — installiere ihn aus dem Chrome Web Store und er funktioniert sofort ohne Konto."
+          "a": "Zwei Möglichkeiten: Chromes integrierte Live-Untertitel sind kostenlos, aber nur auf Englisch und nicht bearbeitbar. LessonScriptor hat ebenfalls einen kostenlosen Modus — installieren Sie ihn aus dem Chrome Web Store, und er funktioniert sofort ohne Konto."
         },
         {
           "q": "Funktionieren Chrome Live-Untertitel mit Kopfhörern?",
@@ -723,7 +723,7 @@
         },
         {
           "q": "Kann ich Chrome Live-Untertitel exportieren?",
-          "a": "Chromes integrierte Live-Untertitel können nicht exportiert werden — der Text verschwindet wenn das Video stoppt. LessonScriptor speichert dein vollständiges Transkript während der Wiedergabe."
+          "a": "Chromes integrierte Live-Untertitel können nicht exportiert werden — der Text verschwindet, wenn das Video stoppt. LessonScriptor speichert Ihr vollständiges Transkript während der Wiedergabe."
         },
         {
           "q": "Funktionieren Chrome Live-Untertitel bei Zoom-Aufzeichnungen?",
@@ -731,16 +731,16 @@
         },
         {
           "q": "Sind Chrome Live-Untertitel privat?",
-          "a": "Chromes integrierte Live-Untertitel verarbeiten Audio auf dem Gerät — nichts verlässt deinen Computer. LessonScriptors kostenloser Modus funktioniert anders: Er nutzt den Spracherkennungsdienst von Chrome, der das Audio an Google sendet. Der KI-Modus sendet Audio für höhere Genauigkeit an ein Cloud-Transkriptionsmodell, und nach der Transkription wird kein Audio gespeichert."
+          "a": "Chromes integrierte Live-Untertitel verarbeiten Audio auf dem Gerät — nichts verlässt Ihren Computer. LessonScriptors kostenloser Modus funktioniert anders: Er nutzt den Spracherkennungsdienst von Chrome, der das Audio an Google sendet. Der KI-Modus sendet Audio für höhere Genauigkeit an ein Cloud-Transkriptionsmodell, und nach der Transkription wird kein Audio gespeichert."
         },
         {
           "q": "Warum erfasst der kostenlose Modus den Ton meines Videos nicht?",
-          "a": "Der kostenlose Modus hört über das Mikrofon deines Geräts zu, und viele Systeme wenden eine Echounterdrückung an, die den Ton deiner eigenen Lautsprecher herausfiltert — er kann dich also hören, aber das Video verpassen. Versuche, die Eingangsempfindlichkeit deines Mikrofons zu erhöhen oder „Echounterdrückung\" bzw. „Rauschunterdrückung\" in den Mikrofoneinstellungen deines Systems oder Browsers zu deaktivieren. Wenn der Ton des Videos immer noch nicht erfasst wird, wechsle zum Premium-Modus — er erfasst den Ton des Tabs direkt und ist von der Mikrofon-Hardware unabhängig."
+          "a": "Der kostenlose Modus hört über das Mikrofon Ihres Geräts zu, und viele Systeme wenden eine Echounterdrückung an, die den Ton Ihrer eigenen Lautsprecher herausfiltert — er kann Sie also hören, aber das Video verpassen. Versuchen Sie, die Eingangsempfindlichkeit Ihres Mikrofons zu erhöhen oder „Echounterdrückung\" bzw. „Rauschunterdrückung\" in den Mikrofoneinstellungen Ihres Systems oder Browsers zu deaktivieren. Wenn der Ton des Videos immer noch nicht erfasst wird, wechseln Sie zum Premium-Modus — er erfasst den Ton des Tabs direkt und ist von der Mikrofon-Hardware unabhängig."
         }
       ]
     },
     "metaTitle": "Live-Untertitel für Chrome — Bearbeitbar, Exportierbar, Mehrsprachig",
-    "metaDesc": "Füge Echtzeit-Untertitel zu jedem Video in Chrome hinzu. Mit kostenlosem Modus, privat, funktioniert auf jeder Plattform.",
+    "metaDesc": "Fügen Sie Echtzeit-Untertitel zu jedem Video in Chrome hinzu. Mit kostenlosem Modus, privat, funktioniert auf jeder Plattform.",
     "relatedHeading": "Mehr über Live-Untertitel in Chrome erfahren",
     "readMore": "Mehr lesen"
   },
@@ -814,7 +814,7 @@
         },
         {
           "q": "Funktioniert LessonScriptor offline?",
-          "a": "Nein. Beide Modi brauchen eine Internetverbindung. Der kostenlose Modus nutzt die integrierte Spracherkennung von Chrome, die auf Servern von Google läuft, und der KI-Modus sendet Audio an ein Cloud-Transkriptionsmodell. Gespeicherte Transkripte und der Verlauf liegen im Browser, du kannst sie also offline öffnen und exportieren."
+          "a": "Nein. Beide Modi brauchen eine Internetverbindung. Der kostenlose Modus nutzt die integrierte Spracherkennung von Chrome, die auf Servern von Google läuft, und der KI-Modus sendet Audio an ein Cloud-Transkriptionsmodell. Gespeicherte Transkripte und der Verlauf liegen im Browser, Sie können sie also offline öffnen und exportieren."
         },
         {
           "q": "Auf welchen Videoplattformen funktioniert LessonScriptor?",
@@ -834,7 +834,7 @@
         },
         {
           "q": "Warum erfasst der kostenlose Modus den Ton meines Videos nicht?",
-          "a": "Der kostenlose Modus hört über das Mikrofon deines Geräts zu, und viele Systeme wenden eine Echounterdrückung an, die den Ton deiner eigenen Lautsprecher herausfiltert — er kann dich also hören, aber das Video verpassen. Versuche, die Eingangsempfindlichkeit deines Mikrofons zu erhöhen oder „Echounterdrückung\" bzw. „Rauschunterdrückung\" in den Mikrofoneinstellungen deines Systems oder Browsers zu deaktivieren. Wenn der Ton des Videos immer noch nicht erfasst wird, wechsle zum Premium-Modus — er erfasst den Ton des Tabs direkt und ist von der Mikrofon-Hardware unabhängig."
+          "a": "Der kostenlose Modus hört über das Mikrofon Ihres Geräts zu, und viele Systeme wenden eine Echounterdrückung an, die den Ton Ihrer eigenen Lautsprecher herausfiltert — er kann Sie also hören, aber das Video verpassen. Versuchen Sie, die Eingangsempfindlichkeit Ihres Mikrofons zu erhöhen oder „Echounterdrückung\" bzw. „Rauschunterdrückung\" in den Mikrofoneinstellungen Ihres Systems oder Browsers zu deaktivieren. Wenn der Ton des Videos immer noch nicht erfasst wird, wechseln Sie zum Premium-Modus — er erfasst den Ton des Tabs direkt und ist von der Mikrofon-Hardware unabhängig."
         }
       ]
     },
@@ -854,15 +854,15 @@
         },
         {
           "title": "Datenschutz: keine Aufnahmen, kein Konto",
-          "desc": "LessonScriptor speichert nie Audio- oder Videodateien, und der kostenlose Modus braucht kein Konto. Er nutzt die integrierte Spracherkennung von Chrome (ein Dienst von Google), und deine Transkripte bleiben in deinem Browser."
+          "desc": "LessonScriptor speichert nie Audio- oder Videodateien, und der kostenlose Modus braucht kein Konto. Er nutzt die integrierte Spracherkennung von Chrome (ein Dienst von Google), und Ihre Transkripte bleiben in Ihrem Browser."
         },
         {
           "title": "Kompatibel mit geschützten Uni-Plattformen",
           "desc": "Videos hinter Uni-Portalen wie Moodle, Canvas, Panopto oder Blackboard können nicht heruntergeladen werden. LessonScriptor transkribiert sie direkt aus dem Chrome-Tab."
         },
         {
-          "title": "Exportiere nach Notion, Obsidian oder Google Docs",
-          "desc": "Nach der Transkription als Markdown exportieren oder per Klick kopieren. Kompatibel mit Notion, Obsidian, Google Docs und deinem bevorzugten Editor."
+          "title": "Export nach Notion, Obsidian oder Google Docs",
+          "desc": "Nach der Transkription als Markdown exportieren oder per Klick kopieren. Kompatibel mit Notion, Obsidian, Google Docs und Ihrem bevorzugten Editor."
         }
       ]
     },
@@ -910,27 +910,27 @@
   },
   "otterAlt": {
     "h1": "Die beste Otter.ai-Alternative für Studierende",
-    "subtitle": "Suchst du eine Otter.ai-Alternative, die im Browser funktioniert, kein Abo erfordert und einen kostenlosen Modus für den Alltag hat? Das ist LessonScriptor.",
+    "subtitle": "Suchen Sie eine Otter.ai-Alternative, die im Browser funktioniert, kein Abo erfordert und einen kostenlosen Modus für den Alltag hat? Das ist LessonScriptor.",
     "answer": "Otter.ai kostet 17 $/Monat und begrenzt kostenlose Nutzer auf 300 Minuten pro Monat — genug für etwa 5 Vorlesungen. LessonScriptor ist eine Chrome-Erweiterung mit einem kostenlosen Modus ohne monatliche Begrenzung und einem kostenpflichtigen KI-Modus ab 0,70 $ pro Stunde ohne Abo. Anders als Otter.ai, das für Meetings und Zoom-Calls konzipiert ist, funktioniert LessonScriptor mit jedem Video in Chrome: YouTube, Coursera, Udemy, Lernplattformen wie ILIAS oder Stud.IP und lokale Videodateien.",
     "whenToUse": {
-      "title": "Wann solltest du Otter.ai vs. LessonScriptor nutzen?",
+      "title": "Wann sollten Sie Otter.ai vs. LessonScriptor nutzen?",
       "otter": {
-        "heading": "Nutze Otter.ai, wenn du…",
+        "heading": "Nutzen Sie Otter.ai, wenn Sie…",
         "items": [
-          "Live-Meetings über Zoom, Google Meet oder Microsoft Teams transkribieren musst",
-          "Automatische Meeting-Zusammenfassungen und KI-Aufgaben aus Anrufen möchtest",
-          "In einem Team arbeitest, das Besprechungsnotizen über Otters Workspace teilt",
-          "Hauptsächlich deine eigene Stimme aufnimmst — Otters mobile App eignet sich gut zum Diktieren"
+          "Live-Meetings über Zoom, Google Meet oder Microsoft Teams transkribieren müssen",
+          "Automatische Meeting-Zusammenfassungen und KI-Aufgaben aus Anrufen möchten",
+          "In einem Team arbeiten, das Besprechungsnotizen über Otters Workspace teilt",
+          "Hauptsächlich Ihre eigene Stimme aufnehmen — Otters mobile App eignet sich gut zum Diktieren"
         ]
       },
       "lessonscriptor": {
-        "heading": "Nutze LessonScriptor, wenn du…",
+        "heading": "Nutzen Sie LessonScriptor, wenn Sie…",
         "items": [
-          "Videovorlesungen auf YouTube, Coursera, Udemy oder Lernplattformen wie ILIAS oder Stud.IP transkribieren musst",
-          "Einen kostenlosen Modus ohne monatliche Minutenbegrenzung möchtest",
-          "Lieber nutzungsbasiert zahlst (ab 0,70 $/Std.) statt ein festes Monatsabo abzuschließen",
-          "In mehr als 14 Sprachen transkribieren musst, nicht nur auf Englisch",
-          "Das Transkript bearbeiten und markieren möchtest, während das Video läuft"
+          "Videovorlesungen auf YouTube, Coursera, Udemy oder Lernplattformen wie ILIAS oder Stud.IP transkribieren müssen",
+          "Einen kostenlosen Modus ohne monatliche Minutenbegrenzung möchten",
+          "Lieber nutzungsbasiert zahlen (ab 0,70 $/Std.) statt ein festes Monatsabo abzuschließen",
+          "In mehr als 14 Sprachen transkribieren müssen, nicht nur auf Englisch",
+          "Das Transkript bearbeiten und markieren möchten, während das Video läuft"
         ]
       }
     },
@@ -1006,11 +1006,11 @@
       "items": [
         {
           "q": "Was ist die beste kostenlose Alternative zu Otter.ai?",
-          "a": "LessonScriptor ist die beste kostenlose Otter.ai-Alternative für Studierende. Der kostenlose Modus ist dauerhaft gratis ohne monatliche Minutenbegrenzung — er nutzt dein Mikrofon, um den Ton jedes Videos in Chrome aufzunehmen. Kein Abo, keine Registrierung erforderlich. Deine Lautsprecher müssen dafür an sein; für Kopfhörer gibt es den KI-Modus ab 0,70 $ pro Stunde."
+          "a": "LessonScriptor ist die beste kostenlose Otter.ai-Alternative für Studierende. Der kostenlose Modus ist dauerhaft gratis ohne monatliche Minutenbegrenzung — er nutzt Ihr Mikrofon, um den Ton jedes Videos in Chrome aufzunehmen. Kein Abo, keine Registrierung erforderlich. Ihre Lautsprecher müssen dafür an sein; für Kopfhörer gibt es den KI-Modus ab 0,70 $ pro Stunde."
         },
         {
           "q": "Gibt es eine kostenlose Version von Otter.ai?",
-          "a": "Otter.ai bietet eine kostenlose Stufe, die jedoch auf 300 Minuten pro Monat und 30 Minuten pro Gespräch begrenzt ist. Das reicht für etwa 5 einstündige Vorlesungen. Danach bist du bis zum nächsten Monat gesperrt. LessonScriptors kostenloser Modus hat keine monatliche Begrenzung."
+          "a": "Otter.ai bietet eine kostenlose Stufe, die jedoch auf 300 Minuten pro Monat und 30 Minuten pro Gespräch begrenzt ist. Das reicht für etwa 5 einstündige Vorlesungen. Danach sind Sie bis zum nächsten Monat gesperrt. LessonScriptors kostenloser Modus hat keine monatliche Begrenzung."
         },
         {
           "q": "Was sind die wichtigsten Unterschiede zwischen Otter.ai und LessonScriptor?",
@@ -1018,7 +1018,7 @@
         },
         {
           "q": "Transkribiert LessonScriptor Zoom-Meetings?",
-          "a": "LessonScriptor transkribiert Zoom-Cloud-Aufzeichnungen, die in Chrome abgespielt werden. Es tritt nicht wie Otter.ai in Live-Zoom-Meetings ein. Wenn du Live-Meeting-Transkription benötigst, ist Otter.ai dafür ausgelegt. Wenn du eine Zoom-Aufzeichnung oder ein anderes Video transkribieren möchtest, ist LessonScriptor die bessere Wahl."
+          "a": "LessonScriptor transkribiert Zoom-Cloud-Aufzeichnungen, die in Chrome abgespielt werden. Es tritt nicht wie Otter.ai in Live-Zoom-Meetings ein. Wenn Sie Live-Meeting-Transkription benötigen, ist Otter.ai dafür ausgelegt. Wenn Sie eine Zoom-Aufzeichnung oder ein anderes Video transkribieren möchten, ist LessonScriptor die bessere Wahl."
         },
         {
           "q": "Lohnt sich Otter.ai für Studierende?",
@@ -1065,21 +1065,21 @@
     "whoWeAre": "Wer wir sind",
     "whoWeAreBody": "LessonScriptor ist eine Chrome-Erweiterung, die von Pierre Girardot entwickelt und betrieben wird. Wir verpflichten uns, Ihre Privatsphäre zu schützen und die Datenschutz-Grundverordnung (DSGVO) sowie andere anwendbare Datenschutzgesetze einzuhalten. Bei datenschutzbezogenen Fragen erreichen Sie uns unter contact@lessonscriptor.com.",
     "whatWeCollect": "Welche Daten wir erheben",
-    "whatWeCollectBody1": "Kein Konto, keine Registrierung. Der kostenlose Modus funktioniert, ohne dass du uns personenbezogene Daten gibst. Wir speichern nur dann Daten über dich auf unserem Server, wenn du Guthaben kaufst, die kostenlose Testphase startest oder uns Feedback schickst – wie unten beschrieben.",
-    "whatWeCollectMic": "Mikrofonmodus (kostenlos): Die Transkription nutzt die integrierte Spracherkennung deines Browsers (die Web Speech API). In Google Chrome stellt Google diesen Dienst bereit, daher wird das Audio, das dein Mikrofon aufnimmt, zur Umwandlung in Text an den Sprachdienst von Google gesendet; es gilt die Datenschutzerklärung von Google. Es wird kein Audio an die Server von LessonScriptor gesendet oder dort gespeichert. Transkripte werden nur im lokalen Speicher deines Browsers abgelegt, und wir haben keinen Zugriff darauf.",
-    "whatWeCollectTab": "Tab-Audio-Modus (KI-Modus): Das Audio des Browser-Tabs wird in kurzen Abschnitten über den Server von LessonScriptor an Groq (api.groq.com) gesendet und mit einem Whisper-Modell transkribiert. Ist Groq vorübergehend nicht erreichbar, geht der Abschnitt stattdessen an OpenAI (api.openai.com). Unser Server leitet Audio und erzeugten Text nur weiter und speichert beides nicht. Ist die Live-Vorschau aktiv (Standardeinstellung), wird dasselbe Tab-Audio zusätzlich an die Spracherkennung des Browsers (in Chrome: Google) gesendet, um sofort einen Entwurfstext anzuzeigen. Transkripte werden nur in deinem Browser gespeichert.",
-    "whatWeCollectMagic": "Magie (KI-Modi, für Käufer und während der kostenlosen Testphase): Wenn du ein Magie-Werkzeug nutzt, gehen der Transkripttext, auf den du es anwendest, und eine eigene Anweisung, falls du eine schreibst, über den Server von LessonScriptor an Groq (api.groq.com). Dort formatiert, bereinigt, gliedert oder fasst ein KI-Sprachmodell ihn zusammen oder führt deine Anweisung aus. Unser Server speichert weder den Text noch deine Anweisung; er protokolliert nur Zahlen, etwa wie viele Zeilen geändert wurden. Das Ergebnis kommt zurück in deinen Browser und wird nur dort gespeichert.",
-    "whatWeCollectNoTracking": "Wir nutzen keine Analyse- oder Werbetools, verfolgen dein Surfverhalten nicht, und unsere Website setzt keine Cookies. Cloudflare, das die Website schützt, kann ein Sicherheits-Cookie setzen, wenn es prüfen muss, dass du kein Bot bist. Wir verkaufen keine Daten.",
+    "whatWeCollectBody1": "Kein Konto, keine Registrierung. Der kostenlose Modus funktioniert, ohne dass Sie uns personenbezogene Daten geben. Wir speichern nur dann Daten über Sie auf unserem Server, wenn Sie Guthaben kaufen, die kostenlose Testphase starten oder uns Feedback schicken – wie unten beschrieben.",
+    "whatWeCollectMic": "Mikrofonmodus (kostenlos): Die Transkription nutzt die integrierte Spracherkennung Ihres Browsers (die Web Speech API). In Google Chrome stellt Google diesen Dienst bereit, daher wird das Audio, das Ihr Mikrofon aufnimmt, zur Umwandlung in Text an den Sprachdienst von Google gesendet; es gilt die Datenschutzerklärung von Google. Es wird kein Audio an die Server von LessonScriptor gesendet oder dort gespeichert. Transkripte werden nur im lokalen Speicher Ihres Browsers abgelegt, und wir haben keinen Zugriff darauf.",
+    "whatWeCollectTab": "Tab-Audio-Modus (KI-Modus): Das Audio des Browser-Tabs wird in kurzen Abschnitten über den Server von LessonScriptor an Groq (api.groq.com) gesendet und mit einem Whisper-Modell transkribiert. Ist Groq vorübergehend nicht erreichbar, geht der Abschnitt stattdessen an OpenAI (api.openai.com). Unser Server leitet Audio und erzeugten Text nur weiter und speichert beides nicht. Ist die Live-Vorschau aktiv (Standardeinstellung), wird dasselbe Tab-Audio zusätzlich an die Spracherkennung des Browsers (in Chrome: Google) gesendet, um sofort einen Entwurfstext anzuzeigen. Transkripte werden nur in Ihrem Browser gespeichert.",
+    "whatWeCollectMagic": "Magie (KI-Modi, für Käufer und während der kostenlosen Testphase): Wenn Sie ein Magie-Werkzeug nutzen, gehen der Transkripttext, auf den Sie es anwenden, und eine eigene Anweisung, falls Sie eine schreiben, über den Server von LessonScriptor an Groq (api.groq.com). Dort formatiert, bereinigt, gliedert oder fasst ein KI-Sprachmodell ihn zusammen oder führt Ihre Anweisung aus. Unser Server speichert weder den Text noch Ihre Anweisung; er protokolliert nur Zahlen, etwa wie viele Zeilen geändert wurden. Das Ergebnis kommt zurück in Ihren Browser und wird nur dort gespeichert.",
+    "whatWeCollectNoTracking": "Wir nutzen keine Analyse- oder Werbetools, verfolgen Ihr Surfverhalten nicht, und unsere Website setzt keine Cookies. Cloudflare, das die Website schützt, kann ein Sicherheits-Cookie setzen, wenn es prüfen muss, dass Sie kein Bot sind. Wir verkaufen keine Daten.",
     "localStorage": "Lokaler Speicher",
-    "localStorageBody": "Deine Transkripte und Einstellungen der Erweiterung werden nur in deinem Browser gespeichert. LessonScriptor bewahrt keine Kopie auf seinen Servern auf. Wenn du deine Browserdaten löschst oder die Erweiterung deinstallierst, sind sie weg, und wir können sie nicht wiederherstellen.",
+    "localStorageBody": "Ihre Transkripte und Einstellungen der Erweiterung werden nur in Ihrem Browser gespeichert. LessonScriptor bewahrt keine Kopie auf seinen Servern auf. Wenn Sie Ihre Browserdaten löschen oder die Erweiterung deinstallieren, sind sie weg, und wir können sie nicht wiederherstellen.",
     "paymentsTitle": "Zahlungen und Lizenzschlüssel",
     "paymentsBody1": "Tab-Audio-Credits werden über Stripe erworben, einen Drittanbieter für Zahlungsabwicklung. Stripe verarbeitet Ihre Zahlungsdaten — Ihre Kartennummer und Rechnungsadresse werden vollständig von Stripe verarbeitet und erreichen niemals die Server von LessonScriptor.",
     "paymentsBody2": "Beim Kauf erstellt LessonScriptor einen Lizenzschlüssel, der mit der beim Bezahlen angegebenen E-Mail-Adresse verknüpft wird, damit wir Ihre Credits zuordnen und Ihnen bei Supportanfragen helfen können. Bitte beachten Sie die Datenschutzrichtlinie von Stripe für Details zur Verarbeitung Ihrer Zahlungsdaten.",
     "thirdParty": "Drittanbieterdienste",
-    "thirdPartyGroq": "Sprach- und KI-Dienste: Groq (api.groq.com) transkribiert das Audio im KI-Modus mit einem Whisper-Modell und betreibt die KI-Sprachmodelle hinter Magie. Unser Groq-Konto ist auf Zero Data Retention eingestellt, Groq speichert also weder Audio noch Text noch deine Anweisungen. Ist Groq vorübergehend nicht verfügbar, geht der Audioabschnitt an OpenAI (api.openai.com); OpenAI nutzt API-Daten nicht zum Training seiner Modelle, kann aber Protokolle zur Missbrauchsüberwachung bis zu 30 Tage aufbewahren. Der kostenlose Modus und die Live-Vorschau im KI-Modus nutzen die integrierte Spracherkennung deines Browsers, die in Chrome ein Google-Dienst ist. Datenschutzerklärungen von Groq, OpenAI und Google:",
+    "thirdPartyGroq": "Sprach- und KI-Dienste: Groq (api.groq.com) transkribiert das Audio im KI-Modus mit einem Whisper-Modell und betreibt die KI-Sprachmodelle hinter Magie. Unser Groq-Konto ist auf Zero Data Retention eingestellt, Groq speichert also weder Audio noch Text noch Ihre Anweisungen. Ist Groq vorübergehend nicht verfügbar, geht der Audioabschnitt an OpenAI (api.openai.com); OpenAI nutzt API-Daten nicht zum Training seiner Modelle, kann aber Protokolle zur Missbrauchsüberwachung bis zu 30 Tage aufbewahren. Der kostenlose Modus und die Live-Vorschau im KI-Modus nutzen die integrierte Spracherkennung Ihres Browsers, die in Chrome ein Google-Dienst ist. Datenschutzerklärungen von Groq, OpenAI und Google:",
     "thirdPartyStripe": "Stripe: Verwaltet alle Zahlungen für Tab-Audio-Credits. Siehe Abschnitt Zahlungen oben.",
     "thirdPartyGSC": "Google Search Console: Wir nutzen Google Search Console zur Überwachung der aggregierten Suchleistung unserer Website (lessonscriptor.com). Dies beschränkt sich auf nicht personenbezogene Suchmetriken und verfolgt keine einzelnen Nutzer.",
-    "thirdPartyNoShare": "Wir verkaufen deine Daten nicht und geben sie an niemanden außer den oben genannten Dienstleistern weiter, die sie nur zur Erbringung ihres Dienstes verarbeiten.",
+    "thirdPartyNoShare": "Wir verkaufen Ihre Daten nicht und geben sie an niemanden außer den oben genannten Dienstleistern weiter, die sie nur zur Erbringung ihres Dienstes verarbeiten.",
     "gdprRights": "Ihre Rechte unter der DSGVO",
     "gdprIntro": "Gemäß der DSGVO haben Sie folgende Rechte:",
     "gdprRight1": "Auskunftsrecht: Sie haben das Recht, eine Kopie der personenbezogenen Daten anzufordern, die wir über Sie gespeichert haben.",
@@ -1087,17 +1087,17 @@
     "gdprRight3": "Recht auf Löschung: Sie haben das Recht, die Löschung Ihrer personenbezogenen Daten zu verlangen.",
     "gdprRight4": "Recht auf Datenübertragbarkeit: Sie haben das Recht, Ihre personenbezogenen Daten in einem portablen Format anzufordern.",
     "gdprRight5": "Widerspruchsrecht: Sie haben das Recht, der Verarbeitung Ihrer personenbezogenen Daten zu widersprechen.",
-    "gdprNote": "Um diese Rechte auszuüben, schreib an contact@lessonscriptor.com von der Adresse, die du beim Checkout verwendet hast, oder gib deinen Lizenzschlüssel an. Wir antworten innerhalb eines Monats. Kaufdaten verarbeiten wir, um dir das bezahlte Guthaben bereitzustellen (Vertragserfüllung), Feedback, um das Produkt zu verbessern, und kurzzeitig IP-Adressen, um Missbrauch zu verhindern (berechtigtes Interesse). Deine Transkripte liegen nicht auf unseren Servern: Du kannst sie direkt in der Erweiterung ansehen, exportieren oder löschen. Du kannst dich außerdem bei einer Datenschutzaufsichtsbehörde beschweren.",
+    "gdprNote": "Um diese Rechte auszuüben, schreiben Sie an contact@lessonscriptor.com von der Adresse, die Sie beim Checkout verwendet haben, oder geben Sie Ihren Lizenzschlüssel an. Wir antworten innerhalb eines Monats. Kaufdaten verarbeiten wir, um Ihnen das bezahlte Guthaben bereitzustellen (Vertragserfüllung), Feedback, um das Produkt zu verbessern, und kurzzeitig IP-Adressen, um Missbrauch zu verhindern (berechtigtes Interesse). Ihre Transkripte liegen nicht auf unseren Servern: Sie können sie direkt in der Erweiterung ansehen, exportieren oder löschen. Sie können sich außerdem bei einer Datenschutzaufsichtsbehörde beschweren.",
     "dataRetention": "Datenspeicherung",
-    "dataRetentionBody": "Kauf-, Lizenz- und Testdaten bewahren wir auf, solange dein Guthaben nutzbar ist und bis du die Löschung verlangst – außer Verkaufsdaten, die wir aus buchhalterischen und steuerlichen Gründen aufbewahren müssen. Feedback bleibt gespeichert, bis wir es löschen oder du uns darum bittest. Unsere Datenbank wird täglich gesichert, daher können gelöschte Daten in einer Sicherung verbleiben, bis diese ersetzt wird. Transkripte und Einstellungen bleiben in deinem Browser, solange du sie behältst.",
+    "dataRetentionBody": "Kauf-, Lizenz- und Testdaten bewahren wir auf, solange Ihr Guthaben nutzbar ist und bis Sie die Löschung verlangen – außer Verkaufsdaten, die wir aus buchhalterischen und steuerlichen Gründen aufbewahren müssen. Feedback bleibt gespeichert, bis wir es löschen oder Sie uns darum bitten. Unsere Datenbank wird täglich gesichert, daher können gelöschte Daten in einer Sicherung verbleiben, bis diese ersetzt wird. Transkripte und Einstellungen bleiben in Ihrem Browser, solange Sie sie behalten.",
     "changes": "Änderungen dieser Richtlinie",
     "changesBody": "Wir können diese Datenschutzrichtlinie von Zeit zu Zeit aktualisieren, um Änderungen in unseren Praktiken oder rechtlichen Anforderungen widerzuspiegeln. Wir werden Sie über wesentliche Änderungen informieren, indem wir das Datum der letzten Aktualisierung auf dieser Seite aktualisieren. Ihre fortgesetzte Nutzung von LessonScriptor nach solchen Änderungen gilt als Ihre Zustimmung zur aktualisierten Richtlinie.",
     "contactTitle": "Kontakt",
     "contactBody": "Wenn Sie Fragen, Bedenken oder Anfragen zu dieser Datenschutzrichtlinie oder unseren Datenschutzpraktiken haben, kontaktieren Sie uns unter:",
     "englishNote": "Diese Datenschutzerklärung ist in mehrere Sprachen übersetzt. Weicht eine Übersetzung von der englischen Fassung ab, gilt die englische Fassung.",
-    "whatWeCollectPurchase": "Wenn du Guthaben kaufst: die E-Mail-Adresse, die du beim Stripe-Checkout angibst, deinen Lizenzschlüssel, dein Guthaben, ein Protokoll der Käufe und des Guthabenverbrauchs (Datum und Anzahl der Sekunden, nie Audio oder Text), wann du den KI-Modus zuletzt genutzt hast und ob du dich von unseren E-Mails abgemeldet hast.",
-    "whatWeCollectTrial": "Wenn du die kostenlose Testphase startest: eine zufällige Test-ID, eine zufällige Geräte-ID, die die Erweiterung erzeugt (damit es pro Gerät eine Testphase gibt), und dieselben Guthabendaten. Es wird keine E-Mail-Adresse erhoben.",
-    "whatWeCollectFeedback": "Wenn du Feedback aus der Erweiterung sendest: deine Nachricht, Version und Sprache der Erweiterung und deine E-Mail-Adresse, falls du sie angibst. Feedback zu Magie enthält außerdem deine Bewertung 👍 oder 👎 und wie oft du jedes Magie-Werkzeug genutzt hast, nie dein Transkript; die E-Mail-Adresse deines Kontos wird nur mitgeschickt, wenn du „Ihr dürft mir dazu eine E-Mail schreiben“ ankreuzt. Nachrichten über unser Kontaktformular erreichen uns per E-Mail und werden nicht in unserer Datenbank gespeichert.",
+    "whatWeCollectPurchase": "Wenn Sie Guthaben kaufen: die E-Mail-Adresse, die Sie beim Stripe-Checkout angeben, Ihren Lizenzschlüssel, Ihr Guthaben, ein Protokoll der Käufe und des Guthabenverbrauchs (Datum und Anzahl der Sekunden, nie Audio oder Text), wann Sie den KI-Modus zuletzt genutzt haben und ob Sie sich von unseren E-Mails abgemeldet haben.",
+    "whatWeCollectTrial": "Wenn Sie die kostenlose Testphase starten: eine zufällige Test-ID, eine zufällige Geräte-ID, die die Erweiterung erzeugt (damit es pro Gerät eine Testphase gibt), und dieselben Guthabendaten. Es wird keine E-Mail-Adresse erhoben.",
+    "whatWeCollectFeedback": "Wenn Sie Feedback aus der Erweiterung senden: Ihre Nachricht, Version und Sprache der Erweiterung und Ihre E-Mail-Adresse, falls Sie sie angeben. Feedback zu Magie enthält außerdem Ihre Bewertung 👍 oder 👎 und wie oft Sie jedes Magie-Werkzeug genutzt haben, nie Ihr Transkript; die E-Mail-Adresse Ihres Kontos wird nur mitgeschickt, wenn Sie „Sie dürfen mir dazu eine E-Mail schreiben“ ankreuzen. Nachrichten über unser Kontaktformular erreichen uns per E-Mail und werden nicht in unserer Datenbank gespeichert.",
     "thirdPartyResend": "Versendet Lizenz- und Willkommens-E-Mails an Käufer und stellt uns Nachrichten aus dem Kontaktformular zu.",
     "thirdPartyHosting": "Website und Datenbank laufen auf unserem eigenen Server. Der Datenverkehr läuft über Cloudflare, das technische Daten wie IP-Adressen verarbeitet, um die Website auszuliefern und zu schützen. Unsere API begrenzt die Anzahl der Anfragen pro IP-Adresse mit kurzlebigen Zählern, die bei Upstash gespeichert werden."
   },
@@ -1188,7 +1188,7 @@
       ]
     },
     "metaTitle": "LessonScriptor für Studierende mit ADHS — Schluss mit geteilter Aufmerksamkeit zwischen Zuhören und Schreiben",
-    "metaDesc": "LessonScriptor ist die ADHS-freundliche Chrome-Erweiterung, die deine Vorlesungen automatisch transkribiert und das Arbeitsgedächtnis für echtes Lernen freisetzt.",
+    "metaDesc": "LessonScriptor ist die ADHS-freundliche Chrome-Erweiterung, die Ihre Vorlesungen automatisch transkribiert und das Arbeitsgedächtnis für echtes Lernen freisetzt.",
     "relatedHeading": "Weitere Leitfäden für Studierende mit ADHS",
     "readMore": "Mehr lesen"
   },
@@ -1332,12 +1332,12 @@
     "contactCta": "Kontakt aufnehmen"
   },
   "uninstall": {
-    "metaTitle": "Schade, dass du gehst",
-    "metaDesc": "Sag uns, warum du LessonScriptor deinstalliert hast, damit wir es verbessern können.",
-    "eyebrow": "Bevor du gehst",
-    "h1": "Schade, dass du gehst",
-    "subtitle": "Dein Feedback ist anonym und hilft uns, LessonScriptor zu verbessern.",
-    "reasonsLabel": "Warum hast du deinstalliert?",
+    "metaTitle": "Schade, dass Sie gehen",
+    "metaDesc": "Sagen Sie uns, warum Sie LessonScriptor deinstalliert haben, damit wir es verbessern können.",
+    "eyebrow": "Bevor Sie gehen",
+    "h1": "Schade, dass Sie gehen",
+    "subtitle": "Ihr Feedback ist anonym und hilft uns, LessonScriptor zu verbessern.",
+    "reasonsLabel": "Warum haben Sie deinstalliert?",
     "reasons": [
       {
         "id": "too_complex",
@@ -1382,16 +1382,16 @@
         "label": "In der Transkription fehlten Wörter"
       }
     ],
-    "commentPlaceholder": "Möchtest du uns noch etwas mitteilen? (optional)",
+    "commentPlaceholder": "Möchten Sie uns noch etwas mitteilen? (optional)",
     "missingFeaturePlaceholder": "Welche Funktion hat gefehlt? (z. B. Sprechererkennung, PDF-Export, Offline-Modus)",
-    "missingFeatureRequired": "Sag uns, welche Funktion — das hilft uns bei der Priorisierung.",
+    "missingFeatureRequired": "Sagen Sie uns, welche Funktion — das hilft uns bei der Priorisierung.",
     "bugPlaceholder": "Was ist schiefgelaufen? Schritte zur Reproduktion helfen sehr.",
     "submit": "Feedback senden",
     "sending": "Senden...",
     "successH1": "Danke",
-    "successBody": "Danke für dein Feedback. Du bist jederzeit wieder willkommen.",
+    "successBody": "Danke für Ihr Feedback. Sie sind jederzeit wieder willkommen.",
     "reinstallCTA": "LessonScriptor erneut installieren",
-    "emailPlaceholder": "Deine E-Mail (optional) — damit wir nachfragen oder dich informieren können, wenn es verfügbar ist",
+    "emailPlaceholder": "Ihre E-Mail (optional) — damit wir nachfragen oder Sie informieren können, wenn es verfügbar ist",
     "emailInvalid": "Das sieht nicht nach einer gültigen E-Mail-Adresse aus"
   },
   "whatsNew": {
@@ -1407,19 +1407,19 @@
         "bullets": [
           "Neuer Magie-Button (Beta) in den KI-Modi. Formatieren macht aus dem Transkript saubere Absätze, Aufräumen entfernt Ähms, Wiederholungen und abgebrochene Sätze, und Gliedern fügt Themenüberschriften hinzu. Die Worte der Sprecherin oder des Sprechers bleiben gleich.",
           "Notizen schreibt eine kurze Zusammenfassung, die Kernpunkte und die wichtigsten Begriffe, alles aus dem, was tatsächlich gesagt wurde.",
-          "Eigener Prompt: Frag nach allem, etwa einem Quiz, Lernkarten oder einer Übersetzung. Füg die Antwort über dem Transkript ein oder schreib das Transkript selbst um.",
-          "Rückgängig geht immer, auch nach dem Neuladen. Magie ist beim Kauf von Stunden und in der kostenlosen Testphase enthalten. Es ist eine Beta: Sag uns über „Feedback senden“ im Magie-Menü, wie es läuft.",
+          "Eigener Prompt: Fragen Sie nach allem, etwa einem Quiz, Lernkarten oder einer Übersetzung. Fügen Sie die Antwort über dem Transkript ein oder schreiben Sie das Transkript selbst um.",
+          "Rückgängig geht immer, auch nach dem Neuladen. Magie ist beim Kauf von Stunden und in der kostenlosen Testphase enthalten. Es ist eine Beta: Sagen Sie uns über „Feedback senden“ im Magie-Menü, wie es läuft.",
           "In Zoom und Google Meet zeigen Screenshots jetzt den geteilten Bildschirm statt der Kamera einer Person oder des ganzen Meeting-Fensters."
         ]
       },
       {
         "version": "1.1.5",
         "date": "22. Oktober 2026",
-        "headline": "Live-Text in den KI-Modi, Screenshots genau dort, wo du klickst",
+        "headline": "Live-Text in den KI-Modi, Screenshots genau dort, wo Sie klicken",
         "bullets": [
           "Die KI-Modi zeigen Gesprochenes sofort als grauen Live-Text an und ersetzen ihn wenige Sekunden später durch das genaue KI-Transkript. Die Vorschau wird nie gespeichert, exportiert oder berechnet.",
-          "In den KI-Modi bleiben Screenshots genau dort, wo du geklickt hast: Vor dem Klick Gesprochenes steht über dem Bild, später Gesprochenes erscheint darunter.",
-          "Zeitstempel im Transkript folgen jetzt der Videoposition, genau wie Screenshot-Zeitstempel. Ein Klick auf einen Zeitstempel springt so zur richtigen Stelle, auch wenn du mitten im Video begonnen oder zurückgespult hast.",
+          "In den KI-Modi bleiben Screenshots genau dort, wo Sie geklickt haben: Vor dem Klick Gesprochenes steht über dem Bild, später Gesprochenes erscheint darunter.",
+          "Zeitstempel im Transkript folgen jetzt der Videoposition, genau wie Screenshot-Zeitstempel. Ein Klick auf einen Zeitstempel springt so zur richtigen Stelle, auch wenn Sie mitten im Video begonnen oder zurückgespult haben.",
           "Die KI-Modi schneiden das Audio an natürlichen Sprechpausen statt mitten im Satz, sodass weniger Wörter auf zwei Segmente verteilt werden."
         ]
       },
@@ -1428,10 +1428,10 @@
         "date": "6. Oktober 2026",
         "headline": "Zuverlässigere Screenshots und klarere Transkriptionshinweise",
         "bullets": [
-          "Entferne unerwünschte Screenshots mit der ×-Schaltfläche, auch in gespeicherten Transkripten.",
-          "Erstelle Video-Screenshots zuverlässiger, auch wenn die Wiedergabe bereits vor dem Öffnen der Seitenleiste begonnen hat oder der Player wechselt.",
+          "Entfernen Sie unerwünschte Screenshots mit der ×-Schaltfläche, auch in gespeicherten Transkripten.",
+          "Erstellen Sie Video-Screenshots zuverlässiger, auch wenn die Wiedergabe bereits vor dem Öffnen der Seitenleiste begonnen hat oder der Player wechselt.",
           "Im Mikrofonmodus bleiben Screenshots an der beim Klick sichtbaren Textposition; neuer Text erscheint darunter.",
-          "Weniger doppelte Passagen im Mikrofonmodus. Noch nicht fertig verarbeiteter Text bleibt vor Änderungen geschützt: Warte auf eine Sprechpause oder pausiere das Video selbst und warte, bis die Verarbeitung abgeschlossen ist.",
+          "Weniger doppelte Passagen im Mikrofonmodus. Noch nicht fertig verarbeiteter Text bleibt vor Änderungen geschützt: Warten Sie auf eine Sprechpause oder pausieren Sie das Video selbst und warten Sie, bis die Verarbeitung abgeschlossen ist.",
           "Die KI-Verarbeitungsanzeige erscheint bei jedem Upload erneut, auch nach mehreren Aufnahmesitzungen.",
           "Zuverlässigere Synchronisierung von Wiedergabe und Pause in den KI-Modi, mit klareren Hinweisen, wenn ein Befehl fehlschlägt.",
           "Eine größere, beschriftete Einstellungen-Schaltfläche und aktualisierte Hinweise in allen Oberflächensprachen."
@@ -1440,10 +1440,10 @@
       {
         "version": "1.1.0",
         "date": "30. August 2026",
-        "headline": "Füge Screenshots zu deinem Transkript hinzu",
+        "headline": "Fügen Sie Screenshots zu Ihrem Transkript hinzu",
         "bullets": [
-          "Erfasse ein Bild des Videos, das du gerade ansiehst, und füge es direkt in dein Transkript ein, verankert am genauen Zeitpunkt — klicke einfach auf das Kamera-Symbol.",
-          "Exportiere Screenshots als eingebettete Bilder in deinem Markdown-Download, oder als Textverweis überall sonst (Klartext, Zwischenablage)."
+          "Erfassen Sie ein Bild des Videos, das Sie gerade ansehen, und fügen Sie es direkt in Ihr Transkript ein, verankert am genauen Zeitpunkt — klicken Sie einfach auf das Kamera-Symbol.",
+          "Exportieren Sie Screenshots als eingebettete Bilder in Ihrem Markdown-Download oder als Textverweis überall sonst (Klartext, Zwischenablage)."
         ]
       },
       {
@@ -1459,7 +1459,7 @@
         "date": "26. August 2026",
         "headline": "Kostenlose Tab-Audio-Testphase und mehr Sprachen",
         "bullets": [
-          "Probiere den Tab-Audio-Modus kostenlos aus, kein Konto erforderlich.",
+          "Probieren Sie den Tab-Audio-Modus kostenlos aus, kein Konto erforderlich.",
           "Erweiterte Sprachunterstützung für Transkription und Oberfläche."
         ]
       },

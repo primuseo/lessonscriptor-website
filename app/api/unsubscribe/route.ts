@@ -28,7 +28,7 @@ const MESSAGES: Record<Locale, { title: string; done: string; invalid: string; c
   },
   de: {
     title: 'LessonScriptor',
-    done: 'Du bist abgemeldet. Du erhältst an dieser Adresse keine E-Mails mehr von uns.',
+    done: 'Sie sind abgemeldet. Sie erhalten an dieser Adresse keine E-Mails mehr von uns.',
     invalid: 'Dieser Abmeldelink ist ungültig oder abgelaufen.',
     confirm: '{email} von den E-Mails von LessonScriptor abmelden?',
     button: 'Abmeldung bestätigen',
