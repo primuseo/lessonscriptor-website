@@ -36,7 +36,7 @@ export default function TermsPage() {
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">2. Description of Service</h2>
           <p>
-            LessonScriptor is a free Chrome extension that provides real-time AI transcription of video content viewed in your web browser. The Extension operates in two modes: Free Mode and Premium Mode (described below). The Extension allows you to transcribe, edit, highlight, and export transcripts of video content to which you have authorized access.
+            LessonScriptor is a Chrome extension, with a free mode, that provides real-time transcription of video content viewed in your web browser. The Extension operates in two modes: Free Mode and Premium Mode (described below). The Extension allows you to transcribe, edit, highlight, and export transcripts of video content to which you have authorized access.
           </p>
         </section>
 
@@ -50,7 +50,7 @@ export default function TermsPage() {
         <section>
           <h2 className="text-2xl font-bold text-foreground mb-4">4. Premium Mode — Pay-as-You-Go</h2>
           <p>
-            Premium Mode uses advanced transcription powered by Grok (xAI), offering higher accuracy and compatibility with headphones. Premium Mode operates on a pay-as-you-go credit system. You purchase credits in packs (€10, €20, €30, etc.), and credits are consumed based on the duration of audio transcribed (approximately €1 per hour).
+            Premium Mode uses advanced transcription powered by Grok (xAI), offering higher accuracy and compatibility with headphones. Premium Mode operates on a pay-as-you-go credit system. You purchase credits in one-time packs (5 hours for $5, 15 hours for $12 or 30 hours for $21), and credits are consumed based on the duration of audio transcribed (from $0.70 per hour).
           </p>
           <ul className="list-disc list-inside space-y-2 ml-2">
             <li><strong>No Refunds on Used Credits:</strong> Credits used for transcription are non-refundable. You may request a refund for credits purchased in error within 30 days of purchase.</li>
