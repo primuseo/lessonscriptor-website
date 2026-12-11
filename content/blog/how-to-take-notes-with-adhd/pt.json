@@ -31,13 +31,13 @@
     "label": "Destaques principais",
     "lead": "O problema central: Tomar notas com TDAH é difícil porque seu cérebro não consegue simultaneamente ouvir, processar significado e escrever na velocidade da aula — uma divisão cognitiva tripla que sobrecarrega a memória operacional.",
     "bullets": [
-      "Melhor solução: Use transcrição ao vivo (como Lessonscriptor) para remover a escrita da equação completamente. Ouça e compreenda — a extensão faz o resto.",
+      "Melhor solução: Use transcrição ao vivo (como LessonScriptor) para remover a escrita da equação completamente. Ouça e compreenda — a extensão faz o resto.",
       "Melhor estrutura: Pomodoro + transcrição ao vivo = capture automaticamente, revise em blocos focados de 25 minutos.",
-      "Melhores ferramentas em 2026: Lessonscriptor (vídeo/navegador), Otter.ai (reuniões presenciais), Notion (organização), Anki (revisão).",
+      "Melhores ferramentas em 2026: LessonScriptor (vídeo/navegador), Otter.ai (reuniões presenciais), Notion (organização), Anki (revisão).",
       "Funciona em: Aulas do YouTube, gravações do Zoom, plataformas LMS universitárias, Coursera, e qualquer outro vídeo reproduzido no Chrome."
     ]
   },
-  "intro": "Tomar notas com TDAH é difícil porque sua memória operacional não consegue fazer três coisas ao mesmo tempo — e tomar notas tradicional exige exatamente isso: ouvir o professor, processar o que ele quer dizer, e escrever antes da próxima frase chegar. A solução mais eficaz não é uma caneta melhor ou um layout de caderno diferente. É remover completamente a tarefa de escrever através de transcrição ao vivo. Ferramentas como Lessonscriptor, uma extensão do Chrome que transcreve qualquer vídeo em tempo real, tornam isso possível gratuitamente — sem assinatura, sem instalar um app, e sem precisar de aprovação de um escritório de acessibilidade universitário.",
+  "intro": "Tomar notas com TDAH é difícil porque sua memória operacional não consegue fazer três coisas ao mesmo tempo — e tomar notas tradicional exige exatamente isso: ouvir o professor, processar o que ele quer dizer, e escrever antes da próxima frase chegar. A solução mais eficaz não é uma caneta melhor ou um layout de caderno diferente. É remover completamente a tarefa de escrever através de transcrição ao vivo. Ferramentas como LessonScriptor, uma extensão do Chrome que transcreve qualquer vídeo em tempo real, tornam isso possível gratuitamente — sem assinatura, sem instalar um app, e sem precisar de aprovação de um escritório de acessibilidade universitário.",
   "stats": [
     {
       "number": "1 em 12",
@@ -60,9 +60,9 @@
       "figure": {
         "type": "svg_diagram",
         "id": "cognitive-load-diagram",
-        "alt": "Diagrama comparando carga cognitiva de tomar notas tradicionais (três círculos sobrepostos: ouvir, processar, escrever) versus transcrição ao vivo (dois círculos: ouvir, processar — com Lessonscriptor cuidando da escrita)",
+        "alt": "Diagrama comparando carga cognitiva de tomar notas tradicionais (três círculos sobrepostos: ouvir, processar, escrever) versus transcrição ao vivo (dois círculos: ouvir, processar — com LessonScriptor cuidando da escrita)",
         "caption": "Tomar notas tradicionais sobrecarrega a memória operacional com três tarefas simultâneas. A transcrição ao vivo cuida da escrita automaticamente, deixando apenas duas tarefas: ouvir e compreender.",
-        "description_for_designer": "Diagrama com dois painéis. Painel esquerdo (tons vermelhos, rótulo 'Tomar notas tradicional'): três círculos sobrepostos rotulados Ouvir / Processar / Escrever — legenda 'Sobrecarga de memória operacional'. Painel direito (tons verdes, rótulo 'Com transcrição ao vivo'): dois círculos sobrepostos Ouvir / Processar, mais uma caixa roxa separada rotulada 'Lessonscriptor escreve ✓' — legenda 'Carga cognitiva reduzida em 33%'. Conectado por uma seta. Estilo limpo, flat, moderno."
+        "description_for_designer": "Diagrama com dois painéis. Painel esquerdo (tons vermelhos, rótulo 'Tomar notas tradicional'): três círculos sobrepostos rotulados Ouvir / Processar / Escrever — legenda 'Sobrecarga de memória operacional'. Painel direito (tons verdes, rótulo 'Com transcrição ao vivo'): dois círculos sobrepostos Ouvir / Processar, mais uma caixa roxa separada rotulada 'LessonScriptor escreve ✓' — legenda 'Carga cognitiva reduzida em 33%'. Conectado por uma seta. Estilo limpo, flat, moderno."
       },
       "links": [
         {
@@ -79,10 +79,10 @@
       "subsections": [
         {
           "h3": "1. Transcrição ao vivo (impacto máximo)",
-          "body": "A transcrição ao vivo é a mudança de maior impacto que um estudante com TDAH pode fazer em seu fluxo de trabalho de anotações. Ao capturar automaticamente tudo dito em uma aula, elimina completamente a tarefa de escrever — o estudante ouve e compreende, enquanto o software transcreve. Lessonscriptor (/for-adhd-students) é a única extensão do Chrome que faz isso para qualquer vídeo, não apenas reuniões.",
+          "body": "A transcrição ao vivo é a mudança de maior impacto que um estudante com TDAH pode fazer em seu fluxo de trabalho de anotações. Ao capturar automaticamente tudo dito em uma aula, elimina completamente a tarefa de escrever — o estudante ouve e compreende, enquanto o software transcreve. LessonScriptor (/for-adhd-students) é a única extensão do Chrome que faz isso para qualquer vídeo, não apenas reuniões.",
           "internal_links": [
             {
-              "text": "Lessonscriptor",
+              "text": "LessonScriptor",
               "href": "/for-adhd-students"
             }
           ]
@@ -138,15 +138,15 @@
     {
       "id": "live-transcription",
       "h2": "Como a transcrição ao vivo resolve o problema de tomar notas com TDAH?",
-      "body": "A transcrição ao vivo resolve o problema de tomar notas com TDAH convertendo áudio falado em texto pesquisável e editável em tempo real, então o estudante nunca precisa dividir atenção entre ouvir e escrever. Legendas ao vivo no Chrome (/live-captions-chrome) são a forma mais simples disso, mas ferramentas dedicadas como Lessonscriptor vão além — elas capturam a transcrição completa, permitem destaque e anotação, e exportam para texto ou PDF para revisão.\n\nA ciência cognitiva é clara: quando escrita é removida como uma demanda simultânea, compreensão melhora. Um estudo de 2019 publicado em Psychological Science encontrou que anotadores de laptop que foram impedidos de transcrição verbiça mostraram significativamente melhor compreensão conceitual que aqueles que digitavam livremente — porque processavam significado em vez de apenas copiar palavras. A transcrição ao vivo replica esse efeito automaticamente: já que você não está escrevendo, você não está transcrevendo — você está ouvindo.\n\nA vantagem prática que Lessonscriptor tem sobre alternativas como Otter.ai (otter.ai) é escopo. Otter.ai é projetado para reuniões e requer gravação ou upload de áudio. Lessonscriptor funciona diretamente dentro do Chrome em qualquer vídeo — uma aula do YouTube, uma gravação do Zoom, um módulo Canvas LMS, um curso Coursera — sem uploads de arquivo ou troca de app. Para estudantes cujas aulas vivem em quatro plataformas diferentes, essa amplitude nativa do navegador importa.",
+      "body": "A transcrição ao vivo resolve o problema de tomar notas com TDAH convertendo áudio falado em texto pesquisável e editável em tempo real, então o estudante nunca precisa dividir atenção entre ouvir e escrever. Legendas ao vivo no Chrome (/live-captions-chrome) são a forma mais simples disso, mas ferramentas dedicadas como LessonScriptor vão além — elas capturam a transcrição completa, permitem destaque e anotação, e exportam para texto ou PDF para revisão.\n\nA ciência cognitiva é clara: quando escrita é removida como uma demanda simultânea, compreensão melhora. Um estudo de 2019 publicado em Psychological Science encontrou que anotadores de laptop que foram impedidos de transcrição verbiça mostraram significativamente melhor compreensão conceitual que aqueles que digitavam livremente — porque processavam significado em vez de apenas copiar palavras. A transcrição ao vivo replica esse efeito automaticamente: já que você não está escrevendo, você não está transcrevendo — você está ouvindo.\n\nA vantagem prática que LessonScriptor tem sobre alternativas como Otter.ai (otter.ai) é escopo. Otter.ai é projetado para reuniões e requer gravação ou upload de áudio. LessonScriptor funciona diretamente dentro do Chrome em qualquer vídeo — uma aula do YouTube, uma gravação do Zoom, um módulo Canvas LMS, um curso Coursera — sem uploads de arquivo ou troca de app. Para estudantes cujas aulas vivem em quatro plataformas diferentes, essa amplitude nativa do navegador importa.",
       "figure": {
         "type": "image",
         "src": "/images/lessonscriptor-interface-adhd.png",
-        "alt": "Painel de extensão Lessonscriptor Chrome mostrando transcrição ao vivo de uma aula em vídeo, com texto de transcrição aparecendo em tempo real ao lado do vídeo",
+        "alt": "Painel de extensão LessonScriptor Chrome mostrando transcrição ao vivo de uma aula em vídeo, com texto de transcrição aparecendo em tempo real ao lado do vídeo",
         "width": 1200,
         "height": 700,
-        "caption": "Lessonscriptor transcreve qualquer vídeo do Chrome em tempo real. Sem upload necessário — funciona diretamente na página onde o vídeo é reproduzido.",
-        "description_for_designer": "Screenshot do produto mostrando Lessonscriptor rodando ao lado de uma aula em vídeo no Chrome. O painel mostra texto de transcrição em tempo real aparecendo no lado direito, com o vídeo à esquerda. Mostre os botões de destaque e export visíveis no painel."
+        "caption": "LessonScriptor transcreve qualquer vídeo do Chrome em tempo real. Sem upload necessário — funciona diretamente na página onde o vídeo é reproduzido.",
+        "description_for_designer": "Screenshot do produto mostrando LessonScriptor rodando ao lado de uma aula em vídeo no Chrome. O painel mostra texto de transcrição em tempo real aparecendo no lado direito, com o vídeo à esquerda. Mostre os botões de destaque e export visíveis no painel."
       },
       "links": [
         {
@@ -163,28 +163,28 @@
     },
     {
       "id": "setup",
-      "h2": "Como uso Lessonscriptor para transcrever aulas automaticamente?",
-      "body": "Configurar Lessonscriptor leva menos de cinco minutos e não requer conta no modo gratuito. Aqui está o processo exato:",
+      "h2": "Como uso LessonScriptor para transcrever aulas automaticamente?",
+      "body": "Configurar LessonScriptor leva menos de cinco minutos e não requer conta no modo gratuito. Aqui está o processo exato:",
       "steps": [
-        "Instale a extensão na Chrome Web Store. Procure por 'Lessonscriptor' na Chrome Web Store ou clique 'Adicionar ao Chrome' diretamente do site Lessonscriptor. A instalação leva cerca de 30 segundos e não requer inscrição para a camada gratuita.",
+        "Instale a extensão na Chrome Web Store. Procure por 'LessonScriptor' na Chrome Web Store ou clique 'Adicionar ao Chrome' diretamente do site LessonScriptor. A instalação leva cerca de 30 segundos e não requer inscrição para a camada gratuita.",
         "Abra seu vídeo de aula no Chrome. Navegue para o vídeo que deseja transcrever. Isso funciona com YouTube, gravações do Zoom, plataformas LMS universitárias (Canvas, Moodle, Blackboard, Brightspace), Coursera, edX, ou qualquer outro vídeo reproduzido diretamente no Chrome.",
-        "Clique no ícone Lessonscriptor na barra de ferramentas do Chrome. O ícone da extensão aparece no topo direito da janela do Chrome. Clique nele para abrir o painel de transcrição. Você pode posicionar o painel em um dos lados do vídeo ou abrir em uma janela separada se tiver um segundo monitor.",
-        "Pressione Iniciar e assista a aula normalmente. Depois de pressionar Iniciar, Lessonscriptor começa a transcrever. Você não precisa fazer mais nada durante a aula — apenas assista, ouça e compreenda. A extensão captura tudo. Se seu professor disser algo importante, você pode tocar um botão para marcar esse momento na transcrição.",
+        "Clique no ícone LessonScriptor na barra de ferramentas do Chrome. O ícone da extensão aparece no topo direito da janela do Chrome. Clique nele para abrir o painel de transcrição. Você pode posicionar o painel em um dos lados do vídeo ou abrir em uma janela separada se tiver um segundo monitor.",
+        "Pressione Iniciar e assista a aula normalmente. Depois de pressionar Iniciar, LessonScriptor começa a transcrever. Você não precisa fazer mais nada durante a aula — apenas assista, ouça e compreenda. A extensão captura tudo. Se seu professor disser algo importante, você pode tocar um botão para marcar esse momento na transcrição.",
         "Revise e exporte após a aula. Depois do vídeo, sua transcrição completa está no painel. Destaque seções principais, adicione suas próprias anotações, e exporte para texto ou PDF. Então use o método Pomodoro para revisar em blocos focados de 25 minutos — muito mais fácil quando você já tem notas completas e organizadas para trabalhar."
       ],
       "figure": {
         "type": "image",
         "src": "/images/lessonscriptor-setup-steps.png",
-        "alt": "Screenshot anotado mostrando a extensão Lessonscriptor Chrome sendo ativada, com indicadores numerados para o ícone da barra de ferramentas, botão iniciar, e painel de transcrição",
+        "alt": "Screenshot anotado mostrando a extensão LessonScriptor Chrome sendo ativada, com indicadores numerados para o ícone da barra de ferramentas, botão iniciar, e painel de transcrição",
         "width": 1200,
         "height": 500,
-        "caption": "A configuração de Lessonscriptor leva menos de cinco minutos. Uma vez instalado, ative em qualquer vídeo do Chrome com um único clique.",
+        "caption": "A configuração de LessonScriptor leva menos de cinco minutos. Uma vez instalado, ative em qualquer vídeo do Chrome com um único clique.",
         "description_for_designer": "Screenshot anotado passo a passo mostrando o fluxo de instalação e o ícone da extensão na barra de ferramentas do Chrome, depois o painel aberto com uma aula. Rótulos de indicador numerados: 1. Ícone da barra de ferramentas Chrome, 2. Botão Iniciar, 3. Painel de transcrição ao vivo, 4. Botão destaque/marcar."
       },
       "callout": {
         "type": "warning",
         "label": "Isso é permitido?",
-        "body": "Sim. A transcrição ao vivo é uma tecnologia assistiva equivalente a uma faixa de legenda fechada ou um anotador fornecido por escritório de deficiência — ambos amplamente fornecidos por universidades para estudantes com TDAH. Usar Lessonscriptor para capturar uma aula que você está assistindo é não diferente de usar um gravador digital com permissão. Sempre verifique a política de gravação de sua universidade para aulas presenciais ao vivo; para conteúdo online gravado, transcrição é universalmente permitida."
+        "body": "Sim. A transcrição ao vivo é uma tecnologia assistiva equivalente a uma faixa de legenda fechada ou um anotador fornecido por escritório de deficiência — ambos amplamente fornecidos por universidades para estudantes com TDAH. Usar LessonScriptor para capturar uma aula que você está assistindo é não diferente de usar um gravador digital com permissão. Sempre verifique a política de gravação de sua universidade para aulas presenciais ao vivo; para conteúdo online gravado, transcrição é universalmente permitida."
       }
     },
     {
@@ -203,10 +203,10 @@
         "rows": [
           {
             "cells": [
-              "Lessonscriptor",
+              "LessonScriptor",
               "Transcrição ao vivo de qualquer vídeo no Chrome",
               "✓ Qualquer vídeo Chrome",
-              "✓ Gratuito para sempre",
+              "✓ Modo gratuito para sempre (modo IA a partir de US$ 0,70/h)",
               "★★★★★"
             ],
             "highlight": true,
@@ -264,7 +264,7 @@
           }
         ]
       },
-      "body_after_table": "Para estudantes com TDAH cujas aulas estão principalmente no YouTube ou numa plataforma de vídeo universitária, Lessonscriptor é a única ferramenta nessa lista que funciona diretamente dentro do navegador em qualquer vídeo. Para estudantes cujo desafio principal é aulas presenciais ou reuniões de equipe, Otter.ai cobre essa lacuna bem — as duas ferramentas se complementam. Para aulas de vídeo YouTube especificamente, veja o guia detalhado sobre como transcrever vídeos do YouTube (/transcribe-youtube-video).",
+      "body_after_table": "Para estudantes com TDAH cujas aulas estão principalmente no YouTube ou numa plataforma de vídeo universitária, LessonScriptor é a única ferramenta nessa lista que funciona diretamente dentro do navegador em qualquer vídeo. Para estudantes cujo desafio principal é aulas presenciais ou reuniões de equipe, Otter.ai cobre essa lacuna bem — as duas ferramentas se complementam. Para aulas de vídeo YouTube especificamente, veja o guia detalhado sobre como transcrever vídeos do YouTube (/transcribe-youtube-video).",
       "internal_links": [
         {
           "text": "como transcrever vídeos do YouTube",
@@ -275,14 +275,14 @@
     {
       "id": "paper-vs-digital",
       "h2": "Devo usar notas em papel ou digitais se tenho TDAH?",
-      "body": "Tomar notas digitalmente é geralmente melhor para estudantes com TDAH, por três razões concretas: é pesquisável, reorganizável sem reescrever, e exportável para outras ferramentas. Notas em papel devem ser manualmente transcritas para serem pesquisáveis, degradam em organização conforme um caderno se enche, e não podem ser vinculadas a outros materiais.\n\nDito isso, escrever à mão breves resumos após uma aula — não durante — ativa vias diferentes de codificação de memória que digitar. Um estudo frequentemente citado de 2014 por Mueller e Oppenheimer em Psychological Science encontrou notas escritas à mão levando a melhor compreensão conceitual que notas de laptop, especificamente porque estudantes parafraseavam em vez de transcreviam. A solução que captura ambas as vantagens: deixe Lessonscriptor transcrever durante a aula, então escreva à mão um resumo de 5 frases imediatamente depois. Você consegue captura verbiça E benefícios de codificação da escrita à mão, sem a colisão cognitiva de tentar fazer ambos em tempo real."
+      "body": "Tomar notas digitalmente é geralmente melhor para estudantes com TDAH, por três razões concretas: é pesquisável, reorganizável sem reescrever, e exportável para outras ferramentas. Notas em papel devem ser manualmente transcritas para serem pesquisáveis, degradam em organização conforme um caderno se enche, e não podem ser vinculadas a outros materiais.\n\nDito isso, escrever à mão breves resumos após uma aula — não durante — ativa vias diferentes de codificação de memória que digitar. Um estudo frequentemente citado de 2014 por Mueller e Oppenheimer em Psychological Science encontrou notas escritas à mão levando a melhor compreensão conceitual que notas de laptop, especificamente porque estudantes parafraseavam em vez de transcreviam. A solução que captura ambas as vantagens: deixe LessonScriptor transcrever durante a aula, então escreva à mão um resumo de 5 frases imediatamente depois. Você consegue captura verbiça E benefícios de codificação da escrita à mão, sem a colisão cognitiva de tentar fazer ambos em tempo real."
     },
     {
       "id": "review",
       "h2": "Como reviso e retenho notas quando tenho TDAH?",
       "body": "Revisar notas com TDAH é mais eficaz quando a sessão de revisão é limitada em tempo, ativa (não leitura passiva), e agendada perto da aula original. Pesquisa sobre o efeito espaçamento — replicado em centenas de estudos — mostra que revisar material 24 horas após primeira exposição e novamente 7 dias depois produz significativamente mais forte retenção de longo prazo que revisão massed na noite antes de um exame.\n\nO fluxo de trabalho prático para estudantes com TDAH:",
       "ordered_list": [
-        "Dentro de 2 horas da aula — folheie a transcrição Lessonscriptor e destaque as 5–10 seções mais importantes. Adicione um resumo de 3 frases no topo.",
+        "Dentro de 2 horas da aula — folheie a transcrição LessonScriptor e destaque as 5–10 seções mais importantes. Adicione um resumo de 3 frases no topo.",
         "Naquela noite (um Pomodoro = 25 minutos) — converta seções destacadas em flashcards Anki. Mantenha cada card para um fato, definição ou conceito específico.",
         "24 horas depois — revise cards Anki para aquela aula. O algoritmo Anki manipula agendamento automaticamente.",
         "7 dias depois — Anki ressurge os cards que precisam reforço. Nenhuma tomada de decisão necessária — o app diz o que revisar."
@@ -291,9 +291,9 @@
       "callout": {
         "type": "tip",
         "label": "Para aprendizes a distância",
-        "body": "Se suas aulas estão pré-gravadas (comum em cursos online ou híbridos), você pode pausar, retroceder e re-transcrever qualquer seção com Lessonscriptor — uma vantagem que tomar notas presencial nunca oferece. Use a pausa para processar o que você acabou de ouvir antes de avançar. Veja o guia completo em Lessonscriptor para estudantes com TDAH (/for-adhd-students) para dicas específicas da plataforma.",
+        "body": "Se suas aulas estão pré-gravadas (comum em cursos online ou híbridos), você pode pausar, retroceder e re-transcrever qualquer seção com LessonScriptor — uma vantagem que tomar notas presencial nunca oferece. Use a pausa para processar o que você acabou de ouvir antes de avançar. Veja o guia completo em LessonScriptor para estudantes com TDAH (/for-adhd-students) para dicas específicas da plataforma.",
         "internal_link": {
-          "text": "Lessonscriptor para estudantes com TDAH",
+          "text": "LessonScriptor para estudantes com TDAH",
           "href": "/for-adhd-students"
         }
       }
@@ -301,7 +301,7 @@
   ],
   "cta": {
     "heading": "Tente transcrição ao vivo em sua próxima aula — gratuitamente",
-    "body": "Lessonscriptor funciona no YouTube, Zoom, Canvas, Coursera, e qualquer outro vídeo no Chrome. Sem assinatura. Sem necessidade de inscrição para começar.",
+    "body": "LessonScriptor funciona no YouTube, Zoom, Canvas, Coursera, e qualquer outro vídeo no Chrome. Sem assinatura. Sem necessidade de inscrição para começar.",
     "button_label": "Adicionar ao Chrome — é grátis",
     "button_href": "https://chromewebstore.google.com/detail/lessonscriptor/apofgfejefeeepabfbaabdijnokbpcgp"
   },
@@ -310,7 +310,7 @@
     "items": [
       {
         "q": "Qual é a melhor forma de tomar notas com TDAH?",
-        "a": "A melhor forma de tomar notas com TDAH é usar software de transcrição ao vivo que automaticamente captura tudo dito durante uma aula ou vídeo, então você pode focar em ouvir e compreender em vez de escrever. Lessonscriptor transcreve qualquer vídeo reproduzido no Chrome em tempo real — gratuito, sem assinatura. Após a aula, revise e anote a transcrição em blocos Pomodoro de 25 minutos."
+        "a": "A melhor forma de tomar notas com TDAH é usar software de transcrição ao vivo que automaticamente captura tudo dito durante uma aula ou vídeo, então você pode focar em ouvir e compreender em vez de escrever. LessonScriptor transcreve qualquer vídeo reproduzido no Chrome em tempo real — gratuito, sem assinatura. Após a aula, revise e anote a transcrição em blocos Pomodoro de 25 minutos."
       },
       {
         "q": "Por que tomar notas é tão difícil para pessoas com TDAH?",
@@ -318,15 +318,15 @@
       },
       {
         "q": "Posso usar uma extensão do Chrome para tomar notas com TDAH?",
-        "a": "Sim. Lessonscriptor é uma extensão do Chrome que transcreve qualquer vídeo — aulas do YouTube, gravações do Zoom, conteúdo de LMS universitário — diretamente dentro do navegador. Não requer inscrição para a camada gratuita e funciona sem fazer upload de arquivos. Isso torna a solução de transcrição mais sem fricção para estudantes cujas aulas estão espalhadas entre múltiplas plataformas."
+        "a": "Sim. LessonScriptor é uma extensão do Chrome que transcreve qualquer vídeo — aulas do YouTube, gravações do Zoom, conteúdo de LMS universitário — diretamente dentro do navegador. Não requer inscrição para a camada gratuita e funciona sem fazer upload de arquivos. Isso torna a solução de transcrição mais sem fricção para estudantes cujas aulas estão espalhadas entre múltiplas plataformas."
       },
       {
         "q": "É trapaça usar transcrição ao vivo como um estudante com TDAH?",
-        "a": "Não. A transcrição ao vivo é uma tecnologia assistiva equivalente a legendas fechadas ou um anotador fornecido por escritório de deficiência — ambos os quais universidades amplamente fornecem a estudantes com TDAH como acomodações padrão. Usar Lessonscriptor é não diferente de usar um anotador aprovado, exceto que você controla isso sem passar pelo processo de solicitação de acomodação."
+        "a": "Não. A transcrição ao vivo é uma tecnologia assistiva equivalente a legendas fechadas ou um anotador fornecido por escritório de deficiência — ambos os quais universidades amplamente fornecem a estudantes com TDAH como acomodações padrão. Usar LessonScriptor é não diferente de usar um anotador aprovado, exceto que você controla isso sem passar pelo processo de solicitação de acomodação."
       },
       {
         "q": "Devo tomar notas à mão ou digitalmente se tenho TDAH?",
-        "a": "Notas digitais são geralmente melhor para estudantes com TDAH porque são pesquisáveis, reorganizáveis, e vinculáveis a outros materiais. Porém, escrever à mão um breve resumo pós-aula (não durante a aula) adiciona benefícios de codificação de memória. A abordagem ótima: deixe Lessonscriptor transcrever a aula completa digitalmente, então escreva à mão um breve resumo imediatamente depois."
+        "a": "Notas digitais são geralmente melhor para estudantes com TDAH porque são pesquisáveis, reorganizáveis, e vinculáveis a outros materiais. Porém, escrever à mão um breve resumo pós-aula (não durante a aula) adiciona benefícios de codificação de memória. A abordagem ótima: deixe LessonScriptor transcrever a aula completa digitalmente, então escreva à mão um breve resumo imediatamente depois."
       },
       {
         "q": "O que é a técnica Pomodoro e ela ajuda revisão de notas com TDAH?",
@@ -336,10 +336,10 @@
   },
   "summary": {
     "heading": "Resumo: o sistema de tomar notas com TDAH que funciona",
-    "body": "Tomar notas com TDAH falha quando demanda simultânea audição, processamento e escrita — uma tarefa cognitiva que sobrecarrega a memória operacional por design. A correção estrutural é separar captura de revisão. Use transcrição ao vivo (Lessonscriptor) durante a aula para capturar tudo automaticamente. Use a técnica Pomodoro para revisar a transcrição em blocos focados de 25 minutos. Converta pontos-chave em flashcards Anki para retenção de repetição espaçada.\n\nEsse sistema não é uma solução alternativa — é um fluxo de trabalho melhor que tomar notas tradicional para quase qualquer aprendiz. Para estudantes com TDAH, é transformador: remove o gargalo, fecha as lacunas que lapsos de atenção criam, e produz notas completas e pesquisáveis de cada aula sem um único momento de escrita durante o vídeo.\n\nComece com a camada gratuita de Lessonscriptor (/for-adhd-students). Adicione Anki a mesma semana. Você notará a diferença em uma ou duas aulas.",
+    "body": "Tomar notas com TDAH falha quando demanda simultânea audição, processamento e escrita — uma tarefa cognitiva que sobrecarrega a memória operacional por design. A correção estrutural é separar captura de revisão. Use transcrição ao vivo (LessonScriptor) durante a aula para capturar tudo automaticamente. Use a técnica Pomodoro para revisar a transcrição em blocos focados de 25 minutos. Converta pontos-chave em flashcards Anki para retenção de repetição espaçada.\n\nEsse sistema não é uma solução alternativa — é um fluxo de trabalho melhor que tomar notas tradicional para quase qualquer aprendiz. Para estudantes com TDAH, é transformador: remove o gargalo, fecha as lacunas que lapsos de atenção criam, e produz notas completas e pesquisáveis de cada aula sem um único momento de escrita durante o vídeo.\n\nComece com a camada gratuita de LessonScriptor (/for-adhd-students). Adicione Anki a mesma semana. Você notará a diferença em uma ou duas aulas.",
     "internal_links": [
       {
-        "text": "Lessonscriptor",
+        "text": "LessonScriptor",
         "href": "/for-adhd-students"
       }
     ]
@@ -368,7 +368,7 @@
       ],
       "publisher": {
         "type": "Organization",
-        "name": "Lessonscriptor",
+        "name": "LessonScriptor",
         "logo": "/logo.png"
       },
       "keywords": [
@@ -381,14 +381,14 @@
     },
     {
       "type": "HowTo",
-      "name": "Como configurar Lessonscriptor para tomar notas de aula com TDAH",
-      "description": "Um guia passo a passo para usar a extensão Lessonscriptor Chrome para transcrever automaticamente aulas para estudantes com TDAH.",
+      "name": "Como configurar LessonScriptor para tomar notas de aula com TDAH",
+      "description": "Um guia passo a passo para usar a extensão LessonScriptor Chrome para transcrever automaticamente aulas para estudantes com TDAH.",
       "totalTime": "PT5M",
       "steps": [
         {
           "position": 1,
-          "name": "Instale Lessonscriptor",
-          "text": "Vá à Chrome Web Store e procure por Lessonscriptor, ou visite o site Lessonscriptor. Clique 'Adicionar ao Chrome' e confirme a instalação."
+          "name": "Instale LessonScriptor",
+          "text": "Vá à Chrome Web Store e procure por LessonScriptor, ou visite o site LessonScriptor. Clique 'Adicionar ao Chrome' e confirme a instalação."
         },
         {
           "position": 2,
@@ -398,12 +398,12 @@
         {
           "position": 3,
           "name": "Ative a extensão",
-          "text": "Clique no ícone Lessonscriptor na barra de ferramentas do Chrome. Um painel de transcrição abrirá ao lado do vídeo."
+          "text": "Clique no ícone LessonScriptor na barra de ferramentas do Chrome. Um painel de transcrição abrirá ao lado do vídeo."
         },
         {
           "position": 4,
           "name": "Inicie a transcrição",
-          "text": "Pressione o botão 'Iniciar' no painel Lessonscriptor. A extensão começará a capturar e transcrever áudio do vídeo em tempo real."
+          "text": "Pressione o botão 'Iniciar' no painel LessonScriptor. A extensão começará a capturar e transcrever áudio do vídeo em tempo real."
         },
         {
           "position": 5,

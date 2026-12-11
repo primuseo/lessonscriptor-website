@@ -33,7 +33,7 @@
     "headline": "5 outils qui résolvront vos défis d'étude neurodivergents",
     "tools": [
       {
-        "name": "Lessonscriptor",
+        "name": "LessonScriptor",
         "for": "TDAH, Dyslexie, Spectre autistique",
         "why": "La transcription en direct de n'importe quelle vidéo réduit la charge cognitive de la prise de notes et crée des notes consultables"
       },
@@ -98,7 +98,7 @@
       "h2": "Quels sont les meilleurs outils d'étude pour les étudiants neurodivergents ?",
       "paragraphs": [
         "Il n'existe pas d'outil unique « meilleur » pour les étudiants neurodivergents car les cerveaux neurodivergents sont divers. Cependant, la recherche et les commentaires du monde réel pointent systématiquement vers cinq catégories d'outils qui résolvent des problèmes d'étude fondamentaux :",
-        "**1. Transcription en direct (Capture de cours).** Élimine la charge cognitive de l'écoute et de l'écriture simultanées. Lessonscriptor, Otter.ai et des outils similaires créent des notes instantanées et consultables sans effort en temps réel. Pour le TDAH, cela libère la mémoire de travail pour vraiment écouter. Pour la dyslexie, une transcription textuelle est plus facile à annoter que les notes manuscrites. Pour le spectre autistique, la sortie écrite structurée élimine la demande sensorielle de l'écriture manuscrite ou de la dactylographie en temps réel.",
+        "**1. Transcription en direct (Capture de cours).** Élimine la charge cognitive de l'écoute et de l'écriture simultanées. LessonScriptor, Otter.ai et des outils similaires créent des notes instantanées et consultables sans effort en temps réel. Pour le TDAH, cela libère la mémoire de travail pour vraiment écouter. Pour la dyslexie, une transcription textuelle est plus facile à annoter que les notes manuscrites. Pour le spectre autistique, la sortie écrite structurée élimine la demande sensorielle de l'écriture manuscrite ou de la dactylographie en temps réel.",
         "**2. Synthèse vocale (Support de lecture).** Speechify, Lecteur immersif (intégré à Edge et OneNote) et des outils similaires ajoutent de l'audio au contenu écrit. Pour la dyslexie, le texte + l'audio simultanés créent un double encodage, ce qui accélère la lecture et améliore la compréhension. Pour le TDAH, l'audio maintient l'attention sur la lecture dense. Pour l'autisme, le mode d'écoute peut réduire la fatigue du traitement visuel.",
         "**3. Répétition espacée (Systèmes de mémoire).** Anki, Quizlet et des outils similaires utilisent la science cognitive pour combattre la courbe de l'oubli. La récupération active (vous tester vous-même) crée la mémoire à long terme beaucoup plus efficacement que la relecture passive. Pour tous les trois profils neurodivergents, la répétition espacée réduit le fardeau de la mémoire—vous ne mémorisez pas ; l'outil l'espace pour vous.",
         "**4. Décomposition des tâches (Fonctions exécutives).** Goblin Tools et des applications similaires de décomposition des tâches décomposent les grandes tâches en micro-étapes dopamine-friendly. Pour le TDAH, cela rend le démarrage plus facile et élimine la paralysie exécutive. Pour l'autisme, la clarté des tâches et la structure réduisent l'anxiété. Pour la dyslexie, décomposer les tâches d'écriture en morceaux plus petits allège la charge cognitive.",
@@ -109,15 +109,15 @@
       "h2": "Meilleurs outils neurodivergents pour capturer le contenu des cours",
       "paragraphs": [
         "La capture du contenu des cours est sans doute le problème d'étude le plus à fort impact. Vous essayez d'écouter, de comprendre et d'écrire simultanément—trois tâches qui rivalisent pour une mémoire de travail limitée.",
-        "**Lessonscriptor est l'outil principal pour cela** car il transcrit n'importe quelle vidéo, n'importe quelle plateforme, en temps réel dans votre navigateur. Vous appuyez sur play sur une vidéo de cours, un examen, un module en ligne ou un webinaire enregistré, et Lessonscriptor génère une transcription en direct. Pas de configuration, pas de clés API, pas d'arrangements de pré-enregistrement—fonctionne sur YouTube, Zoom enregistré, les plateformes vidéo de cours, partout où une vidéo se lit dans Chrome. Pour un guide complet, voir <a href=\"/blog/how-to-transcribe-lecture-videos\">comment transcrire automatiquement des vidéos de cours</a>.",
+        "**LessonScriptor est l'outil principal pour cela** car il transcrit n'importe quelle vidéo, n'importe quelle plateforme, en temps réel dans votre navigateur. Vous appuyez sur play sur une vidéo de cours, un examen, un module en ligne ou un webinaire enregistré, et LessonScriptor génère une transcription en direct. Pas de configuration, pas de clés API, pas d'arrangements de pré-enregistrement—fonctionne sur YouTube, Zoom enregistré, les plateformes vidéo de cours, partout où une vidéo se lit dans Chrome. Pour un guide complet, voir <a href=\"/blog/how-to-transcribe-lecture-videos\">comment transcrire automatiquement des vidéos de cours</a>.",
         "Pourquoi cela compte pour les étudiants neurodivergents :",
         "- **Pour le TDAH :** Vous pouvez écouter sans écrire. Votre mémoire de travail reste libre pour la compréhension, pas la transcription. La transcription consultable signifie que vous pouvez trouver des termes clés plus tard sans reregarder tout le cours.",
         "- **Pour la dyslexie :** La transcription textuelle est plus facile à relire et à annoter que d'essayer de déchiffrer votre propre écriture manuscrite ou une dactylographie précipitée lors d'un cours.",
         "- **Pour le spectre autistique :** La transcription en temps réel crée une sortie écrite structurée sans la demande sensorielle de la prise de notes simultanée. Vous pouvez revisiter l'enregistrement et lire à votre propre rythme.",
-        "Lessonscriptor offre également une version gratuite, ce qui réduit les frictions des coûts—beaucoup d'étudiants neurodivergents gèrent déjà les documents d'aménagement et les demandes de soutien aux personnes handicapées. Gratuit et natif au navigateur signifie que vous pouvez l'utiliser immédiatement, sans approbation du département informatique ou demande de financement.",
-        "**Otter.ai** est une bonne alternative si vous préférez l'enregistrement et le partage basés sur le cloud avec des camarades de classe ou des tuteurs. Otter.ai transcrit automatiquement les fichiers audio et les enregistrements, mais nécessite un abonnement (10–20 $/mois) pour des limites d'utilisation raisonnables. C'est moins en temps réel que Lessonscriptor mais mieux pour le partage collaboratif des notes.",
+        "LessonScriptor offre également une version gratuite, ce qui réduit les frictions des coûts—beaucoup d'étudiants neurodivergents gèrent déjà les documents d'aménagement et les demandes de soutien aux personnes handicapées. Gratuit et natif au navigateur signifie que vous pouvez l'utiliser immédiatement, sans approbation du département informatique ou demande de financement.",
+        "**Otter.ai** est une bonne alternative si vous préférez l'enregistrement et le partage basés sur le cloud avec des camarades de classe ou des tuteurs. Otter.ai transcrit automatiquement les fichiers audio et les enregistrements, mais nécessite un abonnement (10–20 $/mois) pour des limites d'utilisation raisonnables. C'est moins en temps réel que LessonScriptor mais mieux pour le partage collaboratif des notes.",
         "**Glean** (par Google Meet) transcrit les appels Google Meet en temps réel si votre institution le soutient. Gratuit si votre université utilise Google Workspace, mais ne fonctionne que pour les réunions synchrones, pas les cours enregistrés.",
-        "**Verdict :** Lessonscriptor > Otter.ai > Glean pour l'étude indépendante et l'enregistrement des cours. L'approche gratuite, native au navigateur et compatible avec n'importe quelle vidéo de Lessonscriptor gagne pour les étudiants neurodivergents jonglant avec les coûts, les demandes d'accessibilité et la flexibilité de la plateforme."
+        "**Verdict :** LessonScriptor > Otter.ai > Glean pour l'étude indépendante et l'enregistrement des cours. L'approche gratuite, native au navigateur et compatible avec n'importe quelle vidéo de LessonScriptor gagne pour les étudiants neurodivergents jonglant avec les coûts, les demandes d'accessibilité et la flexibilité de la plateforme."
       ]
     },
     {
@@ -133,7 +133,7 @@
         "La recherche montre que la lecture audio + texte simultanée :\n- Améliore la compréhension d'environ 15 % pour les lecteurs dyslexiques\n- Réduit la fatigue de lecture (clé pour la dyslexie et le TDAH)\n- Accélère la lecture d'environ 2–3 fois quand vous suivez activement",
         "**Microsoft Immersive Reader** (intégré à Edge, OneNote, Office 365) est une alternative gratuite. Ce n'est pas aussi poli que Speechify, mais c'est gratuit et fonctionne pour le contenu institutionnel si votre université utilise les outils Microsoft.",
         "**Verdict :** Speechify pour l'étude indépendante. Lecteur immersif comme sauvegarde gratuite si Speechify n'est pas accessible. L'un ou l'autre est transformateur pour la dyslexie et la lecture TDAH.",
-        "Conseil professionnel pour les conférenciers/offices d'accessibilité : Si Lessonscriptor transcrit un cours et Speechify lit la transcription à voix haute, les étudiants neurodivergents obtiennent un enregistrement à double modalité (écrit + audio) qui élimine deux points de friction majeurs. C'est souvent plus accessible que les « notes de cours traditionnelles fournies par les services pour personnes handicapées »."
+        "Conseil professionnel pour les conférenciers/offices d'accessibilité : Si LessonScriptor transcrit un cours et Speechify lit la transcription à voix haute, les étudiants neurodivergents obtiennent un enregistrement à double modalité (écrit + audio) qui élimine deux points de friction majeurs. C'est souvent plus accessible que les « notes de cours traditionnelles fournies par les services pour personnes handicapées »."
       ]
     },
     {
@@ -164,7 +164,7 @@
         "- **Compatible avec le TDAH.** Les sessions Anki de 10 minutes (au lieu de marathons de relecture de 2 heures) correspondent aux durées d'attention du TDAH. La gamification (la « série » de réponses correctes) fournit un retour de dopamine.",
         "Recherche : Les étudiants utilisant la répétition espacée conservent environ 37 % plus d'informations que les relecteurs passifs pendant 3 mois.",
         "**Quizlet** est le cousin plus social et moins puissant d'Anki. C'est plus facile à utiliser, fonctionne bien en groupes, mais n'automatise pas la répétition espacée comme Anki. Utilisez Quizlet si vous préférez étudier avec des camarades de classe ; utilisez Anki si la rétention est votre priorité.",
-        "**Comment utiliser Anki en tant qu'étudiant neurodivergent :**\n1. Après chaque cours (capturé via Lessonscriptor), extrayez les concepts clés dans les cartes Anki\n2. Étudiez 10–15 minutes par jour, pas 2 heures la veille des examens\n3. Anki surfacera automatiquement les informations sur lesquelles vous êtes le plus faible\n4. La préparation aux examens devient la révision, pas l'apprentissage en panique",
+        "**Comment utiliser Anki en tant qu'étudiant neurodivergent :**\n1. Après chaque cours (capturé via LessonScriptor), extrayez les concepts clés dans les cartes Anki\n2. Étudiez 10–15 minutes par jour, pas 2 heures la veille des examens\n3. Anki surfacera automatiquement les informations sur lesquelles vous êtes le plus faible\n4. La préparation aux examens devient la révision, pas l'apprentissage en panique",
         "Anki est gratuit et open-source. Il y a une petite communauté d'étudiants neurodivergents qui en sont fans.",
         "**Verdict :** Anki pour une préparation aux examens sérieux et une rétention à long terme. Quizlet pour l'étude de groupe occasionnelle. Si vous apprenez la répétition espacée tôt (première année), elle augmente massivement d'ici la graduation—vous aurez construit une base de connaissances personnelle au lieu de mémoriser chaque semestre."
       ]
@@ -179,13 +179,13 @@
         "- **Enregistrements de cours.** De nombreuses institutions exigent que les instructeurs enregistrent les cours pour l'accessibilité, bien que l'application soit incohérente.",
         "- **Fichiers de sous-titres.** Fournis pour certains contenus vidéo, mais souvent incomplets ou générés automatiquement (sujets à erreur).",
         "L'écart : Ces services sont statiques et réactifs. Vous devez demander des aménagements, faire approuver la documentation, notifier chaque instructeur, et espérer qu'ils se conforment. Cette paperasse est elle-même un fardeau cognitif.",
-        "**Où les outils en libre-service comme Lessonscriptor interviennent :** Vous n'avez pas besoin de remplir un formulaire d'aménagement pour transcrire un cours. Vous n'avez pas besoin d'approbation des services pour personnes handicapées pour utiliser Speechify sur un PDF. Vous n'avez pas besoin d'approbation informatique pour configurer Anki. Vous possédez votre configuration d'étude immédiatement.",
+        "**Où les outils en libre-service comme LessonScriptor interviennent :** Vous n'avez pas besoin de remplir un formulaire d'aménagement pour transcrire un cours. Vous n'avez pas besoin d'approbation des services pour personnes handicapées pour utiliser Speechify sur un PDF. Vous n'avez pas besoin d'approbation informatique pour configurer Anki. Vous possédez votre configuration d'étude immédiatement.",
         "Pour les étudiants neurodivergents, cela importe parce que :",
         "- **Réduction de la honte et du stigmate.** Vous utilisez le même outil que n'importe qui d'autre, pas un aménagement formel.",
         "- **Vitesse.** Accès instantané versus attendre des semaines pour l'approbation des aménagements.",
         "- **Cohérence.** Les services pour personnes handicapées varient selon l'institution et l'instructeur. Une extension de navigateur fonctionne de la même manière partout.",
         "- **Proactivité.** Vous choisissez les outils qui correspondent à votre style d'apprentissage, plutôt que d'attendre ce que votre institution offre.",
-        "**Ce que les universités devraient faire :** Fournir l'accès à des outils comme Lessonscriptor, Speechify et Anki dans le cadre de l'accessibilité numérique. Certaines institutions progressistes commencent à le faire. Si votre université ne l'a pas, présentez le cas à votre office d'accessibilité : « Ces outils sont plus accessibles et plus rapides que les aménagements traditionnels »."
+        "**Ce que les universités devraient faire :** Fournir l'accès à des outils comme LessonScriptor, Speechify et Anki dans le cadre de l'accessibilité numérique. Certaines institutions progressistes commencent à le faire. Si votre université ne l'a pas, présentez le cas à votre office d'accessibilité : « Ces outils sont plus accessibles et plus rapides que les aménagements traditionnels »."
       ]
     },
     {
@@ -206,7 +206,7 @@
         "rows": [
           {
             "cells": [
-              "Lessonscriptor",
+              "LessonScriptor",
               "✓✓✓ (Réduit la charge de prise de notes)",
               "✓✓✓ (Crée une transcription consultable)",
               "✓✓✓ (Sortie écrite structurée)",
@@ -299,12 +299,12 @@
       "h2": "Commencer : Une configuration d'étude neurodivergente",
       "paragraphs": [
         "Vous n'avez pas besoin de tous les cinq outils immédiatement. Commencez par celui qui résout votre plus grand point de friction.",
-        "**Si la capture des cours est difficile :** Lessonscriptor (gratuit, instantané).",
+        "**Si la capture des cours est difficile :** LessonScriptor (gratuit, instantané).",
         "**Si la lecture vous fatigue :** Speechify (la version gratuite couvre la plupart des documents).",
         "**Si vous hyperfocus et perdez la notion du temps :** Tiimo (calendrier visuel) ou Goblin Tools (micro-étapes pour démarrer).",
         "**Si vous révisez et oubliez tout :** Anki (gratuit, haut ROI pour la préparation aux examens).",
         "**Si vous êtes submergé par les délais :** Goblin Tools (décompose les tâches en étapes gérables).",
-        "Les étudiants neurodivergents fonctionnent souvent mieux avec des outils en couches : utilisez Lessonscriptor pour capturer les cours → Speechify pour revoir les transcriptions → Anki pour mémoriser les concepts clés → Tiimo pour planifier les sessions de révision → Goblin Tools si vous êtes bloqué sur une tâche longue.",
+        "Les étudiants neurodivergents fonctionnent souvent mieux avec des outils en couches : utilisez LessonScriptor pour capturer les cours → Speechify pour revoir les transcriptions → Anki pour mémoriser les concepts clés → Tiimo pour planifier les sessions de révision → Goblin Tools si vous êtes bloqué sur une tâche longue.",
         "Le méta-principe : Les outils devraient réduire les frictions, pas les augmenter. Si un outil nécessite une configuration constante ou ne semble pas naturel, remplacez-le. Les préférences de votre cerveau comptent."
       ]
     },
@@ -312,15 +312,15 @@
       "h2": "Pourquoi cela importe pour les universités et le personnel de soutien",
       "paragraphs": [
         "Si vous êtes un bibliothécaire des services pour personnes handicapées, un coordonnateur d'accessibilité ou un instructeur lisant ceci : les étudiants neurodivergents qui ont accès aux bons outils n'ont souvent pas besoin d'aménagements formels. Ils ont juste besoin de la liberté de les utiliser.",
-        "Envisagez de recommander ces outils à vos étudiants neurodivergents, ou mieux encore, de fournir un accès institutionnel. Quand Lessonscriptor transcrit les cours automatiquement, vous réduisez la liste d'attente pour les preneurs de notes. Quand les étudiants utilisent Anki, les aménagements aux examens deviennent moins critiques parce qu'ils ont réellement appris le matériel.",
+        "Envisagez de recommander ces outils à vos étudiants neurodivergents, ou mieux encore, de fournir un accès institutionnel. Quand LessonScriptor transcrit les cours automatiquement, vous réduisez la liste d'attente pour les preneurs de notes. Quand les étudiants utilisent Anki, les aménagements aux examens deviennent moins critiques parce qu'ils ont réellement appris le matériel.",
         "La neurodiversité est de plus en plus reconnue comme un atout, pas un déficit. La barrière n'est pas le cerveau neurodivergent—c'est les systèmes d'étude conçus pour les cerveaux neurotypiques. Ces outils comblent cet écart."
       ]
     }
   ],
   "cta": {
-    "headline": "Commencez à capturer les cours gratuitement avec Lessonscriptor",
-    "body": "Ne prenez plus de notes à la main lors des cours. Lessonscriptor transcrit n'importe quelle vidéo dans votre navigateur en temps réel. Gratuit pour toujours pour la transcription basique.",
-    "button_text": "Obtenir Lessonscriptor Gratuitement",
+    "headline": "Commencez à capturer les cours gratuitement avec LessonScriptor",
+    "body": "Ne prenez plus de notes à la main lors des cours. LessonScriptor transcrit n'importe quelle vidéo dans votre navigateur en temps réel. Mode gratuit pour toujours ; mode IA payant dès 0,70 $ de l'heure.",
+    "button_text": "Obtenir LessonScriptor Gratuitement",
     "button_url": "https://chromewebstore.google.com/detail/lessonscriptor/apofgfejefeeepabfbaabdijnokbpcgp",
     "secondary_cta": {
       "text": "Apprenez comment configurer une pile complète d'outils d'étude neurodivergente",
@@ -336,7 +336,7 @@
       },
       {
         "q": "Ces outils sont-ils chers ?",
-        "a": "Principalement gratuits ou bon marché. Lessonscriptor, Anki et Goblin Tools sont gratuits. Speechify et Tiimo ont des versions gratuites et coûtent 10–12 $/mois si vous mettez à niveau. Otter.ai coûte 10–20 $/mois. Comparez cela à payer un tuteur ou échouer un cours."
+        "a": "Principalement gratuits ou bon marché. LessonScriptor, Anki et Goblin Tools sont gratuits. Speechify et Tiimo ont des versions gratuites et coûtent 10–12 $/mois si vous mettez à niveau. Otter.ai coûte 10–20 $/mois. Comparez cela à payer un tuteur ou échouer un cours."
       },
       {
         "q": "Mes professeurs penseront-ils que je triche si je transcris les cours ?",
@@ -344,7 +344,7 @@
       },
       {
         "q": "Puis-je utiliser ces outils aux examens ?",
-        "a": "Cela dépend de la politique d'examen de votre institution. Les cartes d'étude Anki peuvent être utilisées en révision, mais pas pendant l'examen lui-même (sauf si votre aménagement l'autorise explicitement). Lessonscriptor et d'autres outils sont pour l'étude, pas le jour de l'examen. Vérifiez toujours auprès de vos services pour personnes handicapées ou des invigilateurs d'examens."
+        "a": "Cela dépend de la politique d'examen de votre institution. Les cartes d'étude Anki peuvent être utilisées en révision, mais pas pendant l'examen lui-même (sauf si votre aménagement l'autorise explicitement). LessonScriptor et d'autres outils sont pour l'étude, pas le jour de l'examen. Vérifiez toujours auprès de vos services pour personnes handicapées ou des invigilateurs d'examens."
       },
       {
         "q": "Je suis neurodivergent mais je n'ai pas été formellement diagnostiqué. Puis-je quand même utiliser ces outils ?",
@@ -360,11 +360,11 @@
     "headline": "Points clés sur les outils d'étude neurodivergents",
     "bullet_points": [
       "Les étudiants neurodivergents (TDAH, dyslexie, spectre autistique) ont des défis d'étude distincts mais qui se chevauchent : mémoire de travail, vitesse de lecture, fonctions exécutives et surcharge sensorielle.",
-      "Cinq catégories d'outils abordent ces défis : transcription en direct (Lessonscriptor), synthèse vocale (Speechify), répétition espacée (Anki), décomposition des tâches (Goblin Tools) et planification visuelle (Tiimo).",
-      "Lessonscriptor est l'outil à plus haut impact pour la plupart des étudiants neurodivergents car il réduit la charge cognitive de l'écoute et de l'écriture simultanées lors des cours.",
+      "Cinq catégories d'outils abordent ces défis : transcription en direct (LessonScriptor), synthèse vocale (Speechify), répétition espacée (Anki), décomposition des tâches (Goblin Tools) et planification visuelle (Tiimo).",
+      "LessonScriptor est l'outil à plus haut impact pour la plupart des étudiants neurodivergents car il réduit la charge cognitive de l'écoute et de l'écriture simultanées lors des cours.",
       "Vous n'avez pas besoin d'aménagements formels ou d'approbation des services pour personnes handicapées pour commencer à utiliser les outils d'étude en libre-service. Ils sont gratuits, privés et universellement applicables.",
       "La répétition espacée (Anki) est soutenue par la science cognitive et offre une rétention de 37 % meilleure que la relecture passive. Vaut la peine d'apprendre tôt dans votre carrière académique.",
-      "Combinez les outils en couches : Lessonscriptor capture les cours → Speechify lit les transcriptions → Anki mémorise les concepts → Tiimo vous garde sur l'horaire.",
+      "Combinez les outils en couches : LessonScriptor capture les cours → Speechify lit les transcriptions → Anki mémorise les concepts → Tiimo vous garde sur l'horaire.",
       "Les universités reconnaissent de plus en plus que l'accès aux bons outils est plus efficace que les aménagements traditionnels seuls."
     ]
   },
@@ -395,7 +395,7 @@
         ],
         "publisher": {
           "@type": "Organization",
-          "name": "Lessonscriptor",
+          "name": "LessonScriptor",
           "logo": {
             "@type": "ImageObject",
             "url": "https://lessonscriptor.com/logo.png"
@@ -422,7 +422,7 @@
             "name": "Ces outils sont-ils chers ?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Principalement gratuits ou bon marché. Lessonscriptor, Anki et Goblin Tools sont gratuits. Speechify et Tiimo coûtent 10–12 $/mois si vous mettez à niveau."
+              "text": "Principalement gratuits ou bon marché. LessonScriptor, Anki et Goblin Tools sont gratuits. Speechify et Tiimo coûtent 10–12 $/mois si vous mettez à niveau."
             }
           },
           {
@@ -453,7 +453,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Lessonscriptor",
+            "name": "LessonScriptor",
             "description": "Transcription en direct par IA pour n'importe quelle vidéo dans Chrome. Mode gratuit pour toujours. Réduit la charge cognitive de la prise de notes pour le TDAH, crée des transcriptions consultables pour la dyslexie, structure la sortie pour le spectre autistique."
           },
           {
@@ -568,7 +568,7 @@
     }
   ],
   "internal_links_map": {
-    "/fr/for-adhd-students": "Lessonscriptor pour les étudiants TDAH (page pilier)",
+    "/fr/for-adhd-students": "LessonScriptor pour les étudiants TDAH (page pilier)",
     "/fr/blog/how-to-take-notes-with-adhd": "Stratégies de prise de notes pour le TDAH",
     "/fr/blog/best-apps-adhd-students-2026": "Recommandations d'applications pour les apprenants TDAH",
     "/fr/blog/best-chrome-extensions-adhd-students": "Sélection d'extensions Chrome pour le TDAH",

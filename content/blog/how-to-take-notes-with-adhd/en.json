@@ -31,13 +31,13 @@
     "label": "Key takeaways",
     "lead": "The core problem: Note-taking with ADHD is hard because your brain cannot simultaneously listen, process meaning, and write at lecture speed — a three-way cognitive split that overwhelms working memory.",
     "bullets": [
-      "Best fix: Use live transcription (like Lessonscriptor) to remove writing from the equation entirely. Listen and understand — the extension handles the rest.",
+      "Best fix: Use live transcription (like LessonScriptor) to remove writing from the equation entirely. Listen and understand — the extension handles the rest.",
       "Best structure: Pomodoro + live transcription = capture automatically, review in focused 25-minute blocks.",
-      "Best tools in 2026: Lessonscriptor (video/browser), Otter.ai (in-person meetings), Notion (organization), Anki (review).",
+      "Best tools in 2026: LessonScriptor (video/browser), Otter.ai (in-person meetings), Notion (organization), Anki (review).",
       "Works on: YouTube lectures, Zoom recordings, university LMS platforms, Coursera, and any other video played in Chrome."
     ]
   },
-  "intro": "Note-taking with ADHD is hard because your working memory cannot do three things at once — and traditional note-taking demands exactly that: listen to the lecturer, process what they mean, and write it down before the next sentence arrives. The most effective solution is not a better pen or a different notebook layout. It is removing the writing task from the equation entirely through live transcription. Tools like Lessonscriptor, a Chrome extension that transcribes any video in real time, make this possible for free — without a subscription, without an app install, and without requiring approval from a university disability office.",
+  "intro": "Note-taking with ADHD is hard because your working memory cannot do three things at once — and traditional note-taking demands exactly that: listen to the lecturer, process what they mean, and write it down before the next sentence arrives. The most effective solution is not a better pen or a different notebook layout. It is removing the writing task from the equation entirely through live transcription. Tools like LessonScriptor, a Chrome extension that transcribes any video in real time, make this possible for free — without a subscription, without an app install, and without requiring approval from a university disability office.",
   "stats": [
     {
       "number": "1 in 12",
@@ -60,9 +60,9 @@
       "figure": {
         "type": "svg_diagram",
         "id": "cognitive-load-diagram",
-        "alt": "Diagram comparing cognitive load of traditional note-taking (three overlapping circles: listen, process, write) versus live transcription (two circles: listen, process — with Lessonscriptor handling writing)",
+        "alt": "Diagram comparing cognitive load of traditional note-taking (three overlapping circles: listen, process, write) versus live transcription (two circles: listen, process — with LessonScriptor handling writing)",
         "caption": "Traditional note-taking overloads working memory with three simultaneous tasks. Live transcription handles writing automatically, leaving just two tasks: listen and understand.",
-        "description_for_designer": "Two-panel diagram. Left panel (red tones, label 'Traditional note-taking'): three overlapping circles labeled Listen / Process / Write — captioned 'Working memory overload'. Right panel (green tones, label 'With live transcription'): two overlapping circles Listen / Process, plus a separate purple box labeled 'Lessonscriptor writes ✓' — captioned 'Cognitive load cut by 33%'. Connected by an arrow. Clean, flat, modern style."
+        "description_for_designer": "Two-panel diagram. Left panel (red tones, label 'Traditional note-taking'): three overlapping circles labeled Listen / Process / Write — captioned 'Working memory overload'. Right panel (green tones, label 'With live transcription'): two overlapping circles Listen / Process, plus a separate purple box labeled 'LessonScriptor writes ✓' — captioned 'Cognitive load cut by 33%'. Connected by an arrow. Clean, flat, modern style."
       },
       "links": [
         {
@@ -79,10 +79,10 @@
       "subsections": [
         {
           "h3": "1. Live transcription (highest impact)",
-          "body": "Live transcription is the single highest-impact change an ADHD student can make to their note-taking workflow. By automatically capturing everything said in a lecture, it eliminates the writing task entirely — the student listens and understands, while the software transcribes. Lessonscriptor (/for-adhd-students) is the only Chrome extension that does this for any video, not just meetings.",
+          "body": "Live transcription is the single highest-impact change an ADHD student can make to their note-taking workflow. By automatically capturing everything said in a lecture, it eliminates the writing task entirely — the student listens and understands, while the software transcribes. LessonScriptor (/for-adhd-students) is the only Chrome extension that does this for any video, not just meetings.",
           "internal_links": [
             {
-              "text": "Lessonscriptor",
+              "text": "LessonScriptor",
               "href": "/for-adhd-students"
             }
           ]
@@ -138,15 +138,15 @@
     {
       "id": "live-transcription",
       "h2": "How does live transcription fix the ADHD note-taking problem?",
-      "body": "Live transcription fixes the ADHD note-taking problem by converting spoken audio into searchable, editable text in real time, so the student never has to split attention between listening and writing. Live captions in Chrome (/live-captions-chrome) are the simplest form of this, but dedicated tools like Lessonscriptor go further — they capture the full transcript, allow highlighting and annotation, and export to text or PDF for review.\n\nThe cognitive science is clear: when writing is removed as a simultaneous demand, comprehension improves. A 2019 study published in Psychological Science found that laptop note-takers who were prevented from verbatim transcription showed significantly better conceptual understanding than those who typed freely — because they processed meaning rather than just copied words. Live transcription replicates this effect automatically: since you are not writing, you are not transcribing — you are listening.\n\nThe practical advantage Lessonscriptor has over alternatives like Otter.ai (otter.ai) is scope. Otter.ai is designed for meetings and requires recording or uploading audio. Lessonscriptor works directly inside Chrome on any video — a YouTube lecture, a Zoom recording, a Canvas LMS module, a Coursera course — without file uploads or app switching. For students whose lectures live across four different platforms, that browser-native breadth matters.",
+      "body": "Live transcription fixes the ADHD note-taking problem by converting spoken audio into searchable, editable text in real time, so the student never has to split attention between listening and writing. Live captions in Chrome (/live-captions-chrome) are the simplest form of this, but dedicated tools like LessonScriptor go further — they capture the full transcript, allow highlighting and annotation, and export to text or PDF for review.\n\nThe cognitive science is clear: when writing is removed as a simultaneous demand, comprehension improves. A 2019 study published in Psychological Science found that laptop note-takers who were prevented from verbatim transcription showed significantly better conceptual understanding than those who typed freely — because they processed meaning rather than just copied words. Live transcription replicates this effect automatically: since you are not writing, you are not transcribing — you are listening.\n\nThe practical advantage LessonScriptor has over alternatives like Otter.ai (otter.ai) is scope. Otter.ai is designed for meetings and requires recording or uploading audio. LessonScriptor works directly inside Chrome on any video — a YouTube lecture, a Zoom recording, a Canvas LMS module, a Coursera course — without file uploads or app switching. For students whose lectures live across four different platforms, that browser-native breadth matters.",
       "figure": {
         "type": "image",
         "src": "/images/lessonscriptor-interface-adhd.png",
-        "alt": "Lessonscriptor Chrome extension panel showing live transcription of a lecture video, with the transcript text appearing in real time alongside the video",
+        "alt": "LessonScriptor Chrome extension panel showing live transcription of a lecture video, with the transcript text appearing in real time alongside the video",
         "width": 1200,
         "height": 700,
-        "caption": "Lessonscriptor transcribes any Chrome video in real time. No upload required — it works directly on the page where the video plays.",
-        "description_for_designer": "Product screenshot showing Lessonscriptor running alongside a lecture video in Chrome. The panel shows real-time transcription text appearing on the right side, with the video on the left. Show the highlight and export buttons visible in the panel."
+        "caption": "LessonScriptor transcribes any Chrome video in real time. No upload required — it works directly on the page where the video plays.",
+        "description_for_designer": "Product screenshot showing LessonScriptor running alongside a lecture video in Chrome. The panel shows real-time transcription text appearing on the right side, with the video on the left. Show the highlight and export buttons visible in the panel."
       },
       "links": [
         {
@@ -163,28 +163,28 @@
     },
     {
       "id": "setup",
-      "h2": "How do I use Lessonscriptor to transcribe lectures automatically?",
-      "body": "Setting up Lessonscriptor takes under five minutes and requires no account in free mode. Here is the exact process:",
+      "h2": "How do I use LessonScriptor to transcribe lectures automatically?",
+      "body": "Setting up LessonScriptor takes under five minutes and requires no account in free mode. Here is the exact process:",
       "steps": [
-        "Install the extension from the Chrome Web Store. Search for 'Lessonscriptor' in the Chrome Web Store or click 'Add to Chrome' directly from the Lessonscriptor website. The installation takes about 30 seconds and requires no sign-up for the free tier.",
+        "Install the extension from the Chrome Web Store. Search for 'LessonScriptor' in the Chrome Web Store or click 'Add to Chrome' directly from the LessonScriptor website. The installation takes about 30 seconds and requires no sign-up for the free tier.",
         "Open your lecture video in Chrome. Navigate to the video you want to transcribe. This works with YouTube, Zoom recordings, university LMS platforms (Canvas, Moodle, Blackboard, Brightspace), Coursera, edX, or any other video played directly in Chrome.",
-        "Click the Lessonscriptor icon in your Chrome toolbar. The extension icon appears in the top-right of your Chrome window. Click it to open the transcription panel. You can position the panel on either side of the video or open it in a separate window if you have a second monitor.",
-        "Press Start and watch the lecture normally. Once you press Start, Lessonscriptor begins transcribing. You don't need to do anything else during the lecture — just watch, listen, and understand. The extension captures everything. If your professor says something important, you can tap a button to flag that moment in the transcript.",
+        "Click the LessonScriptor icon in your Chrome toolbar. The extension icon appears in the top-right of your Chrome window. Click it to open the transcription panel. You can position the panel on either side of the video or open it in a separate window if you have a second monitor.",
+        "Press Start and watch the lecture normally. Once you press Start, LessonScriptor begins transcribing. You don't need to do anything else during the lecture — just watch, listen, and understand. The extension captures everything. If your professor says something important, you can tap a button to flag that moment in the transcript.",
         "Review and export after the lecture. After the video, your full transcript is in the panel. Highlight key sections, add your own annotations, and export to text or PDF. Then use the Pomodoro method to review in 25-minute focused blocks — much easier when you already have complete, organized notes to work from."
       ],
       "figure": {
         "type": "image",
         "src": "/images/lessonscriptor-setup-steps.png",
-        "alt": "Annotated screenshot showing the Lessonscriptor Chrome extension being activated, with numbered callouts for the toolbar icon, start button, and transcript panel",
+        "alt": "Annotated screenshot showing the LessonScriptor Chrome extension being activated, with numbered callouts for the toolbar icon, start button, and transcript panel",
         "width": 1200,
         "height": 500,
-        "caption": "The Lessonscriptor setup takes under five minutes. Once installed, activate it on any Chrome video with a single click.",
+        "caption": "The LessonScriptor setup takes under five minutes. Once installed, activate it on any Chrome video with a single click.",
         "description_for_designer": "Step-by-step annotated screenshot showing the install flow and the extension icon in the Chrome toolbar, then the panel open with a lecture. Numbered callout labels: 1. Chrome toolbar icon, 2. Start button, 3. Live transcript panel, 4. Highlight/flag button."
       },
       "callout": {
         "type": "warning",
         "label": "Is this allowed?",
-        "body": "Yes. Live transcription is an assistive technology equivalent to a closed-caption track or a disability office note-taker — both widely provided by universities to ADHD students. Using Lessonscriptor to capture a lecture you are attending is no different from using a digital recorder with permission. Always check your university's recording policy for live in-person lectures; for recorded online content, transcription is universally permitted."
+        "body": "Yes. Live transcription is an assistive technology equivalent to a closed-caption track or a disability office note-taker — both widely provided by universities to ADHD students. Using LessonScriptor to capture a lecture you are attending is no different from using a digital recorder with permission. Always check your university's recording policy for live in-person lectures; for recorded online content, transcription is universally permitted."
       }
     },
     {
@@ -203,10 +203,10 @@
         "rows": [
           {
             "cells": [
-              "Lessonscriptor",
+              "LessonScriptor",
               "Live transcription of any video in Chrome",
               "✓ Any Chrome video",
-              "✓ Free forever",
+              "✓ Free mode forever (AI mode from $0.70/hour)",
               "★★★★★"
             ],
             "highlight": true,
@@ -264,7 +264,7 @@
           }
         ]
       },
-      "body_after_table": "For ADHD students whose lectures are primarily on YouTube or a university video platform, Lessonscriptor is the only tool in this list that works directly inside the browser on any video. For students whose main challenge is in-person lectures or team meetings, Otter.ai covers that gap well — the two tools complement each other. For YouTube video lectures specifically, see the detailed guide on how to transcribe YouTube videos (/transcribe-youtube-video).",
+      "body_after_table": "For ADHD students whose lectures are primarily on YouTube or a university video platform, LessonScriptor is the only tool in this list that works directly inside the browser on any video. For students whose main challenge is in-person lectures or team meetings, Otter.ai covers that gap well — the two tools complement each other. For YouTube video lectures specifically, see the detailed guide on how to transcribe YouTube videos (/transcribe-youtube-video).",
       "internal_links": [
         {
           "text": "how to transcribe YouTube videos",
@@ -275,14 +275,14 @@
     {
       "id": "paper-vs-digital",
       "h2": "Should I use paper or digital notes if I have ADHD?",
-      "body": "Digital note-taking is generally better for ADHD students, for three concrete reasons: it is searchable, reorganizable without rewriting, and exportable to other tools. Paper notes must be manually transcribed to be searchable, degrade in organization as a notebook fills up, and cannot be linked to other materials.\n\nThat said, handwriting short summaries after a lecture — not during — activates different memory encoding pathways than typing. A frequently cited 2014 study by Mueller and Oppenheimer in Psychological Science found handwritten notes led to better conceptual understanding than laptop notes, specifically because students paraphrased rather than transcribed. The solution that captures both advantages: let Lessonscriptor transcribe during the lecture, then handwrite a 5-sentence summary immediately after. You get verbatim capture AND handwriting's encoding benefits, without the cognitive collision of trying to do both in real time."
+      "body": "Digital note-taking is generally better for ADHD students, for three concrete reasons: it is searchable, reorganizable without rewriting, and exportable to other tools. Paper notes must be manually transcribed to be searchable, degrade in organization as a notebook fills up, and cannot be linked to other materials.\n\nThat said, handwriting short summaries after a lecture — not during — activates different memory encoding pathways than typing. A frequently cited 2014 study by Mueller and Oppenheimer in Psychological Science found handwritten notes led to better conceptual understanding than laptop notes, specifically because students paraphrased rather than transcribed. The solution that captures both advantages: let LessonScriptor transcribe during the lecture, then handwrite a 5-sentence summary immediately after. You get verbatim capture AND handwriting's encoding benefits, without the cognitive collision of trying to do both in real time."
     },
     {
       "id": "review",
       "h2": "How do I review and retain notes when I have ADHD?",
       "body": "Reviewing notes with ADHD is most effective when the review session is time-bounded, active (not passive reading), and scheduled close to the original lecture. Research on the spacing effect — replicated across hundreds of studies — shows that reviewing material 24 hours after first exposure and again 7 days later produces significantly stronger long-term retention than massed review the night before an exam.\n\nThe practical workflow for ADHD students:",
       "ordered_list": [
-        "Within 2 hours of the lecture — skim the Lessonscriptor transcript and highlight the 5–10 most important sections. Add a 3-sentence summary at the top.",
+        "Within 2 hours of the lecture — skim the LessonScriptor transcript and highlight the 5–10 most important sections. Add a 3-sentence summary at the top.",
         "That evening (one Pomodoro = 25 minutes) — convert highlighted sections into Anki flashcards. Keep each card to one specific fact, definition, or concept.",
         "24 hours later — review Anki cards for that lecture. Anki's algorithm handles scheduling automatically.",
         "7 days later — Anki resurfaces the cards that need reinforcement. No decision-making required — the app tells you what to review."
@@ -291,9 +291,9 @@
       "callout": {
         "type": "tip",
         "label": "For distance learners",
-        "body": "If your lectures are pre-recorded (common in online or hybrid courses), you can pause, rewind, and re-transcribe any section with Lessonscriptor — an advantage in-person note-taking never offers. Use the pause to process what you just heard before moving on. See the full guide on Lessonscriptor for ADHD students (/for-adhd-students) for platform-specific tips.",
+        "body": "If your lectures are pre-recorded (common in online or hybrid courses), you can pause, rewind, and re-transcribe any section with LessonScriptor — an advantage in-person note-taking never offers. Use the pause to process what you just heard before moving on. See the full guide on LessonScriptor for ADHD students (/for-adhd-students) for platform-specific tips.",
         "internal_link": {
-          "text": "Lessonscriptor for ADHD students",
+          "text": "LessonScriptor for ADHD students",
           "href": "/for-adhd-students"
         }
       }
@@ -301,7 +301,7 @@
   ],
   "cta": {
     "heading": "Try live transcription on your next lecture — free",
-    "body": "Lessonscriptor works on YouTube, Zoom, Canvas, Coursera, and any other video in Chrome. No subscription. No sign-up required to start.",
+    "body": "LessonScriptor works on YouTube, Zoom, Canvas, Coursera, and any other video in Chrome. No subscription. No sign-up required to start.",
     "button_label": "Add to Chrome — it's free",
     "button_href": "https://chromewebstore.google.com/detail/lessonscriptor/apofgfejefeeepabfbaabdijnokbpcgp"
   },
@@ -310,7 +310,7 @@
     "items": [
       {
         "q": "What is the best way to take notes with ADHD?",
-        "a": "The best way to take notes with ADHD is to use live transcription software that automatically captures everything said during a lecture or video, so you can focus on listening and understanding rather than writing. Lessonscriptor transcribes any video playing in Chrome in real time — free, with no subscription. After the lecture, review and annotate the transcript in 25-minute Pomodoro blocks."
+        "a": "The best way to take notes with ADHD is to use live transcription software that automatically captures everything said during a lecture or video, so you can focus on listening and understanding rather than writing. LessonScriptor transcribes any video playing in Chrome in real time — free, with no subscription. After the lecture, review and annotate the transcript in 25-minute Pomodoro blocks."
       },
       {
         "q": "Why is note-taking so hard for people with ADHD?",
@@ -318,15 +318,15 @@
       },
       {
         "q": "Can I use a Chrome extension to take notes with ADHD?",
-        "a": "Yes. Lessonscriptor is a Chrome extension that transcribes any video — YouTube lectures, Zoom recordings, university LMS content — directly inside the browser. It requires no sign-up for the free tier and works without uploading any files. This makes it the most frictionless transcription solution for students whose lectures are spread across multiple platforms."
+        "a": "Yes. LessonScriptor is a Chrome extension that transcribes any video — YouTube lectures, Zoom recordings, university LMS content — directly inside the browser. It requires no sign-up for the free tier and works without uploading any files. This makes it the most frictionless transcription solution for students whose lectures are spread across multiple platforms."
       },
       {
         "q": "Is it cheating to use live transcription as an ADHD student?",
-        "a": "No. Live transcription is an assistive technology equivalent to closed captions or a disability office note-taker — both of which universities widely provide to ADHD students as standard accommodations. Using Lessonscriptor is no different from using an approved note-taker, except you control it yourself without going through the accommodation request process."
+        "a": "No. Live transcription is an assistive technology equivalent to closed captions or a disability office note-taker — both of which universities widely provide to ADHD students as standard accommodations. Using LessonScriptor is no different from using an approved note-taker, except you control it yourself without going through the accommodation request process."
       },
       {
         "q": "Should I take notes by hand or digitally if I have ADHD?",
-        "a": "Digital notes are generally better for ADHD students because they are searchable, reorganizable, and linkable to other materials. However, handwriting a short post-lecture summary (not during the lecture) adds memory encoding benefits. The optimal approach: let Lessonscriptor transcribe the full lecture digitally, then write a brief handwritten summary immediately after."
+        "a": "Digital notes are generally better for ADHD students because they are searchable, reorganizable, and linkable to other materials. However, handwriting a short post-lecture summary (not during the lecture) adds memory encoding benefits. The optimal approach: let LessonScriptor transcribe the full lecture digitally, then write a brief handwritten summary immediately after."
       },
       {
         "q": "What is the Pomodoro technique and does it help ADHD note review?",
@@ -336,10 +336,10 @@
   },
   "summary": {
     "heading": "Summary: the ADHD note-taking system that works",
-    "body": "Note-taking with ADHD fails when it demands simultaneous listening, processing, and writing — a cognitive task that overloads working memory by design. The structural fix is to separate capture from review. Use live transcription (Lessonscriptor) during the lecture to capture everything automatically. Use the Pomodoro technique to review the transcript in focused 25-minute blocks. Convert key points into Anki flashcards for spaced-repetition retention.\n\nThis system is not a workaround — it is a better workflow than traditional note-taking for almost any learner. For ADHD students, it is transformative: it removes the bottleneck, closes the gaps that attention lapses create, and produces complete, searchable notes from every lecture without a single moment of writing during the video itself.\n\nStart with the free tier of Lessonscriptor (/for-adhd-students). Add Anki the same week. You will notice the difference within one or two lectures.",
+    "body": "Note-taking with ADHD fails when it demands simultaneous listening, processing, and writing — a cognitive task that overloads working memory by design. The structural fix is to separate capture from review. Use live transcription (LessonScriptor) during the lecture to capture everything automatically. Use the Pomodoro technique to review the transcript in focused 25-minute blocks. Convert key points into Anki flashcards for spaced-repetition retention.\n\nThis system is not a workaround — it is a better workflow than traditional note-taking for almost any learner. For ADHD students, it is transformative: it removes the bottleneck, closes the gaps that attention lapses create, and produces complete, searchable notes from every lecture without a single moment of writing during the video itself.\n\nStart with the free tier of LessonScriptor (/for-adhd-students). Add Anki the same week. You will notice the difference within one or two lectures.",
     "internal_links": [
       {
-        "text": "Lessonscriptor",
+        "text": "LessonScriptor",
         "href": "/for-adhd-students"
       }
     ]
@@ -368,7 +368,7 @@
       ],
       "publisher": {
         "type": "Organization",
-        "name": "Lessonscriptor",
+        "name": "LessonScriptor",
         "logo": "/logo.png"
       },
       "keywords": [
@@ -381,14 +381,14 @@
     },
     {
       "type": "HowTo",
-      "name": "How to set up Lessonscriptor for ADHD lecture note-taking",
-      "description": "A step-by-step guide to using the Lessonscriptor Chrome extension to automatically transcribe lectures for ADHD students.",
+      "name": "How to set up LessonScriptor for ADHD lecture note-taking",
+      "description": "A step-by-step guide to using the LessonScriptor Chrome extension to automatically transcribe lectures for ADHD students.",
       "totalTime": "PT5M",
       "steps": [
         {
           "position": 1,
-          "name": "Install Lessonscriptor",
-          "text": "Go to the Chrome Web Store and search for Lessonscriptor, or visit the Lessonscriptor website. Click 'Add to Chrome' and confirm the installation."
+          "name": "Install LessonScriptor",
+          "text": "Go to the Chrome Web Store and search for LessonScriptor, or visit the LessonScriptor website. Click 'Add to Chrome' and confirm the installation."
         },
         {
           "position": 2,
@@ -398,12 +398,12 @@
         {
           "position": 3,
           "name": "Activate the extension",
-          "text": "Click the Lessonscriptor icon in your Chrome toolbar. A transcription panel will open alongside the video."
+          "text": "Click the LessonScriptor icon in your Chrome toolbar. A transcription panel will open alongside the video."
         },
         {
           "position": 4,
           "name": "Start transcription",
-          "text": "Press the 'Start' button in the Lessonscriptor panel. The extension will begin capturing and transcribing audio from the video in real time."
+          "text": "Press the 'Start' button in the LessonScriptor panel. The extension will begin capturing and transcribing audio from the video in real time."
         },
         {
           "position": 5,

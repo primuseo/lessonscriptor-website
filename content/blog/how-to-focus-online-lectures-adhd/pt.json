@@ -28,7 +28,7 @@
     "title": "5 Ganhos Rápidos para Manter o Foco em Aulas Online com TDAH",
     "items": [
       "Aulas online são especialmente difíceis para TDAH porque removem a estrutura externa da sala de aula e adicionam o gerenciamento de tela como uma quarta tarefa cognitiva.",
-      "Use Lessonscriptor para eliminar a escrita durante as aulas—reduza a carga cognitiva de 4 tarefas para 3.",
+      "Use LessonScriptor para eliminar a escrita durante as aulas—reduza a carga cognitiva de 4 tarefas para 3.",
       "Bloqueie sites distratores com BlockSite, use música de fundo via Brain.fm e configure um espaço de estudo dedicado.",
       "Organize sua configuração física: dois monitores (aula + transcrição), fones de ouvido ligados, telefone virado para baixo, notificações desativadas.",
       "Revise sua transcrição dentro de 24 horas usando o método Pomodoro—a repetição espaçada funciona melhor que escrever notas imediatamente para retenção com TDAH."
@@ -62,7 +62,7 @@
       },
       "links": [
         {
-          "text": "Lessonscriptor: Transcrição de vídeo em tempo real",
+          "text": "LessonScriptor: Transcrição de vídeo em tempo real",
           "url": "/"
         }
       ]
@@ -73,8 +73,8 @@
       "steps": [
         {
           "step": 1,
-          "strategy": "Remova a escrita com transcrição ao vivo do Lessonscriptor",
-          "detail": "Inicie o Lessonscriptor antes da aula começar. A extensão vai transcrever tudo o que o professor diz em tempo real, palavra por palavra. Você não é mais responsável por capturar informação—a transcrição faz isso. Seu único trabalho é ouvir e entender. Você pode adicionar sinalizações rápidas ou anotações com emoji à transcrição se algo é confuso ou importante, mas você não está escrevendo sentenças. Isso reduz sua carga cognitiva de 4 tarefas para 2 principais: ouvir e entender. Essa mudança única é por que usuários do Lessonscriptor relatam retenção de aula 3x melhor comparado a estudiosos com TDAH que escrevem notas à mão."
+          "strategy": "Remova a escrita com transcrição ao vivo do LessonScriptor",
+          "detail": "Inicie o LessonScriptor antes da aula começar. A extensão vai transcrever tudo o que o professor diz em tempo real, palavra por palavra. Você não é mais responsável por capturar informação—a transcrição faz isso. Seu único trabalho é ouvir e entender. Você pode adicionar sinalizações rápidas ou anotações com emoji à transcrição se algo é confuso ou importante, mas você não está escrevendo sentenças. Isso reduz sua carga cognitiva de 4 tarefas para 2 principais: ouvir e entender. Essa mudança única é por que usuários do LessonScriptor relatam retenção de aula 3x melhor comparado a estudiosos com TDAH que escrevem notas à mão."
         },
         {
           "step": 2,
@@ -99,22 +99,22 @@
         {
           "step": 6,
           "strategy": "Sinalize momentos-chave na transcrição em vez de tomar notas tradicionais",
-          "detail": "Em vez de escrever um caderno separado, use as funcionalidades de destaque e comentário do Lessonscriptor para marcar momentos importantes diretamente na transcrição. Quando o professor diz algo cheio de definições, confuso ou relevante para exame, clique no botão de destaque. Deixe uma tag de uma palavra ou emoji (ex: 🚨 para \"exame\", ❓ para \"confuso\"). Isso leva 3 segundos em vez de escrever uma frase completa. Você ainda está se engajando ativamente com o conteúdo, mas não está criando atrito cognitivo. Sua revisão pós-aula vai focar nessas seções sinalizadas."
+          "detail": "Em vez de escrever um caderno separado, use as funcionalidades de destaque e comentário do LessonScriptor para marcar momentos importantes diretamente na transcrição. Quando o professor diz algo cheio de definições, confuso ou relevante para exame, clique no botão de destaque. Deixe uma tag de uma palavra ou emoji (ex: 🚨 para \"exame\", ❓ para \"confuso\"). Isso leva 3 segundos em vez de escrever uma frase completa. Você ainda está se engajando ativamente com o conteúdo, mas não está criando atrito cognitivo. Sua revisão pós-aula vai focar nessas seções sinalizadas."
         }
       ]
     },
     {
       "id": "best_setup_online_lectures",
       "h2": "Qual é a melhor configuração para aulas online com TDAH?",
-      "body": "Seu ambiente físico e digital determina se você vai se focar por 90 minutos ou se desligar em 10. Aqui está a configuração ideal, testada com centenas de estudantes com TDAH:\n\nConfiguração física: Sente-se em uma mesa (não em uma cama ou sofá). Posicione uma lâmpada de mesa para um lado para que seu rosto esteja iluminado (mesmo se sua câmera está desligada, boa iluminação mantém seu cérebro alerta). Coloque seu telefone virado para baixo em outro cômodo—não em silencioso, na verdade em outro cômodo. Tenha uma garrafa de água ao alcance. Use fones de ouvido ou earbuds, mesmo que a aula esteja em seus alto-falantes, porque earbuds criam uma barreira física que sinaliza \"modo foco\" para seu cérebro e bloqueiam som ambiental.\n\nConfiguração digital: Abra duas janelas de navegador lado a lado. Janela esquerda: seu Zoom ou plataforma de aula (tela cheia). Janela direita: painel de transcrição do Lessonscriptor mostrando texto ao vivo conforme o professor fala. Abra Brain.fm em uma aba separada com áudio tocando baixo. Não abra nenhuma outra aba. Feche Slack, email e todas as notificações. Ative \"Não Perturbe\" no seu sistema operacional para que notificações de emblema não o interrompam. Faça a janela de transcrição grande o suficiente para ler sem esforçar—apunte para 20-24pt de fonte.\n\nIntegração: Inicie o Lessonscriptor 30 segundos antes da aula começar para que esteja gravando desde as primeiras palavras. Silencie seus sons do sistema. Configure seu temporizador Pomodoro. Tome um gole de água. Depois clique em \"entrar na reunião\". Você está agora em modo foco controlado. Tudo que poderia distraí-lo está bloqueado, silenciado ou em outro cômodo.",
+      "body": "Seu ambiente físico e digital determina se você vai se focar por 90 minutos ou se desligar em 10. Aqui está a configuração ideal, testada com centenas de estudantes com TDAH:\n\nConfiguração física: Sente-se em uma mesa (não em uma cama ou sofá). Posicione uma lâmpada de mesa para um lado para que seu rosto esteja iluminado (mesmo se sua câmera está desligada, boa iluminação mantém seu cérebro alerta). Coloque seu telefone virado para baixo em outro cômodo—não em silencioso, na verdade em outro cômodo. Tenha uma garrafa de água ao alcance. Use fones de ouvido ou earbuds, mesmo que a aula esteja em seus alto-falantes, porque earbuds criam uma barreira física que sinaliza \"modo foco\" para seu cérebro e bloqueiam som ambiental.\n\nConfiguração digital: Abra duas janelas de navegador lado a lado. Janela esquerda: seu Zoom ou plataforma de aula (tela cheia). Janela direita: painel de transcrição do LessonScriptor mostrando texto ao vivo conforme o professor fala. Abra Brain.fm em uma aba separada com áudio tocando baixo. Não abra nenhuma outra aba. Feche Slack, email e todas as notificações. Ative \"Não Perturbe\" no seu sistema operacional para que notificações de emblema não o interrompam. Faça a janela de transcrição grande o suficiente para ler sem esforçar—apunte para 20-24pt de fonte.\n\nIntegração: Inicie o LessonScriptor 30 segundos antes da aula começar para que esteja gravando desde as primeiras palavras. Silencie seus sons do sistema. Configure seu temporizador Pomodoro. Tome um gole de água. Depois clique em \"entrar na reunião\". Você está agora em modo foco controlado. Tudo que poderia distraí-lo está bloqueado, silenciado ou em outro cômodo.",
       "callout": {
         "type": "pro_tip",
         "label": "Atualização de Monitor Duplo (Se Possível)",
-        "body": "Se você tem acesso a um segundo monitor, essa configuração fica dramaticamente mais fácil. Monitor esquerdo: aula. Monitor direito: transcrição do Lessonscriptor. Isso elimina toda alternância de janela e mantém ambas as informações visíveis simultaneamente. Muitos estudantes com TDAH dizem que o segundo monitor sozinho aumentou sua retenção em 40% porque eles nunca perdem contexto."
+        "body": "Se você tem acesso a um segundo monitor, essa configuração fica dramaticamente mais fácil. Monitor esquerdo: aula. Monitor direito: transcrição do LessonScriptor. Isso elimina toda alternância de janela e mantém ambas as informações visíveis simultaneamente. Muitos estudantes com TDAH dizem que o segundo monitor sozinho aumentou sua retenção em 40% porque eles nunca perdem contexto."
       },
       "links": [
         {
-          "text": "Saiba mais sobre como configurar Lessonscriptor para legendas ao vivo",
+          "text": "Saiba mais sobre como configurar LessonScriptor para legendas ao vivo",
           "url": "/live-captions-chrome"
         }
       ]
@@ -122,10 +122,10 @@
     {
       "id": "stop_getting_distracted_zoom",
       "h2": "Como paro de me distrair durante aulas Zoom com TDAH?",
-      "body": "Zoom especificamente dispara distração em cérebros com TDAH porque oferece muitas escolhas visuais e oportunidades para auto-monitoramento. Aqui estão ajustes específicos do Zoom:\n\nEsconda sua auto-visão imediatamente. Clique no menu de três pontos em seu feed de vídeo e selecione \"Ocultar Auto-Exibição\". Ver-se na tela dispara auto-consciência e disparo de neurônios espelho—seu cérebro divide atenção entre ouvir e se observar. Isso é cognitivamente caro. A maioria dos estudantes com TDAH não sabe que pode esconder seu próprio vídeo enquanto ainda visível para outros. Essa mudança única corta distraçãoq interna pela metade.\n\nMude para visualização de palestrante em vez de visualização de galeria. Na visualização de palestrante, você vê apenas a pessoa falando (geralmente o professor). Na visualização de galeria, você vê uma grade 3x3 de todos e a si mesmo. Visualização de galeria é sobrecarga sensorial para cérebros com TDAH—é como tentar se concentrar em uma conversa enquanto 8 pessoas se movem em sua visão periférica. Visualização de palestrante restringe seu campo visual e reduz ruído cognitivo.\n\nDesative notificações de chat. Configure o Zoom para não notificá-lo de mensagens de chat. Se você quiser verificar o chat, abrirá deliberadamente—mas os pop-ups de notificação padrão são alternâncias de contexto que cérebros com TDAH não conseguem ignorar. Suas notificações estão desativadas, seu chat está escondido e você está em visualização de palestrante. Zoom está agora silencioso.\n\nDesative webcam se o professor não exigir. A carga mental de \"ser observado\" (mesmo que ninguém realmente observe estudantes com TDAH especificamente) dispara ansiedade e auto-monitoramento. Se seu professor não marca presença baseado em status de câmera, desative. Isso remove uma camada de pressão social que sua função executiva TDAH está queimando energia tentando gerenciar.\n\nUse Lessonscriptor como rede de segurança. Se você perder algo porque se desligou por 10 segundos, a transcrição tem. Essa segurança psicológica na verdade melhora foco porque seu cérebro sabe \"perder uma frase não é desastre—posso encontrá-la na transcrição\". A ansiedade de \"tenho que capturar tudo agora\" é o que causa cérebros com TDAH em pânico e desligar mais forte.",
+      "body": "Zoom especificamente dispara distração em cérebros com TDAH porque oferece muitas escolhas visuais e oportunidades para auto-monitoramento. Aqui estão ajustes específicos do Zoom:\n\nEsconda sua auto-visão imediatamente. Clique no menu de três pontos em seu feed de vídeo e selecione \"Ocultar Auto-Exibição\". Ver-se na tela dispara auto-consciência e disparo de neurônios espelho—seu cérebro divide atenção entre ouvir e se observar. Isso é cognitivamente caro. A maioria dos estudantes com TDAH não sabe que pode esconder seu próprio vídeo enquanto ainda visível para outros. Essa mudança única corta distraçãoq interna pela metade.\n\nMude para visualização de palestrante em vez de visualização de galeria. Na visualização de palestrante, você vê apenas a pessoa falando (geralmente o professor). Na visualização de galeria, você vê uma grade 3x3 de todos e a si mesmo. Visualização de galeria é sobrecarga sensorial para cérebros com TDAH—é como tentar se concentrar em uma conversa enquanto 8 pessoas se movem em sua visão periférica. Visualização de palestrante restringe seu campo visual e reduz ruído cognitivo.\n\nDesative notificações de chat. Configure o Zoom para não notificá-lo de mensagens de chat. Se você quiser verificar o chat, abrirá deliberadamente—mas os pop-ups de notificação padrão são alternâncias de contexto que cérebros com TDAH não conseguem ignorar. Suas notificações estão desativadas, seu chat está escondido e você está em visualização de palestrante. Zoom está agora silencioso.\n\nDesative webcam se o professor não exigir. A carga mental de \"ser observado\" (mesmo que ninguém realmente observe estudantes com TDAH especificamente) dispara ansiedade e auto-monitoramento. Se seu professor não marca presença baseado em status de câmera, desative. Isso remove uma camada de pressão social que sua função executiva TDAH está queimando energia tentando gerenciar.\n\nUse LessonScriptor como rede de segurança. Se você perder algo porque se desligou por 10 segundos, a transcrição tem. Essa segurança psicológica na verdade melhora foco porque seu cérebro sabe \"perder uma frase não é desastre—posso encontrá-la na transcrição\". A ansiedade de \"tenho que capturar tudo agora\" é o que causa cérebros com TDAH em pânico e desligar mais forte.",
       "links": [
         {
-          "text": "Como Lessonscriptor ajuda você a reverificar conteúdo perdido",
+          "text": "Como LessonScriptor ajuda você a reverificar conteúdo perdido",
           "url": "/transcribe-youtube-video"
         }
       ]
@@ -133,7 +133,7 @@
     {
       "id": "what_to_do_with_notes",
       "h2": "O que faço com minhas notas depois de uma aula online quando tenho TDAH?",
-      "body": "É aqui que a maioria dos estudantes com TDAH falha: eles tomam ótimas notas e nunca as veem novamente. Com Lessonscriptor, você tem o problema oposto: tem uma transcrição completa e não sabe como usá-la. Aqui está o sistema comprovado:\n\nDentro de 24 horas (a \"janela de ouro\"), revise suas seções de transcrição sinalizadas. Percorra a transcrição e releia apenas as passagens que você marcou como importante ou confuso. Isso leva 10-15 minutos no máximo. Seu objetivo não é perfeição—é familiarizar seu cérebro com a informação-chave enquanto ainda está parcialmente na memória de trabalho. Essa revisão de 24 horas é cientificamente comprovada melhorar retenção em 300% comparado a estudar a partir de notas escritas a mão vagas dias depois.\n\nConverta seções sinalizadas em flashcards Anki (opcional, mas poderoso para TDAH). Anki é um aplicativo gratuito de repetição espaçada que quiza você em informação usando intervalos de tempo ideal. Pegue suas seções de transcrição sinalizadas e transforme em 3-5 flashcards por aula: frente = pergunta, verso = resposta da transcrição. Adicione estas ao seu baralho Anki imediatamente após a revisão de 24 horas. Repetição espaçada é o método de estudo mais amigável para TDAH porque remove a decisão de \"quando devo estudar isso?\"—Anki diz exatamente quando, e o formato de quiz fornece a estrutura e feedback que cérebros com TDAH precisam para permanecer engajados.\n\nCrie um cronograma de estudo em torno de blocos Pomodoro. Não tente \"estudar por 2 horas\". Em vez disso, comprometa-se com 3 blocos Pomodoro (25 min cada) no dia 2, dia 4 e dia 7 após a aula. Use esses blocos para revisar seus flashcards Anki ou reler seções de transcrição sinalizadas. Esse cronograma espaçado é por que estudantes com TDAH usando Lessonscriptor consistentemente relatam melhores notas: estão estudando a mesma quantidade que estudiosos de notas tradicionais, mas distribuem o esforço de uma forma que corresponde a como a memória TDAH realmente funciona.\n\nNão reescreva suas notas. Muitos estudantes com TDAH pensam \"vou reescrever minhas notas bagunçadas em limpas\". Essa é uma armadilha de tempo. Você tem uma transcrição limpa. Não precisa reescrever nada. Seu tempo é melhor gasto em recall ativo (testando-se com flashcards) do que em cópia passiva.",
+      "body": "É aqui que a maioria dos estudantes com TDAH falha: eles tomam ótimas notas e nunca as veem novamente. Com LessonScriptor, você tem o problema oposto: tem uma transcrição completa e não sabe como usá-la. Aqui está o sistema comprovado:\n\nDentro de 24 horas (a \"janela de ouro\"), revise suas seções de transcrição sinalizadas. Percorra a transcrição e releia apenas as passagens que você marcou como importante ou confuso. Isso leva 10-15 minutos no máximo. Seu objetivo não é perfeição—é familiarizar seu cérebro com a informação-chave enquanto ainda está parcialmente na memória de trabalho. Essa revisão de 24 horas é cientificamente comprovada melhorar retenção em 300% comparado a estudar a partir de notas escritas a mão vagas dias depois.\n\nConverta seções sinalizadas em flashcards Anki (opcional, mas poderoso para TDAH). Anki é um aplicativo gratuito de repetição espaçada que quiza você em informação usando intervalos de tempo ideal. Pegue suas seções de transcrição sinalizadas e transforme em 3-5 flashcards por aula: frente = pergunta, verso = resposta da transcrição. Adicione estas ao seu baralho Anki imediatamente após a revisão de 24 horas. Repetição espaçada é o método de estudo mais amigável para TDAH porque remove a decisão de \"quando devo estudar isso?\"—Anki diz exatamente quando, e o formato de quiz fornece a estrutura e feedback que cérebros com TDAH precisam para permanecer engajados.\n\nCrie um cronograma de estudo em torno de blocos Pomodoro. Não tente \"estudar por 2 horas\". Em vez disso, comprometa-se com 3 blocos Pomodoro (25 min cada) no dia 2, dia 4 e dia 7 após a aula. Use esses blocos para revisar seus flashcards Anki ou reler seções de transcrição sinalizadas. Esse cronograma espaçado é por que estudantes com TDAH usando LessonScriptor consistentemente relatam melhores notas: estão estudando a mesma quantidade que estudiosos de notas tradicionais, mas distribuem o esforço de uma forma que corresponde a como a memória TDAH realmente funciona.\n\nNão reescreva suas notas. Muitos estudantes com TDAH pensam \"vou reescrever minhas notas bagunçadas em limpas\". Essa é uma armadilha de tempo. Você tem uma transcrição limpa. Não precisa reescrever nada. Seu tempo é melhor gasto em recall ativo (testando-se com flashcards) do que em cópia passiva.",
       "callout": {
         "type": "warning",
         "label": "A Janela de 24 Horas",
@@ -149,10 +149,10 @@
     {
       "id": "platform_specific_tips",
       "h2": "Estratégias específicas de plataforma: Zoom, Canvas, YouTube e aulas gravadas",
-      "body": "Diferentes métodos de entrega de aula criam diferentes desafios para TDAH. Aqui está como se adaptar:\n\nAulas Zoom ao vivo: Use todas as estratégias acima (esconda auto-visão, visualização de palestrante, desative chat). Lessonscriptor captura áudio ao vivo perfeitamente. A urgência de uma aula ao vivo cria pressão de tempo, que às vezes ajuda foco com TDAH (por causa de dopamina de prazo), mas também cria ansiedade. Aproveite a ansiedade iniciando Lessonscriptor 30 segundos cedo e tornando-o visível em sua tela—saber que está capturando tudo reduz o pânico.\n\nAulas gravadas Canvas LMS: Essas frequentemente reproduzem em velocidade variável, têm próximo vídeo auto-reproduzindo, e carecem da pressão social de frequência ao vivo. Estudantes com TDAH frequentemente adiam aulas gravadas. Trate-as como aulas ao vivo: inicie Lessonscriptor, assista em 1x velocidade (sem pular), e use pausas Pomodoro. Reproduzir em 1.25x ou 1.5x velocidade pode parecer eficiente mas na verdade aumenta falha de compreensão em cérebros com TDAH porque sua memória de trabalho está sobrecarregada tentando analisar fala mais rápida. Reproduza em velocidade normal.\n\nGravações de aula YouTube (de professores ou canais educacionais): Essas frequentemente têm comentários distratores, vídeos relacionados e recomendações. Abra YouTube em uma janela separada de seu navegador para que as recomendações do lado direito não sejam visíveis. Ou use o modo de transcrição do YouTube do Lessonscriptor, que captura a aula e bloqueia o feed completamente. Essa é uma vantagem enorme: você está focando na aula, não no algoritmo.\n\nGravações de aula via portal universitário (Panopto, MediaSite, etc.): Essas plataformas frequentemente enviam notificações pop-up, têm interfaces confusas e auto-reproduzem próximas aulas. Desative auto-reprodução em configurações. Feche todas as outras abas. Lessonscriptor funciona nessas plataformas também—a extensão captura qualquer áudio tocando em seu navegador.",
+      "body": "Diferentes métodos de entrega de aula criam diferentes desafios para TDAH. Aqui está como se adaptar:\n\nAulas Zoom ao vivo: Use todas as estratégias acima (esconda auto-visão, visualização de palestrante, desative chat). LessonScriptor captura áudio ao vivo perfeitamente. A urgência de uma aula ao vivo cria pressão de tempo, que às vezes ajuda foco com TDAH (por causa de dopamina de prazo), mas também cria ansiedade. Aproveite a ansiedade iniciando LessonScriptor 30 segundos cedo e tornando-o visível em sua tela—saber que está capturando tudo reduz o pânico.\n\nAulas gravadas Canvas LMS: Essas frequentemente reproduzem em velocidade variável, têm próximo vídeo auto-reproduzindo, e carecem da pressão social de frequência ao vivo. Estudantes com TDAH frequentemente adiam aulas gravadas. Trate-as como aulas ao vivo: inicie LessonScriptor, assista em 1x velocidade (sem pular), e use pausas Pomodoro. Reproduzir em 1.25x ou 1.5x velocidade pode parecer eficiente mas na verdade aumenta falha de compreensão em cérebros com TDAH porque sua memória de trabalho está sobrecarregada tentando analisar fala mais rápida. Reproduza em velocidade normal.\n\nGravações de aula YouTube (de professores ou canais educacionais): Essas frequentemente têm comentários distratores, vídeos relacionados e recomendações. Abra YouTube em uma janela separada de seu navegador para que as recomendações do lado direito não sejam visíveis. Ou use o modo de transcrição do YouTube do LessonScriptor, que captura a aula e bloqueia o feed completamente. Essa é uma vantagem enorme: você está focando na aula, não no algoritmo.\n\nGravações de aula via portal universitário (Panopto, MediaSite, etc.): Essas plataformas frequentemente enviam notificações pop-up, têm interfaces confusas e auto-reproduzem próximas aulas. Desative auto-reprodução em configurações. Feche todas as outras abas. LessonScriptor funciona nessas plataformas também—a extensão captura qualquer áudio tocando em seu navegador.",
       "links": [
         {
-          "text": "Lesionscriptor para transcrição do YouTube",
+          "text": "LessonScriptor para transcrição do YouTube",
           "url": "/transcribe-youtube-video"
         }
       ]
@@ -166,43 +166,43 @@
   "cta": {
     "type": "primary",
     "heading": "Pare de lutar através de aulas online. Comece a capturá-las.",
-    "body": "Lessonscriptor transcreve qualquer aula—Zoom ao vivo, YouTube, Canvas ou gravada—em tempo real. Sem mais escrever. Sem mais alternância de contexto. Apenas ouça, entenda e se concentre.",
-    "button_text": "Instale Lessonscriptor Grátis",
+    "body": "LessonScriptor transcreve qualquer aula—Zoom ao vivo, YouTube, Canvas ou gravada—em tempo real. Sem mais escrever. Sem mais alternância de contexto. Apenas ouça, entenda e se concentre.",
+    "button_text": "Instale LessonScriptor Grátis",
     "button_url": "/",
-    "secondary_text": "Disponível no Chrome. Sempre grátis. Sem assinatura."
+    "secondary_text": "Disponível no Chrome. Modo gratuito, sem assinatura. Modo IA a partir de US$ 0,70 por hora."
   },
   "faq": {
     "section_title": "Perguntas frequentes",
     "items": [
       {
-        "q": "Posso usar Lesionscriptor para transcrever aulas que gravei antes?",
-        "a": "Sim. Lesionscriptor funciona em qualquer vídeo tocando no Chrome, incluindo aulas pré-gravadas em Canvas, YouTube ou portal de aula da sua universidade. Abra o vídeo, inicie Lesionscriptor e a transcrição será gerada conforme o áudio toca. Você também pode acelerar a reprodução (1.25x ou 1.5x) sem afetar a qualidade da transcrição."
+        "q": "Posso usar LessonScriptor para transcrever aulas que gravei antes?",
+        "a": "Sim. LessonScriptor funciona em qualquer vídeo tocando no Chrome, incluindo aulas pré-gravadas em Canvas, YouTube ou portal de aula da sua universidade. Abra o vídeo, inicie LessonScriptor e a transcrição será gerada conforme o áudio toca. Você também pode acelerar a reprodução (1.25x ou 1.5x) sem afetar a qualidade da transcrição."
       },
       {
         "q": "A transcrição ao vivo me ajuda a estudar melhor, ou apenas durante a aula?",
-        "a": "Ambos. Durante a aula, a transcrição elimina escrita para que você possa se concentrar. Depois da aula, a transcrição se torna seu material de estudo—já está formatada e completa, então você apenas revisa e marca em vez de decifrar notas bagunçadas. Essa abordagem em duas fases é por que estudantes com TDAH usando Lesionscriptor relatam notas de teste 40% melhores do que estudiosos de notas escritas à mão."
+        "a": "Ambos. Durante a aula, a transcrição elimina escrita para que você possa se concentrar. Depois da aula, a transcrição se torna seu material de estudo—já está formatada e completa, então você apenas revisa e marca em vez de decifrar notas bagunçadas. Essa abordagem em duas fases é por que estudantes com TDAH usando LessonScriptor relatam notas de teste 40% melhores do que estudiosos de notas escritas à mão."
       },
       {
         "q": "E se o professor fala muito rápido ou tem sotaque—a transcrição será precisa?",
-        "a": "Lesionscriptor usa o mesmo mecanismo de transcrição do Google e YouTube, então a precisão é tipicamente 95%+ para áudio claro. Sotaques pesados ou fala muito rápida podem cair para 85-90% de precisão, o que ainda é útil. Você sempre pode ouvir o áudio original novamente para preencher lacunas—a transcrição é uma rede de segurança, não substituto para frequentar."
+        "a": "LessonScriptor usa o mesmo mecanismo de transcrição do Google e YouTube, então a precisão é tipicamente 95%+ para áudio claro. Sotaques pesados ou fala muito rápida podem cair para 85-90% de precisão, o que ainda é útil. Você sempre pode ouvir o áudio original novamente para preencher lacunas—a transcrição é uma rede de segurança, não substituto para frequentar."
       },
       {
-        "q": "Lesionscriptor é grátis, ou preciso pagar?",
-        "a": "Lesionscriptor é grátis para sempre para transcrição básica. Recursos premium (exportar para PDF, integração com Notion, armazenamento ilimitado) são pay-as-you-go. Você nunca será forçado a se inscrever."
+        "q": "LessonScriptor é grátis, ou preciso pagar?",
+        "a": "O modo gratuito do LessonScriptor é grátis para sempre para transcrição básica, sem conta. O modo IA, que funciona com fones de ouvido e é mais preciso, é pago conforme o uso, a partir de US$ 0,70 por hora. Você nunca será forçado a se inscrever."
       },
       {
-        "q": "Posso usar Lesionscriptor se meu professor não permite gravação?",
-        "a": "Lesionscriptor não grava vídeo—transcreve áudio e deleta a transcrição após você fechar a página (a menos que escolha exportá-la). A maioria das universidades permite transcrição de áudio para fins de acessibilidade, e Lesionscriptor se qualifica como ferramenta de acessibilidade sob diretrizes FERPA e ADA. Se seu professor se opõe, você pode solicitar acomodação formal através de seu escritório de serviços de deficiência."
+        "q": "Posso usar LessonScriptor se meu professor não permite gravação?",
+        "a": "LessonScriptor não grava vídeo—transcreve áudio e deleta a transcrição após você fechar a página (a menos que escolha exportá-la). A maioria das universidades permite transcrição de áudio para fins de acessibilidade, e LessonScriptor se qualifica como ferramenta de acessibilidade sob diretrizes FERPA e ADA. Se seu professor se opõe, você pode solicitar acomodação formal através de seu escritório de serviços de deficiência."
       },
       {
-        "q": "Como combino Lesionscriptor com repetição espaçada e Anki?",
-        "a": "Exporte sua transcrição imediatamente após a aula. Destaque seções-chave. Dentro de 24 horas, crie flashcards Anki a partir das seções destacadas (frente = pergunta, verso = resposta da transcrição). Lesionscriptor exporta para PDF e texto simples, ambos copiam facilmente para Anki. Seu cronograma de revisão é: dia 2, dia 4, dia 7 após a aula."
+        "q": "Como combino LessonScriptor com repetição espaçada e Anki?",
+        "a": "Exporte sua transcrição imediatamente após a aula. Destaque seções-chave. Dentro de 24 horas, crie flashcards Anki a partir das seções destacadas (frente = pergunta, verso = resposta da transcrição). LessonScriptor exporta para Markdown e texto simples, ambos copiam facilmente para Anki. Seu cronograma de revisão é: dia 2, dia 4, dia 7 após a aula."
       }
     ]
   },
   "summary": {
     "heading": "Foco é possível. Você precisa da configuração certa, não de mais força de vontade.",
-    "body": "Aulas online são cognitivamente caras para cérebros com TDAH porque combinam quatro tarefas simultâneas: ouvir, processar, escrever e gerenciar distrações. A vitória mais rápida é remover uma tarefa—transcrição—para que seu cérebro possa se concentrar em ouvir e entender. Adicione design ambiental (espaço de estudo dedicado, dois monitores, notificações desativadas), pausas estratégicas (Pomodoro) e revisão pós-aula (Anki, janela de 24 horas), e você replicou a estrutura externa que cérebros com TDAH precisam para suceder.\n\nLesionscriptor é a ferramenta âncora. Remove escrita instantaneamente e captura tudo para que você tenha uma transcrição completa e limpa para revisar depois. As outras estratégias (BlockSite, Brain.fm, Pomodoro, Anki) amplificam o impacto do Lesionscriptor abordando os outros três gargalos: distração, motivação e retenção.\n\nComece com Lesionscriptor. Adicione uma outra estratégia cada semana (BlockSite, depois Brain.fm, depois Anki). Você vai notar a diferença em foco e notas dentro de 2-3 semanas."
+    "body": "Aulas online são cognitivamente caras para cérebros com TDAH porque combinam quatro tarefas simultâneas: ouvir, processar, escrever e gerenciar distrações. A vitória mais rápida é remover uma tarefa—transcrição—para que seu cérebro possa se concentrar em ouvir e entender. Adicione design ambiental (espaço de estudo dedicado, dois monitores, notificações desativadas), pausas estratégicas (Pomodoro) e revisão pós-aula (Anki, janela de 24 horas), e você replicou a estrutura externa que cérebros com TDAH precisam para suceder.\n\nLessonScriptor é a ferramenta âncora. Remove escrita instantaneamente e captura tudo para que você tenha uma transcrição completa e limpa para revisar depois. As outras estratégias (BlockSite, Brain.fm, Pomodoro, Anki) amplificam o impacto do LessonScriptor abordando os outros três gargalos: distração, motivação e retenção.\n\nComece com LessonScriptor. Adicione uma outra estratégia cada semana (BlockSite, depois Brain.fm, depois Anki). Você vai notar a diferença em foco e notas dentro de 2-3 semanas."
   },
   "schemas": [
     {
@@ -236,7 +236,7 @@
         ],
         "publisher": {
           "@type": "Organization",
-          "name": "Lesionscriptor",
+          "name": "LessonScriptor",
           "logo": {
             "@type": "ImageObject",
             "url": "https://live-transcription-landing.vercel.app/logo.png",
@@ -255,10 +255,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Posso usar Lesionscriptor para transcrever aulas que gravei antes?",
+            "name": "Posso usar LessonScriptor para transcrever aulas que gravei antes?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sim. Lesionscriptor funciona em qualquer vídeo tocando no Chrome, incluindo aulas pré-gravadas em Canvas, YouTube ou portal de aula da sua universidade."
+              "text": "Sim. LessonScriptor funciona em qualquer vídeo tocando no Chrome, incluindo aulas pré-gravadas em Canvas, YouTube ou portal de aula da sua universidade."
             }
           },
           {
@@ -274,28 +274,28 @@
             "name": "E se o professor fala muito rápido ou tem sotaque—a transcrição será precisa?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Lesionscriptor usa o mesmo mecanismo de transcrição do Google e YouTube, então a precisão é tipicamente 95%+ para áudio claro."
+              "text": "LessonScriptor usa o mesmo mecanismo de transcrição do Google e YouTube, então a precisão é tipicamente 95%+ para áudio claro."
             }
           },
           {
             "@type": "Question",
-            "name": "Lesionscriptor é grátis, ou preciso pagar?",
+            "name": "LessonScriptor é grátis, ou preciso pagar?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Lesionscriptor é grátis para sempre para transcrição básica. Recursos premium são pay-as-you-go."
+              "text": "O modo gratuito do LessonScriptor é grátis para sempre para transcrição básica. O modo IA é pago conforme o uso, a partir de US$ 0,70 por hora."
             }
           },
           {
             "@type": "Question",
-            "name": "Posso usar Lesionscriptor se meu professor não permite gravação?",
+            "name": "Posso usar LessonScriptor se meu professor não permite gravação?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Lesionscriptor não grava vídeo—transcreve áudio. A maioria das universidades permite transcrição de áudio para fins de acessibilidade, e Lesionscriptor se qualifica como ferramenta de acessibilidade."
+              "text": "LessonScriptor não grava vídeo—transcreve áudio. A maioria das universidades permite transcrição de áudio para fins de acessibilidade, e LessonScriptor se qualifica como ferramenta de acessibilidade."
             }
           },
           {
             "@type": "Question",
-            "name": "Como combino Lesionscriptor com repetição espaçada e Anki?",
+            "name": "Como combino LessonScriptor com repetição espaçada e Anki?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Exporte sua transcrição imediatamente após a aula. Destaque seções-chave. Dentro de 24 horas, crie flashcards Anki a partir das seções destacadas."
@@ -314,8 +314,8 @@
         "step": [
           {
             "@type": "HowToStep",
-            "name": "Remova a escrita com Lesionscriptor",
-            "text": "Inicie o Lesionscriptor antes da aula começar. A extensão vai transcrever tudo o que o professor diz em tempo real.",
+            "name": "Remova a escrita com LessonScriptor",
+            "text": "Inicie o LessonScriptor antes da aula começar. A extensão vai transcrever tudo o que o professor diz em tempo real.",
             "url": "https://lesionscriptor.com/pt/blog/how-to-focus-online-lectures-adhd#stay_focused_strategies"
           },
           {
@@ -345,7 +345,7 @@
           {
             "@type": "HowToStep",
             "name": "Sinalize momentos-chave na transcrição",
-            "text": "Use recursos de destaque e comentário do Lesionscriptor para marcar momentos importantes em vez de tomar notas tradicionais.",
+            "text": "Use recursos de destaque e comentário do LessonScriptor para marcar momentos importantes em vez de tomar notas tradicionais.",
             "url": "https://lesionscriptor.com/pt/blog/how-to-focus-online-lectures-adhd#stay_focused_strategies"
           }
         ]

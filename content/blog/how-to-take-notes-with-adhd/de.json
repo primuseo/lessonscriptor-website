@@ -31,13 +31,13 @@
     "label": "Wichtigste Erkenntnisse",
     "lead": "Das Kernproblem: Notizen machen mit ADHS ist schwierig, weil Ihr Gehirn nicht gleichzeitig hören, die Bedeutung verarbeiten und in Vorlesungsgeschwindigkeit schreiben kann – eine dreigeteilte kognitive Spaltung, die das Arbeitsgedächtnis überfordert.",
     "bullets": [
-      "Beste Lösung: Verwenden Sie Live-Transkription (wie Lessonscriptor), um das Schreiben vollständig aus der Gleichung zu entfernen. Hören Sie zu und verstehen Sie – die Erweiterung macht den Rest.",
+      "Beste Lösung: Verwenden Sie Live-Transkription (wie LessonScriptor), um das Schreiben vollständig aus der Gleichung zu entfernen. Hören Sie zu und verstehen Sie – die Erweiterung macht den Rest.",
       "Beste Struktur: Pomodoro + Live-Transkription = automatische Erfassung, Überprüfung in fokussierten 25-Minuten-Blöcken.",
-      "Beste Tools 2026: Lessonscriptor (Video/Browser), Otter.ai (persönliche Meetings), Notion (Organisation), Anki (Wiederholung).",
+      "Beste Tools 2026: LessonScriptor (Video/Browser), Otter.ai (persönliche Meetings), Notion (Organisation), Anki (Wiederholung).",
       "Funktioniert bei: YouTube-Vorlesungen, Zoom-Aufzeichnungen, Universitäts-LMS-Plattformen, Coursera und allen anderen Videos, die in Chrome abgespielt werden."
     ]
   },
-  "intro": "Notizen machen mit ADHS ist schwierig, weil Ihr Arbeitsgedächtnis nicht drei Dinge gleichzeitig tun kann – und traditionelles Notizen machen erfordert genau das: auf den Dozenten hören, verstehen, was er meint, und es aufschreiben, bevor der nächste Satz kommt. Die effektivste Lösung ist nicht ein besserer Stift oder ein anderes Notizbuch-Layout. Es ist, die Schreibaufgabe durch Live-Transkription vollständig aus der Gleichung zu entfernen. Tools wie Lessonscriptor, eine Chrome-Erweiterung, die beliebige Videos in Echtzeit transkribiert, machen dies kostenlos möglich – ohne Abonnement, ohne App-Installation und ohne dass Sie die Genehmigung eines Universitätsbüros für Menschen mit Behinderungen benötigen.",
+  "intro": "Notizen machen mit ADHS ist schwierig, weil Ihr Arbeitsgedächtnis nicht drei Dinge gleichzeitig tun kann – und traditionelles Notizen machen erfordert genau das: auf den Dozenten hören, verstehen, was er meint, und es aufschreiben, bevor der nächste Satz kommt. Die effektivste Lösung ist nicht ein besserer Stift oder ein anderes Notizbuch-Layout. Es ist, die Schreibaufgabe durch Live-Transkription vollständig aus der Gleichung zu entfernen. Tools wie LessonScriptor, eine Chrome-Erweiterung, die beliebige Videos in Echtzeit transkribiert, machen dies kostenlos möglich – ohne Abonnement, ohne App-Installation und ohne dass Sie die Genehmigung eines Universitätsbüros für Menschen mit Behinderungen benötigen.",
   "stats": [
     {
       "number": "1 von 12",
@@ -60,9 +60,9 @@
       "figure": {
         "type": "svg_diagram",
         "id": "cognitive-load-diagram",
-        "alt": "Diagramm, das die kognitive Belastung traditioneller Notizen (drei sich überlappende Kreise: Hören, Verarbeiten, Schreiben) mit Live-Transkription (zwei Kreise: Hören, Verarbeiten – mit Lessonscriptor-Schreiben) vergleicht",
+        "alt": "Diagramm, das die kognitive Belastung traditioneller Notizen (drei sich überlappende Kreise: Hören, Verarbeiten, Schreiben) mit Live-Transkription (zwei Kreise: Hören, Verarbeiten – mit LessonScriptor-Schreiben) vergleicht",
         "caption": "Traditionelles Notizen machen überfordert das Arbeitsgedächtnis mit drei gleichzeitigen Aufgaben. Live-Transkription übernimmt das Schreiben automatisch und lässt nur zwei Aufgaben: Hören und Verstehen.",
-        "description_for_designer": "Zwei-Panel-Diagramm. Linkes Panel (Rottöne, Label \"Traditionelles Notizen machen\"): drei sich überlappende Kreise mit den Beschriftungen Hören / Verarbeiten / Schreiben – mit Beschriftung \"Überbelastung des Arbeitsgedächtnisses\". Rechtes Panel (Grüntöne, Label \"Mit Live-Transkription\"): zwei sich überlappende Kreise Hören / Verarbeiten, plus eine separate violette Box mit der Bezeichnung \"Lessonscriptor schreibt ✓\" – mit Beschriftung \"Kognitive Belastung um 33% reduziert\". Durch einen Pfeil verbunden. Sauberer, flacher, moderner Stil."
+        "description_for_designer": "Zwei-Panel-Diagramm. Linkes Panel (Rottöne, Label \"Traditionelles Notizen machen\"): drei sich überlappende Kreise mit den Beschriftungen Hören / Verarbeiten / Schreiben – mit Beschriftung \"Überbelastung des Arbeitsgedächtnisses\". Rechtes Panel (Grüntöne, Label \"Mit Live-Transkription\"): zwei sich überlappende Kreise Hören / Verarbeiten, plus eine separate violette Box mit der Bezeichnung \"LessonScriptor schreibt ✓\" – mit Beschriftung \"Kognitive Belastung um 33% reduziert\". Durch einen Pfeil verbunden. Sauberer, flacher, moderner Stil."
       },
       "links": [
         {
@@ -79,10 +79,10 @@
       "subsections": [
         {
           "h3": "1. Live-Transkription (höchste Auswirkung)",
-          "body": "Live-Transkription ist die einzelne Änderung mit der höchsten Auswirkung, die ein ADHS-Student in seinem Notizen-Workflow vornehmen kann. Durch die automatische Erfassung von allem, was in einer Vorlesung gesagt wird, beseitigt sie die Schreibaufgabe vollständig – der Student hört zu und versteht, während die Software transkribiert. Lessonscriptor (/for-adhd-students) ist die einzige Chrome-Erweiterung, die dies für beliebige Videos und nicht nur für Meetings tut.",
+          "body": "Live-Transkription ist die einzelne Änderung mit der höchsten Auswirkung, die ein ADHS-Student in seinem Notizen-Workflow vornehmen kann. Durch die automatische Erfassung von allem, was in einer Vorlesung gesagt wird, beseitigt sie die Schreibaufgabe vollständig – der Student hört zu und versteht, während die Software transkribiert. LessonScriptor (/for-adhd-students) ist die einzige Chrome-Erweiterung, die dies für beliebige Videos und nicht nur für Meetings tut.",
           "internal_links": [
             {
-              "text": "Lessonscriptor",
+              "text": "LessonScriptor",
               "href": "/for-adhd-students"
             }
           ]
@@ -138,15 +138,15 @@
     {
       "id": "live-transcription",
       "h2": "Wie behebt Live-Transkription das ADHS-Notizen-Problem?",
-      "body": "Live-Transkription behebt das ADHS-Notizen-Problem, indem sie gesprochenes Audio in Echtzeit in durchsuchbaren, bearbeitbaren Text konvertiert, sodass der Student die Aufmerksamkeit nie zwischen Hören und Schreiben aufteilen muss. Live-Untertitel in Chrome (/live-captions-chrome) sind die einfachste Form davon, aber spezielle Tools wie Lessonscriptor gehen weiter – sie erfassen das vollständige Transkript, ermöglichen Hervorhebung und Anmerkung und exportieren nach Text oder PDF zur Überprüfung.\n\nDie Kognitionswissenschaft ist klar: Wenn das Schreiben als gleichzeitige Anforderung entfernt wird, verbessert sich das Verständnis. Eine 2019 in Psychological Science veröffentlichte Studie ergab, dass Laptop-Notizenmacher, die daran gehindert wurden, wörtlich zu transkribieren, erheblich besseres konzeptionelles Verständnis zeigten als diejenigen, die frei tippten – weil sie Bedeutung verarbeiteten, anstatt nur Wörter zu kopieren. Live-Transkription repliziert diesen Effekt automatisch: Da Sie nicht schreiben, transkribieren Sie nicht – Sie hören zu.\n\nDer praktische Vorteil, den Lessonscriptor gegenüber Alternativen wie Otter.ai (otter.ai) hat, ist der Umfang. Otter.ai ist für Meetings konzipiert und erfordert Aufzeichnung oder Hochladen von Audio. Lessonscriptor funktioniert direkt in Chrome auf beliebigen Videos – eine YouTube-Vorlesung, eine Zoom-Aufzeichnung, ein Canvas LMS-Modul, ein Coursera-Kurs – ohne Datei-Uploads oder App-Wechsel. Für Studenten, deren Vorlesungen auf vier verschiedenen Plattformen verteilt sind, ist diese Browser-native Breite wichtig.",
+      "body": "Live-Transkription behebt das ADHS-Notizen-Problem, indem sie gesprochenes Audio in Echtzeit in durchsuchbaren, bearbeitbaren Text konvertiert, sodass der Student die Aufmerksamkeit nie zwischen Hören und Schreiben aufteilen muss. Live-Untertitel in Chrome (/live-captions-chrome) sind die einfachste Form davon, aber spezielle Tools wie LessonScriptor gehen weiter – sie erfassen das vollständige Transkript, ermöglichen Hervorhebung und Anmerkung und exportieren nach Text oder PDF zur Überprüfung.\n\nDie Kognitionswissenschaft ist klar: Wenn das Schreiben als gleichzeitige Anforderung entfernt wird, verbessert sich das Verständnis. Eine 2019 in Psychological Science veröffentlichte Studie ergab, dass Laptop-Notizenmacher, die daran gehindert wurden, wörtlich zu transkribieren, erheblich besseres konzeptionelles Verständnis zeigten als diejenigen, die frei tippten – weil sie Bedeutung verarbeiteten, anstatt nur Wörter zu kopieren. Live-Transkription repliziert diesen Effekt automatisch: Da Sie nicht schreiben, transkribieren Sie nicht – Sie hören zu.\n\nDer praktische Vorteil, den LessonScriptor gegenüber Alternativen wie Otter.ai (otter.ai) hat, ist der Umfang. Otter.ai ist für Meetings konzipiert und erfordert Aufzeichnung oder Hochladen von Audio. LessonScriptor funktioniert direkt in Chrome auf beliebigen Videos – eine YouTube-Vorlesung, eine Zoom-Aufzeichnung, ein Canvas LMS-Modul, ein Coursera-Kurs – ohne Datei-Uploads oder App-Wechsel. Für Studenten, deren Vorlesungen auf vier verschiedenen Plattformen verteilt sind, ist diese Browser-native Breite wichtig.",
       "figure": {
         "type": "image",
         "src": "/images/lessonscriptor-interface-adhd.png",
-        "alt": "Lessonscriptor Chrome-Erweiterungspanel mit Live-Transkription einer Vorlesung, mit dem Transkripttext, der in Echtzeit neben dem Video angezeigt wird",
+        "alt": "LessonScriptor Chrome-Erweiterungspanel mit Live-Transkription einer Vorlesung, mit dem Transkripttext, der in Echtzeit neben dem Video angezeigt wird",
         "width": 1200,
         "height": 700,
-        "caption": "Lessonscriptor transkribiert beliebige Chrome-Videos in Echtzeit. Kein Upload erforderlich – es funktioniert direkt auf der Seite, wo das Video abgespielt wird.",
-        "description_for_designer": "Produktscreenshot mit Lessonscriptor neben einem Vorlesungsvideo in Chrome. Das Panel zeigt Echtzeit-Transkriptionstext, der auf der rechten Seite angezeigt wird, mit dem Video auf der linken Seite. Zeigen Sie die in dem Panel sichtbaren Hervorhebungs- und Exportschaltflächen."
+        "caption": "LessonScriptor transkribiert beliebige Chrome-Videos in Echtzeit. Kein Upload erforderlich – es funktioniert direkt auf der Seite, wo das Video abgespielt wird.",
+        "description_for_designer": "Produktscreenshot mit LessonScriptor neben einem Vorlesungsvideo in Chrome. Das Panel zeigt Echtzeit-Transkriptionstext, der auf der rechten Seite angezeigt wird, mit dem Video auf der linken Seite. Zeigen Sie die in dem Panel sichtbaren Hervorhebungs- und Exportschaltflächen."
       },
       "links": [
         {
@@ -163,28 +163,28 @@
     },
     {
       "id": "setup",
-      "h2": "Wie verwende ich Lessonscriptor, um Vorlesungen automatisch zu transkribieren?",
-      "body": "Die Einrichtung von Lessonscriptor dauert weniger als fünf Minuten und erfordert kein Konto im kostenlosen Modus. Hier ist der genaue Prozess:",
+      "h2": "Wie verwende ich LessonScriptor, um Vorlesungen automatisch zu transkribieren?",
+      "body": "Die Einrichtung von LessonScriptor dauert weniger als fünf Minuten und erfordert kein Konto im kostenlosen Modus. Hier ist der genaue Prozess:",
       "steps": [
-        "Installieren Sie die Erweiterung aus dem Chrome Web Store. Suchen Sie nach \"Lessonscriptor\" im Chrome Web Store oder klicken Sie direkt auf der Lessonscriptor-Website auf \"Zu Chrome hinzufügen\". Die Installation dauert etwa 30 Sekunden und erfordert keine Anmeldung für die kostenlose Stufe.",
+        "Installieren Sie die Erweiterung aus dem Chrome Web Store. Suchen Sie nach \"LessonScriptor\" im Chrome Web Store oder klicken Sie direkt auf der LessonScriptor-Website auf \"Zu Chrome hinzufügen\". Die Installation dauert etwa 30 Sekunden und erfordert keine Anmeldung für die kostenlose Stufe.",
         "Öffnen Sie Ihr Vorlesungsvideo in Chrome. Navigieren Sie zu dem Video, das Sie transkribieren möchten. Dies funktioniert mit YouTube, Zoom-Aufzeichnungen, Universitäts-LMS-Plattformen (Canvas, Moodle, Blackboard, Brightspace), Coursera, edX oder einem anderen Video, das direkt in Chrome abgespielt wird.",
-        "Klicken Sie auf das Lessonscriptor-Symbol in Ihrer Chrome-Symbolleiste. Das Erweiterungssymbol wird oben rechts in Ihrem Chrome-Fenster angezeigt. Klicken Sie darauf, um das Transkriptionspanel zu öffnen. Sie können das Panel auf einer Seite des Videos positionieren oder in einem separaten Fenster öffnen, wenn Sie einen zweiten Monitor haben.",
-        "Drücken Sie Start und schauen Sie sich die Vorlesung normal an. Sobald Sie Start drücken, beginnt Lessonscriptor mit der Transkription. Sie müssen während der Vorlesung nichts anderes tun – schauen Sie einfach, hören Sie zu und verstehen Sie. Die Erweiterung erfasst alles. Wenn Ihr Professor etwas Wichtiges sagt, können Sie auf eine Schaltfläche tippen, um diesen Moment im Transkript zu kennzeichnen.",
+        "Klicken Sie auf das LessonScriptor-Symbol in Ihrer Chrome-Symbolleiste. Das Erweiterungssymbol wird oben rechts in Ihrem Chrome-Fenster angezeigt. Klicken Sie darauf, um das Transkriptionspanel zu öffnen. Sie können das Panel auf einer Seite des Videos positionieren oder in einem separaten Fenster öffnen, wenn Sie einen zweiten Monitor haben.",
+        "Drücken Sie Start und schauen Sie sich die Vorlesung normal an. Sobald Sie Start drücken, beginnt LessonScriptor mit der Transkription. Sie müssen während der Vorlesung nichts anderes tun – schauen Sie einfach, hören Sie zu und verstehen Sie. Die Erweiterung erfasst alles. Wenn Ihr Professor etwas Wichtiges sagt, können Sie auf eine Schaltfläche tippen, um diesen Moment im Transkript zu kennzeichnen.",
         "Überprüfen und exportieren Sie nach der Vorlesung. Nach dem Video befindet sich Ihr vollständiges Transkript im Panel. Heben Sie wichtige Abschnitte hervor, fügen Sie Ihre eigenen Anmerkungen hinzu und exportieren Sie zu Text oder PDF. Verwenden Sie dann die Pomodoro-Methode, um in fokussierten 25-Minuten-Blöcken zu überprüfen – viel einfacher, wenn Sie bereits vollständige, organisierte Notizen haben, um damit zu arbeiten."
       ],
       "figure": {
         "type": "image",
         "src": "/images/lessonscriptor-setup-steps.png",
-        "alt": "Kommentierter Screenshot der Lessonscriptor Chrome-Erweiterung, die aktiviert wird, mit nummerierten Hinweisen für das Symbolleistensymbol, die Schaltfläche Start und das Transkriptionspanel",
+        "alt": "Kommentierter Screenshot der LessonScriptor Chrome-Erweiterung, die aktiviert wird, mit nummerierten Hinweisen für das Symbolleistensymbol, die Schaltfläche Start und das Transkriptionspanel",
         "width": 1200,
         "height": 500,
-        "caption": "Die Lessonscriptor-Einrichtung dauert weniger als fünf Minuten. Nach der Installation können Sie es auf beliebigen Chrome-Videos mit einem einzigen Klick aktivieren.",
+        "caption": "Die LessonScriptor-Einrichtung dauert weniger als fünf Minuten. Nach der Installation können Sie es auf beliebigen Chrome-Videos mit einem einzigen Klick aktivieren.",
         "description_for_designer": "Schritt-für-Schritt-Bildschirmfoto mit Anmerkungen zum Installationsablauf und zum Erweiterungssymbol in der Chrome-Symbolleiste, dann zum geöffneten Panel mit einer Vorlesung. Nummerierte Hinweisbeschriftungen: 1. Chrome-Symbolleistensymbol, 2. Schaltfläche Start, 3. Live-Transkriptpanel, 4. Schaltfläche Hervorheben/Markieren."
       },
       "callout": {
         "type": "warning",
         "label": "Ist das erlaubt?",
-        "body": "Ja. Live-Transkription ist eine Unterstützungstechnologie, die Untertiteln oder einem Notizenmacher des Büros für Menschen mit Behinderungen entspricht – beide werden von Universitäten ADHS-Studenten weit verbreitet bereitgestellt. Die Verwendung von Lessonscriptor, um eine Vorlesung zu erfassen, die Sie besuchen, unterscheidet sich nicht von der Verwendung eines digitalen Recorders mit Genehmigung. Überprüfen Sie immer die Aufzeichnungsrichtlinie Ihrer Universität für live persönliche Vorlesungen; für aufgezeichnete Online-Inhalte ist Transkription universell zulässig."
+        "body": "Ja. Live-Transkription ist eine Unterstützungstechnologie, die Untertiteln oder einem Notizenmacher des Büros für Menschen mit Behinderungen entspricht – beide werden von Universitäten ADHS-Studenten weit verbreitet bereitgestellt. Die Verwendung von LessonScriptor, um eine Vorlesung zu erfassen, die Sie besuchen, unterscheidet sich nicht von der Verwendung eines digitalen Recorders mit Genehmigung. Überprüfen Sie immer die Aufzeichnungsrichtlinie Ihrer Universität für live persönliche Vorlesungen; für aufgezeichnete Online-Inhalte ist Transkription universell zulässig."
       }
     },
     {
@@ -203,10 +203,10 @@
         "rows": [
           {
             "cells": [
-              "Lessonscriptor",
+              "LessonScriptor",
               "Live-Transkription beliebiger Videos in Chrome",
               "✓ Beliebiges Chrome-Video",
-              "✓ Kostenlos für immer",
+              "✓ Kostenloser Modus für immer (KI-Modus ab 0,70 $/Std.)",
               "★★★★★"
             ],
             "highlight": true,
@@ -264,7 +264,7 @@
           }
         ]
       },
-      "body_after_table": "Für ADHS-Studenten, deren Vorlesungen hauptsächlich auf YouTube oder einer Universitäts-Videoplattform stattfinden, ist Lessonscriptor das einzige Tool in dieser Liste, das direkt im Browser auf beliebigen Videos funktioniert. Für Studenten, deren Hauptherausforderung in-Person Vorlesungen oder Team-Meetings sind, deckt Otter.ai diese Lücke gut – die beiden Tools ergänzen sich. Für YouTube-Video-Vorlesungen speziell, siehe den detaillierten Leitfaden zum Transkribieren von YouTube-Videos (/transcribe-youtube-video).",
+      "body_after_table": "Für ADHS-Studenten, deren Vorlesungen hauptsächlich auf YouTube oder einer Universitäts-Videoplattform stattfinden, ist LessonScriptor das einzige Tool in dieser Liste, das direkt im Browser auf beliebigen Videos funktioniert. Für Studenten, deren Hauptherausforderung in-Person Vorlesungen oder Team-Meetings sind, deckt Otter.ai diese Lücke gut – die beiden Tools ergänzen sich. Für YouTube-Video-Vorlesungen speziell, siehe den detaillierten Leitfaden zum Transkribieren von YouTube-Videos (/transcribe-youtube-video).",
       "internal_links": [
         {
           "text": "Wie man YouTube-Videos transkribiert",
@@ -275,14 +275,14 @@
     {
       "id": "paper-vs-digital",
       "h2": "Sollte ich Papier- oder digitale Notizen machen, wenn ich ADHS habe?",
-      "body": "Digitale Notizen sind generell besser für ADHS-Studenten aus drei konkreten Gründen: Sie sind durchsuchbar, reorganisierbar ohne erneutes Schreiben und in andere Tools exportierbar. Papiernotizen müssen manuell transkribiert werden, um durchsuchbar zu sein, verschlechtern sich in der Organisation, wenn ein Notizbuch sich füllt, und können nicht mit anderen Materialien verlinkt werden.\n\nAbgesagt, das Handschreiben kurzer Zusammenfassungen nach einer Vorlesung – nicht während – aktiviert andere Gedächtnis-Kodierungspfade als Tippen. Eine häufig zitierte 2014-Studie von Mueller und Oppenheimer in Psychological Science ergab, dass handschriftliche Notizen zu besserem konzeptionellem Verständnis führten als Laptop-Notizen, besonders weil Studenten paraphrasierten anstatt zu transkribieren. Die Lösung, die beide Vorteile erfasst: Lassen Sie Lessonscriptor während der Vorlesung transkribieren, dann schreiben Sie unmittelbar danach eine 5-Satz-Zusammenfassung von Hand. Sie erhalten wörtliche Erfassung UND die Gedächtnis-Vorteile des Handschreibens, ohne den kognitiven Konflikt, beide gleichzeitig zu tun."
+      "body": "Digitale Notizen sind generell besser für ADHS-Studenten aus drei konkreten Gründen: Sie sind durchsuchbar, reorganisierbar ohne erneutes Schreiben und in andere Tools exportierbar. Papiernotizen müssen manuell transkribiert werden, um durchsuchbar zu sein, verschlechtern sich in der Organisation, wenn ein Notizbuch sich füllt, und können nicht mit anderen Materialien verlinkt werden.\n\nAbgesagt, das Handschreiben kurzer Zusammenfassungen nach einer Vorlesung – nicht während – aktiviert andere Gedächtnis-Kodierungspfade als Tippen. Eine häufig zitierte 2014-Studie von Mueller und Oppenheimer in Psychological Science ergab, dass handschriftliche Notizen zu besserem konzeptionellem Verständnis führten als Laptop-Notizen, besonders weil Studenten paraphrasierten anstatt zu transkribieren. Die Lösung, die beide Vorteile erfasst: Lassen Sie LessonScriptor während der Vorlesung transkribieren, dann schreiben Sie unmittelbar danach eine 5-Satz-Zusammenfassung von Hand. Sie erhalten wörtliche Erfassung UND die Gedächtnis-Vorteile des Handschreibens, ohne den kognitiven Konflikt, beide gleichzeitig zu tun."
     },
     {
       "id": "review",
       "h2": "Wie überprüfe und behalte ich Notizen, wenn ich ADHS habe?",
       "body": "Die Überprüfung von Notizen mit ADHS ist am effektivsten, wenn die Überprüfungssitzung zeitgebunden, aktiv (nicht passiv lesen) und zeitlich nah an der ursprünglichen Vorlesung geplant ist. Forschung zum Spacing-Effekt – über Hunderte von Studien repliziert – zeigt, dass Material 24 Stunden nach der ersten Exposition überprüft und dann erneut 7 Tage später erheblich stärkeres Langzeitgedächtnis erzeugt als konzentrierte Überprüfung am Abend vor einer Prüfung.\n\nDer praktische Workflow für ADHS-Studenten:",
       "ordered_list": [
-        "Innerhalb von 2 Stunden nach der Vorlesung – überfliegen Sie das Lessonscriptor-Transkript und heben Sie die 5–10 wichtigsten Abschnitte hervor. Fügen Sie oben eine 3-Satz-Zusammenfassung hinzu.",
+        "Innerhalb von 2 Stunden nach der Vorlesung – überfliegen Sie das LessonScriptor-Transkript und heben Sie die 5–10 wichtigsten Abschnitte hervor. Fügen Sie oben eine 3-Satz-Zusammenfassung hinzu.",
         "Am selben Abend (eine Pomodoro = 25 Minuten) – konvertieren Sie hervorgehobene Abschnitte in Anki-Karteikarten. Halten Sie jede Karte auf ein spezifisches Faktum, eine Definition oder ein Konzept beschränkt.",
         "24 Stunden später – überprüfen Sie Anki-Karten für diese Vorlesung. Anki's Algorithmus handhabt das Planen automatisch.",
         "7 Tage später – Anki bringt die Karten zurück, die Verstärkung benötigen. Keine Entscheidungsfindung erforderlich – die App sagt Ihnen, was Sie überprüfen müssen."
@@ -291,9 +291,9 @@
       "callout": {
         "type": "tip",
         "label": "Für Fernlerner",
-        "body": "Wenn Ihre Vorlesungen voraufgezeichnet sind (häufig in Online- oder Hybrid-Kursen), können Sie beliebige Abschnitte mit Lessonscriptor pausieren, zurückspulen und erneut transkribieren – ein Vorteil, den persönliche Notizen nie bieten. Verwenden Sie die Pause, um das, was Sie gerade gehört haben, zu verarbeiten, bevor Sie fortfahren. Siehe den vollständigen Leitfaden zu Lessonscriptor für ADHS-Studenten (/for-adhd-students) für plattformspezifische Tipps.",
+        "body": "Wenn Ihre Vorlesungen voraufgezeichnet sind (häufig in Online- oder Hybrid-Kursen), können Sie beliebige Abschnitte mit LessonScriptor pausieren, zurückspulen und erneut transkribieren – ein Vorteil, den persönliche Notizen nie bieten. Verwenden Sie die Pause, um das, was Sie gerade gehört haben, zu verarbeiten, bevor Sie fortfahren. Siehe den vollständigen Leitfaden zu LessonScriptor für ADHS-Studenten (/for-adhd-students) für plattformspezifische Tipps.",
         "internal_link": {
-          "text": "Lessonscriptor für ADHS-Studenten",
+          "text": "LessonScriptor für ADHS-Studenten",
           "href": "/for-adhd-students"
         }
       }
@@ -301,7 +301,7 @@
   ],
   "cta": {
     "heading": "Probieren Sie Live-Transkription bei Ihrer nächsten Vorlesung aus – kostenlos",
-    "body": "Lessonscriptor funktioniert auf YouTube, Zoom, Canvas, Coursera und beliebigen anderen Videos in Chrome. Kein Abonnement. Keine Anmeldung erforderlich, um zu beginnen.",
+    "body": "LessonScriptor funktioniert auf YouTube, Zoom, Canvas, Coursera und beliebigen anderen Videos in Chrome. Kein Abonnement. Keine Anmeldung erforderlich, um zu beginnen.",
     "button_label": "Zu Chrome hinzufügen – es ist kostenlos",
     "button_href": "https://chromewebstore.google.com/detail/lessonscriptor/apofgfejefeeepabfbaabdijnokbpcgp"
   },
@@ -310,7 +310,7 @@
     "items": [
       {
         "q": "Was ist die beste Art, Notizen mit ADHS zu machen?",
-        "a": "Die beste Art, Notizen mit ADHS zu machen, ist die Verwendung einer Live-Transkriptionssoftware, die alles, was während einer Vorlesung oder eines Videos gesagt wird, automatisch erfasst, damit Sie sich auf Hören und Verstehen konzentrieren können, anstatt zu schreiben. Lessonscriptor transkribiert beliebige Videos, die in Chrome abgespielt werden, in Echtzeit – kostenlos, ohne Abonnement. Nach der Vorlesung überprüfen und kommentieren Sie das Transkript in 25-Minuten-Pomodoro-Blöcken."
+        "a": "Die beste Art, Notizen mit ADHS zu machen, ist die Verwendung einer Live-Transkriptionssoftware, die alles, was während einer Vorlesung oder eines Videos gesagt wird, automatisch erfasst, damit Sie sich auf Hören und Verstehen konzentrieren können, anstatt zu schreiben. LessonScriptor transkribiert beliebige Videos, die in Chrome abgespielt werden, in Echtzeit – kostenlos, ohne Abonnement. Nach der Vorlesung überprüfen und kommentieren Sie das Transkript in 25-Minuten-Pomodoro-Blöcken."
       },
       {
         "q": "Warum ist Notizen machen für Menschen mit ADHS so schwierig?",
@@ -318,15 +318,15 @@
       },
       {
         "q": "Kann ich eine Chrome-Erweiterung verwenden, um Notizen mit ADHS zu machen?",
-        "a": "Ja. Lessonscriptor ist eine Chrome-Erweiterung, die beliebige Videos transkribiert – YouTube-Vorlesungen, Zoom-Aufzeichnungen, Universitäts-LMS-Inhalte – direkt im Browser. Es erfordert keine Anmeldung für die kostenlose Stufe und funktioniert ohne Datei-Uploads. Dies macht es zur friktionslosesten Transkriptionslösung für Studenten, deren Vorlesungen über mehrere Plattformen verteilt sind."
+        "a": "Ja. LessonScriptor ist eine Chrome-Erweiterung, die beliebige Videos transkribiert – YouTube-Vorlesungen, Zoom-Aufzeichnungen, Universitäts-LMS-Inhalte – direkt im Browser. Es erfordert keine Anmeldung für die kostenlose Stufe und funktioniert ohne Datei-Uploads. Dies macht es zur friktionslosesten Transkriptionslösung für Studenten, deren Vorlesungen über mehrere Plattformen verteilt sind."
       },
       {
         "q": "Ist es Betrug, Live-Transkription als ADHS-Student zu verwenden?",
-        "a": "Nein. Live-Transkription ist eine Unterstützungstechnologie, die Untertiteln oder einem Notizenmacher des Büros für Menschen mit Behinderungen entspricht – beide werden von Universitäten als standardmäßige Anpassungen für ADHS-Studenten weit verbreitet bereitgestellt. Die Verwendung von Lessonscriptor ist nicht anders als die Verwendung eines genehmigten Notizenschreibers, außer dass Sie sie selbst kontrollieren, ohne durch den Anpassungsanfrageprozess zu gehen."
+        "a": "Nein. Live-Transkription ist eine Unterstützungstechnologie, die Untertiteln oder einem Notizenmacher des Büros für Menschen mit Behinderungen entspricht – beide werden von Universitäten als standardmäßige Anpassungen für ADHS-Studenten weit verbreitet bereitgestellt. Die Verwendung von LessonScriptor ist nicht anders als die Verwendung eines genehmigten Notizenschreibers, außer dass Sie sie selbst kontrollieren, ohne durch den Anpassungsanfrageprozess zu gehen."
       },
       {
         "q": "Sollte ich Notizen mit der Hand oder digital machen, wenn ich ADHS habe?",
-        "a": "Digitale Notizen sind generell besser für ADHS-Studenten, weil sie durchsuchbar, reorganisierbar und mit anderen Materialien verlinkt sind. Jedoch das Handschreiben einer kurzen Zusammenfassung nach einer Vorlesung (nicht während) fügt Gedächtnis-Kodierungsvorteile hinzu. Der optimale Ansatz: Lassen Sie Lessonscriptor die vollständige Vorlesung digital transkribieren, schreiben Sie dann unmittelbar danach eine kurze handschriftliche Zusammenfassung."
+        "a": "Digitale Notizen sind generell besser für ADHS-Studenten, weil sie durchsuchbar, reorganisierbar und mit anderen Materialien verlinkt sind. Jedoch das Handschreiben einer kurzen Zusammenfassung nach einer Vorlesung (nicht während) fügt Gedächtnis-Kodierungsvorteile hinzu. Der optimale Ansatz: Lassen Sie LessonScriptor die vollständige Vorlesung digital transkribieren, schreiben Sie dann unmittelbar danach eine kurze handschriftliche Zusammenfassung."
       },
       {
         "q": "Was ist die Pomodoro-Technik und hilft sie ADHS-Notizüberprüfung?",
@@ -336,10 +336,10 @@
   },
   "summary": {
     "heading": "Zusammenfassung: Das ADHS-Notizen-System, das funktioniert",
-    "body": "Notizen machen mit ADHS scheitert, wenn es gleichzeitiges Hören, Verarbeiten und Schreiben erfordert – eine kognitive Aufgabe, die das Arbeitsgedächtnis von Natur aus überfordert. Die strukturelle Lösung besteht darin, Erfassung von Überprüfung zu trennen. Verwenden Sie Live-Transkription (Lessonscriptor) während der Vorlesung, um alles automatisch zu erfassen. Verwenden Sie die Pomodoro-Technik, um das Transkript in fokussierten 25-Minuten-Blöcken zu überprüfen. Konvertieren Sie Schlüsselpunkte in Anki-Flashkarten für verteilte Wiederholung.\n\nDieses System ist kein Workaround – es ist ein besserer Workflow als traditionelle Notizen für fast jeden Lerner. Für ADHS-Studenten ist es transformativ: Es entfernt den Engpass, schließt die Lücken, die Aufmerksamkeitsverluste schaffen, und erzeugt vollständige, durchsuchbare Notizen aus jeder Vorlesung ohne einen einzigen Schreib-Moment während des Videos.\n\nBeginn mit der kostenlosen Stufe von Lessonscriptor (/for-adhd-students). Fügen Sie Anki die gleiche Woche hinzu. Sie werden den Unterschied nach einer oder zwei Vorlesungen bemerken.",
+    "body": "Notizen machen mit ADHS scheitert, wenn es gleichzeitiges Hören, Verarbeiten und Schreiben erfordert – eine kognitive Aufgabe, die das Arbeitsgedächtnis von Natur aus überfordert. Die strukturelle Lösung besteht darin, Erfassung von Überprüfung zu trennen. Verwenden Sie Live-Transkription (LessonScriptor) während der Vorlesung, um alles automatisch zu erfassen. Verwenden Sie die Pomodoro-Technik, um das Transkript in fokussierten 25-Minuten-Blöcken zu überprüfen. Konvertieren Sie Schlüsselpunkte in Anki-Flashkarten für verteilte Wiederholung.\n\nDieses System ist kein Workaround – es ist ein besserer Workflow als traditionelle Notizen für fast jeden Lerner. Für ADHS-Studenten ist es transformativ: Es entfernt den Engpass, schließt die Lücken, die Aufmerksamkeitsverluste schaffen, und erzeugt vollständige, durchsuchbare Notizen aus jeder Vorlesung ohne einen einzigen Schreib-Moment während des Videos.\n\nBeginn mit der kostenlosen Stufe von LessonScriptor (/for-adhd-students). Fügen Sie Anki die gleiche Woche hinzu. Sie werden den Unterschied nach einer oder zwei Vorlesungen bemerken.",
     "internal_links": [
       {
-        "text": "Lessonscriptor",
+        "text": "LessonScriptor",
         "href": "/for-adhd-students"
       }
     ]
@@ -368,7 +368,7 @@
       ],
       "publisher": {
         "type": "Organization",
-        "name": "Lessonscriptor",
+        "name": "LessonScriptor",
         "logo": "/logo.png"
       },
       "keywords": [
@@ -381,14 +381,14 @@
     },
     {
       "type": "HowTo",
-      "name": "Wie man Lessonscriptor für ADHS Vorlesungs-Notizen einrichtet",
-      "description": "Ein Schritt-für-Schritt-Leitfaden zur Verwendung der Lessonscriptor Chrome-Erweiterung, um Vorlesungen für ADHS-Studenten automatisch zu transkribieren.",
+      "name": "Wie man LessonScriptor für ADHS Vorlesungs-Notizen einrichtet",
+      "description": "Ein Schritt-für-Schritt-Leitfaden zur Verwendung der LessonScriptor Chrome-Erweiterung, um Vorlesungen für ADHS-Studenten automatisch zu transkribieren.",
       "totalTime": "PT5M",
       "steps": [
         {
           "position": 1,
-          "name": "Lessonscriptor installieren",
-          "text": "Gehen Sie zum Chrome Web Store und suchen Sie nach Lessonscriptor, oder besuchen Sie die Lessonscriptor-Website. Klicken Sie auf \"Zu Chrome hinzufügen\" und bestätigen Sie die Installation."
+          "name": "LessonScriptor installieren",
+          "text": "Gehen Sie zum Chrome Web Store und suchen Sie nach LessonScriptor, oder besuchen Sie die LessonScriptor-Website. Klicken Sie auf \"Zu Chrome hinzufügen\" und bestätigen Sie die Installation."
         },
         {
           "position": 2,
@@ -398,12 +398,12 @@
         {
           "position": 3,
           "name": "Aktivieren Sie die Erweiterung",
-          "text": "Klicken Sie auf das Lessonscriptor-Symbol in Ihrer Chrome-Symbolleiste. Ein Transkriptionspanel wird neben dem Video geöffnet."
+          "text": "Klicken Sie auf das LessonScriptor-Symbol in Ihrer Chrome-Symbolleiste. Ein Transkriptionspanel wird neben dem Video geöffnet."
         },
         {
           "position": 4,
           "name": "Starten Sie die Transkription",
-          "text": "Drücken Sie die Schaltfläche \"Start\" im Lessonscriptor-Panel. Die Erweiterung beginnt, Audio vom Video in Echtzeit zu erfassen und zu transkribieren."
+          "text": "Drücken Sie die Schaltfläche \"Start\" im LessonScriptor-Panel. Die Erweiterung beginnt, Audio vom Video in Echtzeit zu erfassen und zu transkribieren."
         },
         {
           "position": 5,

@@ -34,7 +34,7 @@
     "headline": "5 Tools, die neurodiverse Lernherausforderungen bewältigen",
     "tools": [
       {
-        "name": "Lessonscriptor",
+        "name": "LessonScriptor",
         "for": "ADHS, Legasthenie, Autismus-Spektrum",
         "why": "Live-Transkription von Videos entfernt die kognitive Belastung des Notizenmachens und erstellt durchsuchbare Notizen"
       },
@@ -99,7 +99,7 @@
       "h2": "Was sind die besten Lerntools für neurodiverse Studierende?",
       "paragraphs": [
         "Es gibt kein einzelnes \"bestes\" Tool für neurodiverse Studierende, weil neurodiverse Gehirne vielfältig sind. Jedoch deuten Forschung und echte Rückmeldungen konsistent auf fünf Werkzeugkategorien hin, die Kern-Lernprobleme lösen:",
-        "**1. Live-Transkription (Vorlesungsaufzeichnung).** Entfernt die kognitive Belastung des gleichzeitigen Zuhörens und Schreibens. Lessonscriptor, Otter.ai und ähnliche Tools erstellen sofortige, durchsuchbare Notizen, ohne echte Anstrengung zu erfordern. Für ADHS befreit dies das Arbeitsgedächtnis zum eigentlichen Zuhören. Für Legasthenie ist ein Text-Transkript leichter zu kommentieren als handgeschriebene Notizen. Für Autismus-Spektrum entfernt strukturierter schriftlicher Output die sensorische Anforderung des Schreibens oder Tippens in Echtzeit.",
+        "**1. Live-Transkription (Vorlesungsaufzeichnung).** Entfernt die kognitive Belastung des gleichzeitigen Zuhörens und Schreibens. LessonScriptor, Otter.ai und ähnliche Tools erstellen sofortige, durchsuchbare Notizen, ohne echte Anstrengung zu erfordern. Für ADHS befreit dies das Arbeitsgedächtnis zum eigentlichen Zuhören. Für Legasthenie ist ein Text-Transkript leichter zu kommentieren als handgeschriebene Notizen. Für Autismus-Spektrum entfernt strukturierter schriftlicher Output die sensorische Anforderung des Schreibens oder Tippens in Echtzeit.",
         "**2. Text-zu-Sprache (Lesestützung).** Speechify, Immersive Reader (eingebaut in Edge und OneNote) und ähnliche Tools fügen geschriebenen Inhalten Audio hinzu. Für Legasthenie erzeugt gleichzeitiger Text + Audio Dual-Enkodierung, was das Lesen beschleunigt und das Verständnis verbessert. Für ADHS hält Audio die Aufmerksamkeit bei dichtem Lesen. Für Autismus kann der Listening-Modus visuelle Verarbeitungsmüdigkeit reduzieren.",
         "**3. Verteilte Wiederholung (Gedächtnissysteme).** Anki, Quizlet und ähnliche Tools nutzen Kognitionswissenschaft, um die Vergessenskurve zu bekämpfen. Aktiver Abruf (Selbsttests) schafft langfristiges Gedächtnis viel effektiver als passives erneutes Lesen. Für alle drei neurodiverse Profile reduziert verteilte Wiederholung die Gedächtnisbelastung – Sie versuchen nicht zu pauken; das Tool verteilt es für Sie.",
         "**4. Aufgabenzerlegung (Exekutivfunktion).** Goblin Tools und ähnliche Aufgabenzerlegungs-Apps zerlegen große Aufgaben in dopamin-freundliche Mikroschritte. Für ADHS macht dies das Starten leichter und entfernt exekutive Lähmung. Für Autismus reduziert Aufgabenklarheit und Struktur Angst. Für Legasthenie erleichtert das Zerlegen von Schreibaufgaben in kleinere Teile die kognitive Belastung.",
@@ -110,15 +110,15 @@
       "h2": "Beste neurodiverse Tools zum Erfassen von Vorlesungsinhalten",
       "paragraphs": [
         "Das Erfassen von Vorlesungsinhalten ist möglicherweise das höchst-hebelnde Lernproblem. Sie versuchen, gleichzeitig zuzuhören, zu verstehen und zu schreiben – drei Aufgaben, die um begrenztes Arbeitsgedächtnis konkurrieren.",
-        "**Lessonscriptor ist das Top-Tool dafür**, weil es jedes Video, jede Plattform, in Echtzeit in Ihrem Browser transkribiert. Sie starten ein Vorlesungsvideo, eine Prüfungswiederholung, ein Online-Modul oder ein aufgezeichnetes Webinar, und Lessonscriptor generiert ein Live-Transkript. Keine Einrichtung, keine API-Schlüssel, keine Vor-Aufzeichnung-Vereinbarungen – funktioniert auf YouTube, aufgezeichnetem Zoom, Kurs-Video-Plattformen, überall wo ein Video in Chrome abgespielt wird. Für eine vollständige Anleitung siehe <a href=\"/blog/how-to-transcribe-lecture-videos\">wie man Vorlesungsvideos automatisch transkribiert</a>.",
+        "**LessonScriptor ist das Top-Tool dafür**, weil es jedes Video, jede Plattform, in Echtzeit in Ihrem Browser transkribiert. Sie starten ein Vorlesungsvideo, eine Prüfungswiederholung, ein Online-Modul oder ein aufgezeichnetes Webinar, und LessonScriptor generiert ein Live-Transkript. Keine Einrichtung, keine API-Schlüssel, keine Vor-Aufzeichnung-Vereinbarungen – funktioniert auf YouTube, aufgezeichnetem Zoom, Kurs-Video-Plattformen, überall wo ein Video in Chrome abgespielt wird. Für eine vollständige Anleitung siehe <a href=\"/blog/how-to-transcribe-lecture-videos\">wie man Vorlesungsvideos automatisch transkribiert</a>.",
         "Warum dies für neurodiverse Studierende wichtig ist:",
         "- **Für ADHS:** Sie können zuhören, ohne zu schreiben. Ihr Arbeitsgedächtnis bleibt frei zum Verstehen, nicht zur Transkription. Das durchsuchbare Transkript bedeutet, dass Sie später Schlüsselbegriffe finden können, ohne die ganze Vorlesung erneut anzuschauen.",
         "- **Für Legasthenie:** Das Text-Transkript ist leichter erneut zu lesen und zu kommentieren als zu versuchen, Ihre eigene Handschrift oder schnelle Tipparbeit während einer Vorlesung zu entziffern.",
         "- **Für Autismus-Spektrum:** Live-Transkription erstellt strukturierten, schriftlichen Output ohne die sensorische Anforderung gleichzeitigen Notizenmachens. Sie können die Aufzeichnung erneut besuchen und in Ihrem eigenen Tempo lesen.",
-        "Lessonscriptor bietet auch eine kostenlose Stufe an, was die Reibung der Kosten entfernt – viele neurodiverse Studierende verwalten bereits Anpassungspapiere und Anfragen zur Behindertenunterstützung. Kostenlos und Browser-nativ bedeutet, dass Sie es sofort nutzen können, ohne IT-Genehmigung oder Finanzierungsantrag.",
-        "**Otter.ai** ist eine starke Alternative, wenn Sie Cloud-basierte Aufzeichnung und gemeinsame Nutzung mit Klassenkameraden oder Tutoren bevorzugen. Otter.ai transkribiert Audiodateien und Aufzeichnungen automatisch, erfordert aber ein Abonnement (10–20 $/Monat) für angemessene Nutzungsgrenzen. Es ist weniger Echtzeit als Lessonscriptor, aber besser für die Zusammenarbeit beim Notizenmachen.",
+        "LessonScriptor bietet auch eine kostenlose Stufe an, was die Reibung der Kosten entfernt – viele neurodiverse Studierende verwalten bereits Anpassungspapiere und Anfragen zur Behindertenunterstützung. Kostenlos und Browser-nativ bedeutet, dass Sie es sofort nutzen können, ohne IT-Genehmigung oder Finanzierungsantrag.",
+        "**Otter.ai** ist eine starke Alternative, wenn Sie Cloud-basierte Aufzeichnung und gemeinsame Nutzung mit Klassenkameraden oder Tutoren bevorzugen. Otter.ai transkribiert Audiodateien und Aufzeichnungen automatisch, erfordert aber ein Abonnement (10–20 $/Monat) für angemessene Nutzungsgrenzen. Es ist weniger Echtzeit als LessonScriptor, aber besser für die Zusammenarbeit beim Notizenmachen.",
         "**Glean** (von Google Meet) transkribiert Google-Meet-Anrufe in Echtzeit, wenn Ihre Institution dies unterstützt. Kostenlos, wenn Ihre Universität Google Workspace nutzt, funktioniert aber nur für synchrone Meetings, nicht für aufgezeichnete Vorlesungen.",
-        "**Fazit:** Lessonscriptor > Otter.ai > Glean für unabhängiges Lernen und Vorlesungsaufzeichnung. Lessonscriptors Browser-natives, kostenloses, jedes-Video-Ansatz gewinnt für neurodiverse Studierende, die Kosten, Barrierefreiheitsanfragen und Plattform-Flexibilität jonglieren."
+        "**Fazit:** LessonScriptor > Otter.ai > Glean für unabhängiges Lernen und Vorlesungsaufzeichnung. LessonScriptors Browser-natives, kostenloses, jedes-Video-Ansatz gewinnt für neurodiverse Studierende, die Kosten, Barrierefreiheitsanfragen und Plattform-Flexibilität jonglieren."
       ]
     },
     {
@@ -134,7 +134,7 @@
         "Forschung zeigt, dass gleichzeitiges Audio + Text-Lesen:\n- Verständnis um ~15% für Legasthenie-Leser verbessert\n- Lesemüdigkeit reduziert (wichtig für Legasthenie und ADHS)\n- Lesen um ~2–3x beschleunigt, wenn Sie aktiv folgen",
         "**Microsoft Immersive Reader** (eingebaut in Edge, OneNote, Office 365) ist eine kostenlose Alternative. Es ist nicht so poliert wie Speechify, aber es ist kostenlos und funktioniert für institutionelle Inhalte, wenn Ihre Universität Microsoft-Tools nutzt.",
         "**Fazit:** Speechify für unabhängiges Lernen. Immersive Reader als kostenlose Sicherung, wenn Speechify nicht verfügbar ist. Jedes ist transformativ für Legasthenie und ADHS-Lesen.",
-        "Pro-Tipp für Dozenten/Barrierefreiheitsbüros: Wenn Lessonscriptor eine Vorlesung transkribiert und Speechify das Transkript laut vorliest, bekommen neurodiverse Studierende einen Dual-Modality-Datensatz (geschrieben + Audio), der zwei große Reibungspunkte entfernt. Dies ist oft zugänglicher als traditionelle \"von Behindertenservices bereitgestellte Vorlesungsnotizen\"."
+        "Pro-Tipp für Dozenten/Barrierefreiheitsbüros: Wenn LessonScriptor eine Vorlesung transkribiert und Speechify das Transkript laut vorliest, bekommen neurodiverse Studierende einen Dual-Modality-Datensatz (geschrieben + Audio), der zwei große Reibungspunkte entfernt. Dies ist oft zugänglicher als traditionelle \"von Behindertenservices bereitgestellte Vorlesungsnotizen\"."
       ]
     },
     {
@@ -163,7 +163,7 @@
         "- **ADHS-kompatibel.** 10-Minuten-Anki-Sitzungen (statt 2-Stunden-Erneut-Lese-Marathons) passen zu ADHS-Aufmerksamkeitsspannen. Gamifikation (der \"Streak\" korrekter Antworten) bietet Dopamin-Feedback.",
         "Forschung: Studierende mit verteilter Wiederholung behalten ~37% mehr Informationen als passive Erneut-Leser über 3 Monate.",
         "**Quizlet** ist Ankis sozialere, weniger mächtige Cousine. Es ist einfacher zu verwenden, funktioniert gut in Gruppen, automatisiert aber nicht die verteilte Wiederholung wie Anki. Nutzen Sie Quizlet, wenn Sie lieber mit Klassenkameraden lernen; nutzen Sie Anki, wenn Retention Ihre Priorität ist.",
-        "**Wie man Anki als neurodiverser Studierender nutzt:**\n1. Nach jeder Vorlesung (mit Lessonscriptor erfasst) extrahieren Sie Schlüsselkonzepte in Anki-Karten\n2. Studieren Sie täglich 10–15 Minuten, nicht 2 Stunden die Nacht vor Prüfungen\n3. Anki wird automatisch die Informationen an die Oberfläche bringen, bei denen Sie am schwächsten sind\n4. Prüfungsvorbereitung wird zur Wiederholung, nicht zum Panik-Wiederlehren",
+        "**Wie man Anki als neurodiverser Studierender nutzt:**\n1. Nach jeder Vorlesung (mit LessonScriptor erfasst) extrahieren Sie Schlüsselkonzepte in Anki-Karten\n2. Studieren Sie täglich 10–15 Minuten, nicht 2 Stunden die Nacht vor Prüfungen\n3. Anki wird automatisch die Informationen an die Oberfläche bringen, bei denen Sie am schwächsten sind\n4. Prüfungsvorbereitung wird zur Wiederholung, nicht zum Panik-Wiederlehren",
         "Anki ist kostenlos und Open-Source. Es gibt eine kleine Gemeinschaft neurodiverser Studierender, die es verfechten.",
         "**Fazit:** Anki für ernsthafte Prüfungsvorbereitung und langfristige Retention. Quizlet für beiläufiges Gruppenlehren. Wenn Sie verteilte Wiederholung früh lernen (erstes Jahr), verstärkt sich dies massiv bis zum Abschluss – Sie werden eine persönliche Wissensbasis aufgebaut haben statt jedes Semester zu pauken."
       ]
@@ -178,13 +178,13 @@
         "- **Vorlesungsaufzeichnungen.** Viele Institutionen verlangen von Dozenten, Vorlesungen für Barrierefreiheit aufzuzeichnen, obwohl die Durchsetzung inkonsistent ist.",
         "- **Untertiteldateien.** Für einige Videoinhalte bereitgestellt, aber oft unvollständig oder automatisch generiert (fehleranfällig).",
         "Die Lücke: Diese Services sind statisch und reaktiv. Sie müssen Anpassungen beantragen, sich Genehmigung holen, jeden Dozenten benachrichtigen und hoffen, dass sie zustimmen. Dieses Papierwerk ist selbst eine kognitive Belastung.",
-        "**Wo Self-Service-Tools wie Lessonscriptor rein kommen:** Sie müssen kein Anpassungsformular ausfüllen, um eine Vorlesung zu transkribieren. Sie benötigen keine Genehmigung der Behindertenservices, um Speechify auf einem PDF zu verwenden. Sie benötigen keine IT-Genehmigung, um Anki einzurichten. Sie besitzen Ihren Lernaufbau sofort.",
+        "**Wo Self-Service-Tools wie LessonScriptor rein kommen:** Sie müssen kein Anpassungsformular ausfüllen, um eine Vorlesung zu transkribieren. Sie benötigen keine Genehmigung der Behindertenservices, um Speechify auf einem PDF zu verwenden. Sie benötigen keine IT-Genehmigung, um Anki einzurichten. Sie besitzen Ihren Lernaufbau sofort.",
         "Für neurodiverse Studierende ist dies wichtig, weil:",
         "- **Reduktion von Scham und Stigma.** Sie verwenden das gleiche Tool wie jeder andere, nicht eine formelle Anpassung.",
         "- **Geschwindigkeit.** Sofortiger Zugriff vs. Wochen auf Anpassungsgenehmigung warten.",
         "- **Konsistenz.** Behindertenservices variieren je nach Institution und Dozent. Eine Browser-Erweiterung funktioniert überall gleich.",
         "- **Proaktivität.** Sie wählen Tools, die Ihrem Lernstil entsprechen, anstatt zu warten, was Ihre Institution bietet.",
-        "**Was Universitäten tun sollten:** Bieten Sie Zugriff auf Tools wie Lessonscriptor, Speechify und Anki als Teil der digitalen Barrierefreiheit. Einige progressive Institutionen beginnen dies zu tun. Wenn Ihre Universität dies nicht hat, machen Sie den Fall für Ihr Behindertenservices-Büro: \"Diese Tools sind zugänglicher und schneller als traditionelle Anpassungen.\""
+        "**Was Universitäten tun sollten:** Bieten Sie Zugriff auf Tools wie LessonScriptor, Speechify und Anki als Teil der digitalen Barrierefreiheit. Einige progressive Institutionen beginnen dies zu tun. Wenn Ihre Universität dies nicht hat, machen Sie den Fall für Ihr Behindertenservices-Büro: \"Diese Tools sind zugänglicher und schneller als traditionelle Anpassungen.\""
       ]
     },
     {
@@ -205,7 +205,7 @@
         "rows": [
           {
             "cells": [
-              "Lessonscriptor",
+              "LessonScriptor",
               "✓✓✓ (Entfernt Notizmachen-Belastung)",
               "✓✓✓ (Erstellt durchsuchbares Transkript)",
               "✓✓✓ (Strukturierter schriftlicher Output)",
@@ -298,12 +298,12 @@
       "h2": "Erste Schritte: Ein neurodiverses Lernsetup",
       "paragraphs": [
         "Sie benötigen nicht alle fünf Tools sofort. Beginnen Sie mit dem, das Ihren größten Reibungspunkt adressiert.",
-        "**Wenn Vorlesungsaufzeichnung schwierig ist:** Lessonscriptor (kostenlos, sofort).",
+        "**Wenn Vorlesungsaufzeichnung schwierig ist:** LessonScriptor (kostenlos, sofort).",
         "**Wenn Lesen Sie müde macht:** Speechify (kostenlose Stufe deckt die meisten Dokumente ab).",
         "**Wenn Sie Hyperfokus haben und die Zeit verlieren:** Tiimo (visueller Kalender) oder Goblin Tools (Mikroschritte zum Starten).",
         "**Wenn Sie pauken und alles vergessen:** Anki (kostenlos, hohe ROI für Prüfungsvorbereitung).",
         "**Wenn Sie von Fristen überwältigt sind:** Goblin Tools (zerlegt Aufgaben in handhabbare Schritte).",
-        "Neurodiverse Studierende arbeiten oft am besten mit gestaffelten Tools: verwenden Sie Lessonscriptor zur Erfassung von Vorlesungen → Speechify zum Überprüfen von Transkripten → Anki zum Memorieren von Schlüsselkonzepten → Tiimo zum Zeitplanung von Wiederholungssitzungen → Goblin Tools, wenn Sie bei einer langen Aufgabe steckenbleiben.",
+        "Neurodiverse Studierende arbeiten oft am besten mit gestaffelten Tools: verwenden Sie LessonScriptor zur Erfassung von Vorlesungen → Speechify zum Überprüfen von Transkripten → Anki zum Memorieren von Schlüsselkonzepten → Tiimo zum Zeitplanung von Wiederholungssitzungen → Goblin Tools, wenn Sie bei einer langen Aufgabe steckenbleiben.",
         "Das Meta-Prinzip: Tools sollten Reibung reduzieren, nicht hinzufügen. Wenn ein Tool konstante Einrichtung erfordert oder sich nicht natürlich anfühlt, tauschen Sie es aus. Ihre Gehirn-Vorlieben sind wichtig."
       ]
     },
@@ -311,15 +311,15 @@
       "h2": "Warum dies für Universitäten und Support-Mitarbeiter wichtig ist",
       "paragraphs": [
         "Wenn Sie ein Behindertenservices-Bibliothekar, Barrierefreiheits-Koordinator oder Dozent sind, der dies liest: Neurodiverse Studierende, die Zugang zu den richtigen Tools haben, benötigen oft keine formellen Anpassungen. Sie benötigen nur die Freiheit, sie zu verwenden.",
-        "Erwägen Sie, diese Tools Ihren neurodiverse Studierenden zu empfehlen, oder besser noch, institutionellen Zugriff bereitzustellen. Wenn Lessonscriptor Vorlesungen automatisch transkribiert, reduzieren Sie die Warteliste für Notizenmacher. Wenn Studierende Anki verwenden, werden Prüfungsanpassungen weniger kritisch, weil sie das Material tatsächlich gelernt haben.",
+        "Erwägen Sie, diese Tools Ihren neurodiverse Studierenden zu empfehlen, oder besser noch, institutionellen Zugriff bereitzustellen. Wenn LessonScriptor Vorlesungen automatisch transkribiert, reduzieren Sie die Warteliste für Notizenmacher. Wenn Studierende Anki verwenden, werden Prüfungsanpassungen weniger kritisch, weil sie das Material tatsächlich gelernt haben.",
         "Neurodiversität wird zunehmend als Vermögenswert, nicht als Mangel anerkannt. Die Barriere ist nicht das neurodiverse Gehirn – es sind Lernsysteme, die für neurotypische Gehirne entwickelt wurden. Diese Tools schließen diese Lücke."
       ]
     }
   ],
   "cta": {
-    "headline": "Beginnen Sie mit Lessonscriptor kostenlos, Vorlesungen zu erfassen",
-    "body": "Machen Sie nicht wieder handgeschriebene Notizen während Vorlesungen. Lessonscriptor transkribiert jedes Video in Ihrem Browser in Echtzeit. Kostenlos für immer für grundlegende Transkription.",
-    "button_text": "Holen Sie sich Lessonscriptor kostenlos",
+    "headline": "Beginnen Sie mit LessonScriptor kostenlos, Vorlesungen zu erfassen",
+    "body": "Machen Sie nicht wieder handgeschriebene Notizen während Vorlesungen. LessonScriptor transkribiert jedes Video in Ihrem Browser in Echtzeit. Kostenloser Modus für immer; KI-Modus kostenpflichtig ab 0,70 $ pro Stunde.",
+    "button_text": "Holen Sie sich LessonScriptor kostenlos",
     "button_url": "https://chromewebstore.google.com/detail/lessonscriptor/apofgfejefeeepabfbaabdijnokbpcgp",
     "secondary_cta": {
       "text": "Erfahren Sie, wie Sie einen vollständigen neurodiverse Lernstack einrichten",
@@ -335,7 +335,7 @@
       },
       {
         "q": "Sind diese Tools teuer?",
-        "a": "Größtenteils kostenlos oder billig. Lessonscriptor, Anki und Goblin Tools sind kostenlos. Speechify und Tiimo haben kostenlose Stufen und kosten 10–12 $/Monat wenn Sie upgraden. Otter.ai kostet 10–20 $/Monat. Vergleichen Sie das mit der Bezahlung eines Tutors oder dem Durchfallen eines Kurses."
+        "a": "Größtenteils kostenlos oder billig. LessonScriptor, Anki und Goblin Tools sind kostenlos. Speechify und Tiimo haben kostenlose Stufen und kosten 10–12 $/Monat wenn Sie upgraden. Otter.ai kostet 10–20 $/Monat. Vergleichen Sie das mit der Bezahlung eines Tutors oder dem Durchfallen eines Kurses."
       },
       {
         "q": "Werden meine Dozenten denken, ich betrüge, wenn ich Vorlesungen transkribiere?",
@@ -343,7 +343,7 @@
       },
       {
         "q": "Kann ich diese Tools bei Prüfungen verwenden?",
-        "a": "Das hängt von der Prüfungsrichtlinie Ihrer Institution ab. Anki-Studienkarten können bei der Revision verwendet werden, aber nicht während der Prüfung selbst (es sei denn, Ihre Anpassung erlaubt es explizit). Lessonscriptor und andere Tools sind zum Lernen, nicht zum Prüfungstag. Überprüfen Sie immer mit Ihren Behindertenservices oder Prüfungsinvilatoren."
+        "a": "Das hängt von der Prüfungsrichtlinie Ihrer Institution ab. Anki-Studienkarten können bei der Revision verwendet werden, aber nicht während der Prüfung selbst (es sei denn, Ihre Anpassung erlaubt es explizit). LessonScriptor und andere Tools sind zum Lernen, nicht zum Prüfungstag. Überprüfen Sie immer mit Ihren Behindertenservices oder Prüfungsinvilatoren."
       },
       {
         "q": "Ich bin neurodivers, bin aber nicht formal diagnostiziert. Kann ich diese Tools immer noch nutzen?",
@@ -359,11 +359,11 @@
     "headline": "Wichtigste Erkenntnisse zu neurodiverse Lerntools",
     "bullet_points": [
       "Neurodiverse Studierende (ADHS, Legasthenie, Autismus-Spektrum) haben unterschiedliche aber überlappende Lernherausforderungen: Arbeitsgedächtnis, Lesgeschwindigkeit, Exekutivfunktion und sensorische Überlastung.",
-      "Fünf Tool-Kategorien adressieren diese Herausforderungen: Live-Transkription (Lessonscriptor), Text-zu-Sprache (Speechify), verteilte Wiederholung (Anki), Aufgabenzerlegung (Goblin Tools) und visuelle Zeitplanung (Tiimo).",
-      "Lessonscriptor ist das höchst-hebelnde Tool für die meisten neurodiverse Studierenden, weil es die kognitive Belastung des gleichzeitigen Zuhörens und Schreibens während Vorlesungen entfernt.",
+      "Fünf Tool-Kategorien adressieren diese Herausforderungen: Live-Transkription (LessonScriptor), Text-zu-Sprache (Speechify), verteilte Wiederholung (Anki), Aufgabenzerlegung (Goblin Tools) und visuelle Zeitplanung (Tiimo).",
+      "LessonScriptor ist das höchst-hebelnde Tool für die meisten neurodiverse Studierenden, weil es die kognitive Belastung des gleichzeitigen Zuhörens und Schreibens während Vorlesungen entfernt.",
       "Sie benötigen keine formalen Anpassungen oder Genehmigung der Behindertenservices, um Self-Service-Lerntools zu verwenden. Sie sind kostenlos, privat und universell anwendbar.",
       "Verteilte Wiederholung (Anki) wird durch Kognitionswissenschaft gestützt und liefert 37% bessere Merkfähigkeit als passives erneutes Lesen. Es lohnt sich, früh in Ihrer akademischen Laufbahn zu lernen.",
-      "Kombinieren Sie Tools in Schichten: Lessonscriptor erfasst Vorlesungen → Speechify liest Transkripte → Anki memoriert Konzepte → Tiimo hält Sie auf der Spur.",
+      "Kombinieren Sie Tools in Schichten: LessonScriptor erfasst Vorlesungen → Speechify liest Transkripte → Anki memoriert Konzepte → Tiimo hält Sie auf der Spur.",
       "Universitäten erkennen zunehmend an, dass Zugang zu den richtigen Tools effektiver ist als traditionelle Anpassungen allein."
     ]
   },
@@ -394,7 +394,7 @@
         ],
         "publisher": {
           "@type": "Organization",
-          "name": "Lessonscriptor",
+          "name": "LessonScriptor",
           "logo": {
             "@type": "ImageObject",
             "url": "https://lessonscriptor.com/logo.png"
@@ -421,7 +421,7 @@
             "name": "Sind diese Tools teuer?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Größtenteils kostenlos oder billig. Lessonscriptor, Anki und Goblin Tools sind kostenlos. Speechify und Tiimo kosten 10–12 $/Monat wenn Sie upgraden."
+              "text": "Größtenteils kostenlos oder billig. LessonScriptor, Anki und Goblin Tools sind kostenlos. Speechify und Tiimo kosten 10–12 $/Monat wenn Sie upgraden."
             }
           },
           {
@@ -452,8 +452,8 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Lessonscriptor",
-            "description": "Live-AI-Transkription für jedes Video in Chrome. Kostenlos für immer. Entfernt kognitive Belastung des Notizenmachens für ADHS, erstellt durchsuchbare Transkripte für Legasthenie, strukturiert Output für Autismus-Spektrum."
+            "name": "LessonScriptor",
+            "description": "Live-AI-Transkription für jedes Video in Chrome. Kostenloser Modus für immer. Entfernt kognitive Belastung des Notizenmachens für ADHS, erstellt durchsuchbare Transkripte für Legasthenie, strukturiert Output für Autismus-Spektrum."
           },
           {
             "@type": "ListItem",
@@ -567,7 +567,7 @@
     }
   ],
   "internal_links_map": {
-    "/de/for-adhd-students": "Lessonscriptor für ADHS-Studierende (Pillar Page)",
+    "/de/for-adhd-students": "LessonScriptor für ADHS-Studierende (Pillar Page)",
     "/de/blog/how-to-take-notes-with-adhd": "Notizmachen-Strategien für ADHS",
     "/de/blog/best-apps-adhd-students-2026": "App-Empfehlungen für ADHS-Lernende",
     "/de/blog/best-chrome-extensions-adhd-students": "Chrome-Erweiterungs-Übersicht für ADHS",

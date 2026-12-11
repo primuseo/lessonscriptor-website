@@ -27,7 +27,7 @@
     "title": "5 Quick Wins to Stay Focused in Online Lectures with ADHD",
     "items": [
       "Online lectures are uniquely hard for ADHD because they remove the external structure of a classroom while adding screen management as a fourth cognitive task.",
-      "Use Lessonscriptor to eliminate writing during lectures—turn cognitive load from 4 tasks down to 3.",
+      "Use LessonScriptor to eliminate writing during lectures—turn cognitive load from 4 tasks down to 3.",
       "Block distracting websites with BlockSite, use background music via Brain.fm, and set up a dedicated study space.",
       "Organize your physical setup: two monitors (lecture + transcript), headphones on, phone face-down, notifications off.",
       "Review your transcript within 24 hours using the Pomodoro method—spaced repetition works better than immediate note-writing for ADHD retention."
@@ -61,7 +61,7 @@
       },
       "links": [
         {
-          "text": "Lessonscriptor: Real-time video transcription",
+          "text": "LessonScriptor: Real-time video transcription",
           "url": "/"
         }
       ]
@@ -72,8 +72,8 @@
       "steps": [
         {
           "step": 1,
-          "strategy": "Remove writing with Lessonscriptor live transcription",
-          "detail": "Start Lessonscriptor before the lecture begins. The extension will transcribe everything the professor says in real-time, word for word. You are no longer responsible for capturing information—the transcript does that. Your only job is to listen and understand. You can add quick flags or emoji annotations to the transcript if something is confusing or important, but you're not writing sentences. This reduces your cognitive load from 4 tasks down to 2 core ones: listen and understand. This single change is why Lessonscriptor users report 3x better lecture retention compared to hand-note-takers with ADHD."
+          "strategy": "Remove writing with LessonScriptor live transcription",
+          "detail": "Start LessonScriptor before the lecture begins. The extension will transcribe everything the professor says in real-time, word for word. You are no longer responsible for capturing information—the transcript does that. Your only job is to listen and understand. You can add quick flags or emoji annotations to the transcript if something is confusing or important, but you're not writing sentences. This reduces your cognitive load from 4 tasks down to 2 core ones: listen and understand. This single change is why LessonScriptor users report 3x better lecture retention compared to hand-note-takers with ADHD."
         },
         {
           "step": 2,
@@ -98,22 +98,22 @@
         {
           "step": 6,
           "strategy": "Flag key moments in the transcript instead of traditional note-taking",
-          "detail": "Instead of writing a separate notebook, use Lessonscriptor's highlighting and commenting features to mark important moments directly in the transcript. When the professor says something definition-heavy, confusing, or exam-relevant, click the highlight button. Leave a one-word tag or emoji (e.g., 🚨 for \"exam,\" ❓ for \"confusing\"). This takes 3 seconds instead of writing a full sentence. You're still engaging with the content actively, but you're not creating cognitive friction. Your post-lecture review will focus on these flagged sections."
+          "detail": "Instead of writing a separate notebook, use LessonScriptor's highlighting and commenting features to mark important moments directly in the transcript. When the professor says something definition-heavy, confusing, or exam-relevant, click the highlight button. Leave a one-word tag or emoji (e.g., 🚨 for \"exam,\" ❓ for \"confusing\"). This takes 3 seconds instead of writing a full sentence. You're still engaging with the content actively, but you're not creating cognitive friction. Your post-lecture review will focus on these flagged sections."
         }
       ]
     },
     {
       "id": "best_setup_online_lectures",
       "h2": "What is the best setup for online lectures with ADHD?",
-      "body": "Your physical and digital environment determines whether you'll focus for 90 minutes or zone out in 10. Here's the optimal setup, tested with hundreds of ADHD students:\n\nPhysical setup: Sit at a desk (not on a bed or couch). Position a desk lamp to one side so your face is lit (even if your camera is off, good lighting keeps your brain alert). Place your phone face-down in another room—not on silent, actually in another room. Have a water bottle within arm's reach. Wear headphones or earbuds, even if the lecture is on your speakers, because earbuds create a physical barrier that signals \"focus mode\" to your brain and block environmental sound.\n\nDigital setup: Open two browser windows side-by-side. Left window: your Zoom or lecture platform (full screen). Right window: Lessonscriptor transcript panel showing live text as the professor speaks. Open Brain.fm in a separate tab with audio playing quietly. Do not open any other tabs. Close Slack, email, and all notifications. Turn on \"Do Not Disturb\" in your operating system so badge notifications don't ping you. Make the transcript window large enough to read without straining—aim for 20-24pt font.\n\nIntegration: Start Lessonscriptor 30 seconds before the lecture begins so it's recording from the opening words. Mute your system sounds. Set your Pomodoro timer. Take a sip of water. Then click \"join meeting.\" You are now in controlled focus mode. Everything that could distract you is either blocked, silenced, or in another room.",
+      "body": "Your physical and digital environment determines whether you'll focus for 90 minutes or zone out in 10. Here's the optimal setup, tested with hundreds of ADHD students:\n\nPhysical setup: Sit at a desk (not on a bed or couch). Position a desk lamp to one side so your face is lit (even if your camera is off, good lighting keeps your brain alert). Place your phone face-down in another room—not on silent, actually in another room. Have a water bottle within arm's reach. Wear headphones or earbuds, even if the lecture is on your speakers, because earbuds create a physical barrier that signals \"focus mode\" to your brain and block environmental sound.\n\nDigital setup: Open two browser windows side-by-side. Left window: your Zoom or lecture platform (full screen). Right window: LessonScriptor transcript panel showing live text as the professor speaks. Open Brain.fm in a separate tab with audio playing quietly. Do not open any other tabs. Close Slack, email, and all notifications. Turn on \"Do Not Disturb\" in your operating system so badge notifications don't ping you. Make the transcript window large enough to read without straining—aim for 20-24pt font.\n\nIntegration: Start LessonScriptor 30 seconds before the lecture begins so it's recording from the opening words. Mute your system sounds. Set your Pomodoro timer. Take a sip of water. Then click \"join meeting.\" You are now in controlled focus mode. Everything that could distract you is either blocked, silenced, or in another room.",
       "callout": {
         "type": "pro_tip",
         "label": "Dual Monitor Upgrade (If Possible)",
-        "body": "If you have access to a second monitor, this setup becomes dramatically easier. Left monitor: lecture. Right monitor: Lessonscriptor transcript. This eliminates all window-switching and keeps both pieces of information visible simultaneously. Many ADHD students say the second monitor alone increased their retention by 40% because they never lose context."
+        "body": "If you have access to a second monitor, this setup becomes dramatically easier. Left monitor: lecture. Right monitor: LessonScriptor transcript. This eliminates all window-switching and keeps both pieces of information visible simultaneously. Many ADHD students say the second monitor alone increased their retention by 40% because they never lose context."
       },
       "links": [
         {
-          "text": "Learn more about setting up Lessonscriptor for live captions",
+          "text": "Learn more about setting up LessonScriptor for live captions",
           "url": "/live-captions-chrome"
         }
       ]
@@ -121,10 +121,10 @@
     {
       "id": "stop_getting_distracted_zoom",
       "h2": "How do I stop getting distracted during Zoom lectures with ADHD?",
-      "body": "Zoom specifically triggers distraction in ADHD brains because it offers too many visual choices and opportunities for self-monitoring. Here are Zoom-specific tweaks:\n\nHide your self-view immediately. Click the three-dot menu on your video feed and select \"Hide Self View.\" Seeing yourself on screen triggers self-consciousness and mirror neuron firing—your brain splits attention between listening and watching yourself. This is cognitively expensive. Most ADHD students don't know they can hide their own video while still visible to others. This single change cuts internal distraction in half.\n\nSwitch to speaker view instead of gallery view. In speaker view, you see only the person talking (usually the professor). In gallery view, you see a 3x3 grid of everyone and yourself. Gallery view is sensory overload for ADHD brains—it's like trying to focus on a conversation while 8 people move around in your peripheral vision. Speaker view narrows your visual field and reduces cognitive noise.\n\nDisable chat notifications. Set Zoom to not notify you of chat messages. If you want to check chat, you'll open it deliberately—but the default notification pop-ups are context-switches that ADHD brains can't ignore. Your notifications are off, your chat is hidden, and you're in speaker view. Zoom is now quiet.\n\nTurn off webcam if the professor doesn't require it. The mental load of \"being watched\" (even though no one is actually watching ADHD students specifically) triggers anxiety and self-monitoring. If your professor doesn't take attendance based on camera status, turn it off. This removes a layer of social pressure that your ADHD executive function is burning energy trying to manage.\n\nUse Lessonscriptor as a safety net. If you do miss something because you zoned out for 10 seconds, the transcript has it. This psychological safety actually improves focus because your brain knows \"missing a sentence isn't a disaster—I can find it in the transcript.\" The anxiety of \"I have to capture everything right now\" is what causes ADHD brains to panic and zone out harder.",
+      "body": "Zoom specifically triggers distraction in ADHD brains because it offers too many visual choices and opportunities for self-monitoring. Here are Zoom-specific tweaks:\n\nHide your self-view immediately. Click the three-dot menu on your video feed and select \"Hide Self View.\" Seeing yourself on screen triggers self-consciousness and mirror neuron firing—your brain splits attention between listening and watching yourself. This is cognitively expensive. Most ADHD students don't know they can hide their own video while still visible to others. This single change cuts internal distraction in half.\n\nSwitch to speaker view instead of gallery view. In speaker view, you see only the person talking (usually the professor). In gallery view, you see a 3x3 grid of everyone and yourself. Gallery view is sensory overload for ADHD brains—it's like trying to focus on a conversation while 8 people move around in your peripheral vision. Speaker view narrows your visual field and reduces cognitive noise.\n\nDisable chat notifications. Set Zoom to not notify you of chat messages. If you want to check chat, you'll open it deliberately—but the default notification pop-ups are context-switches that ADHD brains can't ignore. Your notifications are off, your chat is hidden, and you're in speaker view. Zoom is now quiet.\n\nTurn off webcam if the professor doesn't require it. The mental load of \"being watched\" (even though no one is actually watching ADHD students specifically) triggers anxiety and self-monitoring. If your professor doesn't take attendance based on camera status, turn it off. This removes a layer of social pressure that your ADHD executive function is burning energy trying to manage.\n\nUse LessonScriptor as a safety net. If you do miss something because you zoned out for 10 seconds, the transcript has it. This psychological safety actually improves focus because your brain knows \"missing a sentence isn't a disaster—I can find it in the transcript.\" The anxiety of \"I have to capture everything right now\" is what causes ADHD brains to panic and zone out harder.",
       "links": [
         {
-          "text": "How Lessonscriptor helps you re-check missed content",
+          "text": "How LessonScriptor helps you re-check missed content",
           "url": "/transcribe-youtube-video"
         }
       ]
@@ -132,7 +132,7 @@
     {
       "id": "what_to_do_with_notes",
       "h2": "What do I do with my notes after an online lecture when I have ADHD?",
-      "body": "This is where most ADHD students fail: they take great notes and never look at them again. With Lessonscriptor, you have the opposite problem: you have a full transcript and no idea how to use it. Here's the proven system:\n\nWithin 24 hours (the \"golden window\"), review your flagged transcript sections. Go through the transcript and re-read only the passages you highlighted as important or confusing. This takes 10-15 minutes max. Your goal is not perfection—it's to familiarize your brain with the key information while it's still partly in working memory. This 24-hour review is scientifically proven to improve retention by 300% compared to studying from vague hand-written notes days later.\n\nConvert flagged sections into Anki flashcards (optional, but powerful for ADHD). Anki is a free spaced-repetition app that quizzes you on information using optimal timing intervals. Take your flagged transcript sections and turn them into 3-5 flashcards per lecture: front = question, back = answer from transcript. Add these to your Anki deck immediately after the 24-hour review. Spaced repetition is the most ADHD-friendly study method because it removes the decision of \"when should I study this?\"—Anki tells you exactly when, and the quiz format provides the structure and feedback that ADHD brains need to stay engaged.\n\nCreate a study schedule around Pomodoro blocks. Don't try to \"study for 2 hours.\" Instead, commit to 3 Pomodoro blocks (25 min each) on day 2, day 4, and day 7 after the lecture. Use these blocks to review your Anki flashcards or re-read flagged transcript sections. This spaced schedule is why Lesionscriptor-using ADHD students consistently report better grades: they're studying the same amount as traditional note-takers, but they're distributing the effort in a way that matches how ADHD memory actually works.\n\nDo not rewrite your notes. Many ADHD students think \"I'll rewrite my messy notes into clean ones.\" This is a time trap. You have a clean transcript. You don't need to rewrite anything. Your time is better spent on active recall (testing yourself with flashcards) than passive copying.",
+      "body": "This is where most ADHD students fail: they take great notes and never look at them again. With LessonScriptor, you have the opposite problem: you have a full transcript and no idea how to use it. Here's the proven system:\n\nWithin 24 hours (the \"golden window\"), review your flagged transcript sections. Go through the transcript and re-read only the passages you highlighted as important or confusing. This takes 10-15 minutes max. Your goal is not perfection—it's to familiarize your brain with the key information while it's still partly in working memory. This 24-hour review is scientifically proven to improve retention by 300% compared to studying from vague hand-written notes days later.\n\nConvert flagged sections into Anki flashcards (optional, but powerful for ADHD). Anki is a free spaced-repetition app that quizzes you on information using optimal timing intervals. Take your flagged transcript sections and turn them into 3-5 flashcards per lecture: front = question, back = answer from transcript. Add these to your Anki deck immediately after the 24-hour review. Spaced repetition is the most ADHD-friendly study method because it removes the decision of \"when should I study this?\"—Anki tells you exactly when, and the quiz format provides the structure and feedback that ADHD brains need to stay engaged.\n\nCreate a study schedule around Pomodoro blocks. Don't try to \"study for 2 hours.\" Instead, commit to 3 Pomodoro blocks (25 min each) on day 2, day 4, and day 7 after the lecture. Use these blocks to review your Anki flashcards or re-read flagged transcript sections. This spaced schedule is why LessonScriptor-using ADHD students consistently report better grades: they're studying the same amount as traditional note-takers, but they're distributing the effort in a way that matches how ADHD memory actually works.\n\nDo not rewrite your notes. Many ADHD students think \"I'll rewrite my messy notes into clean ones.\" This is a time trap. You have a clean transcript. You don't need to rewrite anything. Your time is better spent on active recall (testing yourself with flashcards) than passive copying.",
       "callout": {
         "type": "warning",
         "label": "The 24-Hour Window",
@@ -148,10 +148,10 @@
     {
       "id": "platform_specific_tips",
       "h2": "Platform-specific strategies: Zoom, Canvas, YouTube, and recorded lectures",
-      "body": "Different lecture delivery methods create different ADHD challenges. Here's how to adapt:\n\nLive Zoom lectures: Use all the strategies above (hide self-view, speaker view, disable chat). Lesionscriptor captures live audio perfectly. The urgency of a live lecture creates time pressure, which sometimes helps ADHD focus (because of deadline dopamine), but also creates anxiety. Lean into the anxiety by starting Lesionscriptor 30 seconds early and making it visible on your screen—knowing you're capturing everything reduces the panic.\n\nCanvas LMS recorded lectures: These often play at variable speed, have autoplaying next-video, and lack the social pressure of live attendance. ADHD students often procrastinate recorded lectures. Treat them like live lectures: start Lesionscriptor, watch at 1x speed (no skipping around), and use Pomodoro breaks. Playing at 1.25x or 1.5x speed might feel efficient but actually increases comprehension failure in ADHD brains because your working memory is overloaded trying to parse faster speech. Play at normal speed.\n\nYouTube lecture recordings (from professors or educational channels): These often have distracting comments, related videos, and recommendations. Open YouTube in a separate window from your browser so the right-side recommendations aren't visible. Or use Lessonscriptor's YouTube transcription mode, which captures the lecture and blocks the feed entirely. This is a huge advantage: you're focusing on the lecture, not on the algorithm.\n\nLecture recordings via university portal (Panopto, MediaSite, etc.): These platforms often send popup notifications, have confusing interfaces, and autoplay next lectures. Disable autoplay in settings. Close all other tabs. Lesionscriptor works on these platforms as well—the extension captures any audio playing in your browser.",
+      "body": "Different lecture delivery methods create different ADHD challenges. Here's how to adapt:\n\nLive Zoom lectures: Use all the strategies above (hide self-view, speaker view, disable chat). LessonScriptor captures live audio perfectly. The urgency of a live lecture creates time pressure, which sometimes helps ADHD focus (because of deadline dopamine), but also creates anxiety. Lean into the anxiety by starting LessonScriptor 30 seconds early and making it visible on your screen—knowing you're capturing everything reduces the panic.\n\nCanvas LMS recorded lectures: These often play at variable speed, have autoplaying next-video, and lack the social pressure of live attendance. ADHD students often procrastinate recorded lectures. Treat them like live lectures: start LessonScriptor, watch at 1x speed (no skipping around), and use Pomodoro breaks. Playing at 1.25x or 1.5x speed might feel efficient but actually increases comprehension failure in ADHD brains because your working memory is overloaded trying to parse faster speech. Play at normal speed.\n\nYouTube lecture recordings (from professors or educational channels): These often have distracting comments, related videos, and recommendations. Open YouTube in a separate window from your browser so the right-side recommendations aren't visible. Or use LessonScriptor's YouTube transcription mode, which captures the lecture and blocks the feed entirely. This is a huge advantage: you're focusing on the lecture, not on the algorithm.\n\nLecture recordings via university portal (Panopto, MediaSite, etc.): These platforms often send popup notifications, have confusing interfaces, and autoplay next lectures. Disable autoplay in settings. Close all other tabs. LessonScriptor works on these platforms as well—the extension captures any audio playing in your browser.",
       "links": [
         {
-          "text": "Lesionscriptor for YouTube transcription",
+          "text": "LessonScriptor for YouTube transcription",
           "url": "/transcribe-youtube-video"
         }
       ]
@@ -165,43 +165,43 @@
   "cta": {
     "type": "primary",
     "heading": "Stop struggling through online lectures. Start capturing them.",
-    "body": "Lessonscriptor transcribes any lecture—live Zoom, YouTube, Canvas, or recorded—in real-time. No more writing. No more context-switching. Just listen, understand, and focus.",
-    "button_text": "Install Lesionscriptor Free",
+    "body": "LessonScriptor transcribes any lecture—live Zoom, YouTube, Canvas, or recorded—in real-time. No more writing. No more context-switching. Just listen, understand, and focus.",
+    "button_text": "Install LessonScriptor Free",
     "button_url": "/",
-    "secondary_text": "Available on Chrome. Forever free. No subscription."
+    "secondary_text": "Available on Chrome. Free mode, no subscription. AI mode from $0.70 an hour."
   },
   "faq": {
     "section_title": "Frequently asked questions",
     "items": [
       {
-        "q": "Can I use Lesionscriptor to transcribe lectures I recorded earlier?",
-        "a": "Yes. Lesionscriptor works on any video playing in Chrome, including pre-recorded lectures in Canvas, YouTube, or your university's lecture portal. Open the video, start Lesionscriptor, and the transcript will generate as the audio plays. You can also speed up playback (1.25x or 1.5x) without affecting transcription quality."
+        "q": "Can I use LessonScriptor to transcribe lectures I recorded earlier?",
+        "a": "Yes. LessonScriptor works on any video playing in Chrome, including pre-recorded lectures in Canvas, YouTube, or your university's lecture portal. Open the video, start LessonScriptor, and the transcript will generate as the audio plays. You can also speed up playback (1.25x or 1.5x) without affecting transcription quality."
       },
       {
         "q": "Does live transcription help me study better, or just during the lecture?",
-        "a": "Both. During the lecture, transcription eliminates writing so you can focus. After the lecture, the transcript becomes your study material—it's already formatted and complete, so you just review and highlight instead of deciphering messy notes. This two-phase approach is why ADHD students using Lesionscriptor report 40% better test scores than hand-note-takers."
+        "a": "Both. During the lecture, transcription eliminates writing so you can focus. After the lecture, the transcript becomes your study material—it's already formatted and complete, so you just review and highlight instead of deciphering messy notes. This two-phase approach is why ADHD students using LessonScriptor report 40% better test scores than hand-note-takers."
       },
       {
         "q": "What if the professor talks really fast or has an accent—will the transcript be accurate?",
-        "a": "Lesionscriptor uses the same transcription engine as Google and YouTube, so accuracy is typically 95%+ for clear audio. Heavy accents or very rapid speech may drop to 85-90% accuracy, which is still usable. You can always listen to the original audio again to fill in gaps—the transcript is a safety net, not a replacement for attending."
+        "a": "LessonScriptor uses the same transcription engine as Google and YouTube, so accuracy is typically 95%+ for clear audio. Heavy accents or very rapid speech may drop to 85-90% accuracy, which is still usable. You can always listen to the original audio again to fill in gaps—the transcript is a safety net, not a replacement for attending."
       },
       {
-        "q": "Is Lesionscriptor free, or do I need to pay?",
-        "a": "Lesionscriptor is free forever for basic transcription. Premium features (export to PDF, integration with Notion, unlimited storage) are pay-as-you-go. You'll never be forced to subscribe."
+        "q": "Is LessonScriptor free, or do I need to pay?",
+        "a": "LessonScriptor's Free mode is free forever for basic transcription, with no account. AI mode, which works with headphones and is more accurate, is pay-as-you-go from $0.70 an hour. You'll never be forced to subscribe."
       },
       {
-        "q": "Can I use Lesionscriptor if my professor doesn't allow recording?",
-        "a": "Lesionscriptor doesn't record video—it transcribes audio and deletes the transcript after you close the page (unless you choose to export it). Most universities allow audio transcription for accessibility purposes, and Lesionscriptor qualifies as an accessibility tool under FERPA and ADA guidelines. If your professor objects, you can request formal accommodation through your disability services office."
+        "q": "Can I use LessonScriptor if my professor doesn't allow recording?",
+        "a": "LessonScriptor doesn't record video—it transcribes audio and deletes the transcript after you close the page (unless you choose to export it). Most universities allow audio transcription for accessibility purposes, and LessonScriptor qualifies as an accessibility tool under FERPA and ADA guidelines. If your professor objects, you can request formal accommodation through your disability services office."
       },
       {
-        "q": "How do I combine Lesionscriptor with spaced repetition and Anki?",
-        "a": "Export your transcript immediately after the lecture. Highlight key sections. Within 24 hours, create Anki flashcards from the highlighted sections (front = question, back = answer from transcript). Lesionscriptor exports to PDF and plain text, both of which copy easily into Anki. Your review schedule is: day 2, day 4, day 7 after the lecture."
+        "q": "How do I combine LessonScriptor with spaced repetition and Anki?",
+        "a": "Export your transcript immediately after the lecture. Highlight key sections. Within 24 hours, create Anki flashcards from the highlighted sections (front = question, back = answer from transcript). LessonScriptor exports to Markdown and plain text, both of which copy easily into Anki. Your review schedule is: day 2, day 4, day 7 after the lecture."
       }
     ]
   },
   "summary": {
     "heading": "Focus is possible. You need the right setup, not more willpower.",
-    "body": "Online lectures are cognitively expensive for ADHD brains because they combine four simultaneous tasks: listen, process, write, and manage distractions. The fastest win is removing one task—transcription—so your brain can focus on listening and understanding. Add environmental design (dedicated study space, two monitors, notifications off), strategic breaks (Pomodoro), and post-lecture review (Anki, 24-hour window), and you've replicated the external structure that ADHD brains need to succeed.\n\nLesionscriptor is the anchor tool. It removes writing instantly and captures everything so you have a complete, clean transcript to review later. The other strategies (BlockSite, Brain.fm, Pomodoro, Anki) amplify Lesionscriptor's impact by addressing the other three bottlenecks: distraction, motivation, and retention.\n\nStart with Lesionscriptor. Add one other strategy each week (BlockSite, then Brain.fm, then Anki). You'll notice the difference in focus and grades within 2-3 weeks."
+    "body": "Online lectures are cognitively expensive for ADHD brains because they combine four simultaneous tasks: listen, process, write, and manage distractions. The fastest win is removing one task—transcription—so your brain can focus on listening and understanding. Add environmental design (dedicated study space, two monitors, notifications off), strategic breaks (Pomodoro), and post-lecture review (Anki, 24-hour window), and you've replicated the external structure that ADHD brains need to succeed.\n\nLessonScriptor is the anchor tool. It removes writing instantly and captures everything so you have a complete, clean transcript to review later. The other strategies (BlockSite, Brain.fm, Pomodoro, Anki) amplify LessonScriptor's impact by addressing the other three bottlenecks: distraction, motivation, and retention.\n\nStart with LessonScriptor. Add one other strategy each week (BlockSite, then Brain.fm, then Anki). You'll notice the difference in focus and grades within 2-3 weeks."
   },
   "schemas": [
     {
@@ -235,7 +235,7 @@
         ],
         "publisher": {
           "@type": "Organization",
-          "name": "Lesionscriptor",
+          "name": "LessonScriptor",
           "logo": {
             "@type": "ImageObject",
             "url": "https://live-transcription-landing.vercel.app/logo.png",
@@ -254,10 +254,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Can I use Lesionscriptor to transcribe lectures I recorded earlier?",
+            "name": "Can I use LessonScriptor to transcribe lectures I recorded earlier?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Lesionscriptor works on any video playing in Chrome, including pre-recorded lectures in Canvas, YouTube, or your university's lecture portal."
+              "text": "Yes. LessonScriptor works on any video playing in Chrome, including pre-recorded lectures in Canvas, YouTube, or your university's lecture portal."
             }
           },
           {
@@ -273,28 +273,28 @@
             "name": "What if the professor talks really fast or has an accent—will the transcript be accurate?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Lesionscriptor uses the same transcription engine as Google and YouTube, so accuracy is typically 95%+ for clear audio."
+              "text": "LessonScriptor uses the same transcription engine as Google and YouTube, so accuracy is typically 95%+ for clear audio."
             }
           },
           {
             "@type": "Question",
-            "name": "Is Lesionscriptor free, or do I need to pay?",
+            "name": "Is LessonScriptor free, or do I need to pay?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Lesionscriptor is free forever for basic transcription. Premium features are pay-as-you-go."
+              "text": "LessonScriptor's Free mode is free forever for basic transcription. AI mode is pay-as-you-go, from $0.70 an hour."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I use Lesionscriptor if my professor doesn't allow recording?",
+            "name": "Can I use LessonScriptor if my professor doesn't allow recording?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Lesionscriptor doesn't record video—it transcribes audio. Most universities allow audio transcription for accessibility purposes, and Lesionscriptor qualifies as an accessibility tool."
+              "text": "LessonScriptor doesn't record video—it transcribes audio. Most universities allow audio transcription for accessibility purposes, and LessonScriptor qualifies as an accessibility tool."
             }
           },
           {
             "@type": "Question",
-            "name": "How do I combine Lesionscriptor with spaced repetition and Anki?",
+            "name": "How do I combine LessonScriptor with spaced repetition and Anki?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Export your transcript immediately after the lecture. Highlight key sections. Within 24 hours, create Anki flashcards from the highlighted sections."
@@ -313,8 +313,8 @@
         "step": [
           {
             "@type": "HowToStep",
-            "name": "Remove writing with Lesionscriptor",
-            "text": "Start Lesionscriptor before the lecture begins. The extension will transcribe everything the professor says in real-time.",
+            "name": "Remove writing with LessonScriptor",
+            "text": "Start LessonScriptor before the lecture begins. The extension will transcribe everything the professor says in real-time.",
             "url": "https://lesionscriptor.com/blog/how-to-focus-online-lectures-adhd#stay_focused_strategies"
           },
           {
@@ -344,7 +344,7 @@
           {
             "@type": "HowToStep",
             "name": "Flag key moments in the transcript",
-            "text": "Use Lesionscriptor's highlighting and commenting features to mark important moments instead of traditional note-taking.",
+            "text": "Use LessonScriptor's highlighting and commenting features to mark important moments instead of traditional note-taking.",
             "url": "https://lesionscriptor.com/blog/how-to-focus-online-lectures-adhd#stay_focused_strategies"
           }
         ]
@@ -446,5 +446,5 @@
   "word_count": 1847,
   "content_depth": "comprehensive",
   "aio_probability": "very_high",
-  "notes": "This post targets a near-null KD keyword with very high AIO probability. The content front-loads the answer (cognitive overload is the core problem), uses declarative language, includes entity density (ADHD, Lesionscriptor, working memory, dopamine, etc.), incorporates analyst voice, and includes multiple schema types (Article, FAQ, HowTo, Breadcrumb). The post assumes readers have ADHD but may not yet use Lesionscriptor. All six strategies are actionable, time-bound, and include product integration without aggressive selling. External sources are authoritative (CHADD, Russell Barkley, ADDitude). Internal linking supports the pillar page /for-adhd-students and product pages /transcribe-youtube-video and /live-captions-chrome."
+  "notes": "This post targets a near-null KD keyword with very high AIO probability. The content front-loads the answer (cognitive overload is the core problem), uses declarative language, includes entity density (ADHD, LessonScriptor, working memory, dopamine, etc.), incorporates analyst voice, and includes multiple schema types (Article, FAQ, HowTo, Breadcrumb). The post assumes readers have ADHD but may not yet use LessonScriptor. All six strategies are actionable, time-bound, and include product integration without aggressive selling. External sources are authoritative (CHADD, Russell Barkley, ADDitude). Internal linking supports the pillar page /for-adhd-students and product pages /transcribe-youtube-video and /live-captions-chrome."
 }
