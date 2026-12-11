@@ -99,7 +99,7 @@ export default async function OtterAiAlternativePage({ params: { locale } }: { p
                           cell === 'Full editor — highlight, bold, headers' ||
                           cell === 'Markdown, clipboard' ||
                           cell === 'Yes — any video' ||
-                          cell === '~€12 total' ||
+                          cell === '$12 total (15-hour pack)' ||
                           cell === 'Local (free) or xAI API (premium)'
                         )
 

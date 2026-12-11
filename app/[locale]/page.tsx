@@ -180,6 +180,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
               {site('installCTA')}
             </a>
             <p className="text-xs text-foreground/30 mt-4">{t('hero.waitlistNote')}</p>
+            <p className="text-xs text-foreground/50 mt-2 max-w-md mx-auto leading-relaxed">{t('hero.pricingNote')}</p>
             <a
               href="#new"
               className="inline-flex items-center gap-2 mt-6 text-sm font-semibold text-accent hover:text-accent-hover no-underline transition-colors"

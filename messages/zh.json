@@ -3,7 +3,7 @@
     "name": "LessonScriptor",
     "domain": "lessonscriptor.com",
     "tagline": "为在线学生提供精准的课程转录",
-    "description": "LessonScriptor 自动转录你的课程。永久免费。专为学生、ADHD 学习者以及所有习惯边读边学的人打造。",
+    "description": "LessonScriptor 自动转录你的课程。免费模式无需账号。AI 模式每小时 0.70 美元起。专为学生、ADHD 学习者以及所有习惯边读边学的人打造。",
     "installCTA": "免费安装 — Chrome 扩展程序",
     "learnMore": "了解更多",
     "free": "免费",
@@ -12,7 +12,7 @@
     "cta": {
       "title": "学习不应该意味着把所有内容都",
       "titleEm": "手写下来。",
-      "subtitle": "免费安装。免费使用。为值得更好工具的学习者打造。"
+      "subtitle": "免费安装，免费模式永久可用。需要时再用 AI 模式，每小时 0.70 美元起。"
     },
     "faqSection": {
       "eyebrow": "帮助",
@@ -66,7 +66,8 @@
       "h1_em": "每一个字",
       "h1_line3": "。",
       "subtitle": "LessonScriptor 自动转录你的网课——无论是远程教育直播还是录播回放，让你专注于理解，而非记录。专为大学生、ADHD 学习者以及所有习惯边读边学的人打造。",
-      "waitlistNote": "免费 · 无需账号 · 没有每月上限",
+      "waitlistNote": "免费模式 · 无需账号 · 没有每月上限",
+      "pricingNote": "免费模式需要打开扬声器。想戴耳机、要更高准确度，可以用 AI 模式，每小时 0.70 美元起，可免费试用 30 分钟。",
       "githubCTA": "在 GitHub 上查看",
       "newLink": "新功能：Zoom、Meet 和 Teams 中的课件截图，以及让笔记更整洁的魔法"
     },
@@ -428,6 +429,10 @@
       "title_em": "",
       "items": [
         {
+          "q": "LessonScriptor 免费吗？",
+          "a": "免费模式是免费的，而且一直免费：无需账号，没有每月上限。它使用你的麦克风，所以扬声器需要打开。AI 模式是付费部分，每小时 0.70 美元起，无需订阅。它直接获取标签页的声音，戴耳机也能用，准确度也高得多。这个价格用来支付 AI 转录和编辑的成本。你可以免费试用 30 分钟。"
+        },
+        {
           "q": "积分如何使用？",
           "a": "购买积分套餐后，你会通过电子邮件收到一个许可密钥。打开扩展程序设置，输入密钥，积分即刻生效。积分在转录时按秒消耗——停止时不会浪费任何积分。"
         },
@@ -489,7 +494,7 @@
   "youtube": {
     "h1": "实时转录任何 YouTube 视频",
     "subtitle": "直接在 Chrome 中获取任何 YouTube 视频的实时、可编辑转录——无需复制、粘贴或切换标签页。含免费模式。",
-    "answer": "LessonScriptor 是一款免费的 Chrome 扩展程序，可实时转录 YouTube 视频。从 Chrome 应用商店安装后，打开任意 YouTube 视频，点击 LessonScriptor 图标打开侧面板，然后播放视频。转录文本立即显示在视频旁边——可编辑、可高亮标注，并可导出为 Markdown 或复制到剪贴板。不仅适用于 YouTube，Coursera、Udemy 以及任何其他 Chrome 标签页均可使用。",
+    "answer": "LessonScriptor 是一款带免费模式的 Chrome 扩展程序，可实时转录 YouTube 视频。从 Chrome 应用商店安装后，打开任意 YouTube 视频，点击 LessonScriptor 图标打开侧面板，然后播放视频。转录文本立即显示在视频旁边——可编辑、可高亮标注，并可导出为 Markdown 或复制到剪贴板。不仅适用于 YouTube，Coursera、Udemy 以及任何其他 Chrome 标签页均可使用。",
     "methods": {
       "title": "如何获取 YouTube 视频转录——所有方法对比",
       "items": [
@@ -592,12 +597,12 @@
         }
       ]
     },
-    "metaTitle": "实时转录任意 YouTube 视频——免费 Chrome 扩展",
+    "metaTitle": "实时转录任意 YouTube 视频——带免费模式的 Chrome 扩展",
     "metaDesc": "在 Chrome 中获取任意 YouTube 视频的实时可编辑转录文本。包含免费模式。"
   },
   "liveCaptions": {
     "h1": "Chrome 实时字幕 — 可编辑、可导出、支持多语言",
-    "subtitle": "为您在 Chrome 中观看的任何视频添加实时可编辑字幕。免费、私密，适用于所有平台——不仅限于 YouTube。",
+    "subtitle": "为您在 Chrome 中观看的任何视频添加实时可编辑字幕。含免费模式、私密，适用于所有平台——不仅限于 YouTube。",
     "answer": "LessonScriptor 通过侧边面板为 Chrome 中的任何视频添加 AI 实时字幕。与 Chrome 内置的实时字幕不同，这些字幕完全可编辑、可导出，并支持 14 种以上语言——包括浏览器常常转录错误的学术词汇。无论您使用超星学习通、雨课堂还是其他在线学习平台，都能无缝使用。",
     "vsChrome": {
       "title": "LessonScriptor 与 Chrome 内置实时字幕对比",
@@ -735,14 +740,14 @@
       ]
     },
     "metaTitle": "Chrome 实时字幕——可编辑、可导出、支持多语言",
-    "metaDesc": "为 Chrome 中的任何视频添加实时可编辑字幕。免费、私密，适用于所有平台。",
+    "metaDesc": "为 Chrome 中的任何视频添加实时可编辑字幕。含免费模式、私密，适用于所有平台。",
     "relatedHeading": "了解更多关于 Chrome 实时字幕的内容",
     "readMore": "阅读更多"
   },
   "transcribeVideo": {
-    "h1": "视频转文字——免费，Chrome 实时转录",
+    "h1": "视频转文字——Chrome 实时转录，含免费模式",
     "subtitle": "实时将任意YouTube视频、课程录像或Zoom通话转为文字。无需上传、无需账号、无需订阅。直接在Chrome中使用。",
-    "answer": "最快的视频转文字方法是使用LessonScriptor——一款免费的Chrome扩展程序，在视频播放时实时生成文字转录。适用于YouTube、Coursera、Udemy、Zoom以及超星学习通、雨课堂等高校学习平台。免费模式使用Chrome内置的语音识别；AI模式使用Whisper级云端模型，在口音和专业词汇方面精度更高，支持14种语言。",
+    "answer": "最快的视频转文字方法是使用LessonScriptor——一款带免费模式的Chrome扩展程序，在视频播放时实时生成文字转录。适用于YouTube、Coursera、Udemy、Zoom以及超星学习通、雨课堂等高校学习平台。免费模式使用Chrome内置的语音识别；AI模式（每小时0.70美元起）使用Whisper级云端模型，在口音和专业词汇方面精度更高，支持14种语言。",
     "useCases": {
       "title": "您可以将哪些类型的视频转录为文字？",
       "items": [
@@ -793,7 +798,7 @@
       "items": [
         {
           "q": "如何免费将视频转文字？",
-          "a": "安装LessonScriptor（免费Chrome扩展）。在Chrome中打开任意视频。点击扩展图标打开侧边栏。播放视频——转录自动开始。将文字导出为Markdown。免费模式永久免费，无需注册。"
+          "a": "安装LessonScriptor（带免费模式的Chrome扩展）。在Chrome中打开任意视频。点击扩展图标打开侧边栏。播放视频——转录自动开始。将文字导出为Markdown。免费模式永久免费，无需注册；它通过麦克风收音，所以请打开扬声器。AI模式需付费，每小时0.70美元起，直接获取标签页的声音。"
         },
         {
           "q": "我可以将MP4文件转换为文字吗？",
@@ -833,8 +838,8 @@
         }
       ]
     },
-    "metaTitle": "视频转文字免费工具——Chrome 实时转录",
-    "metaDesc": "借助AI实时将任意视频转为文字。免费Chrome扩展——无需上传、无需账号、无需订阅。支持50+视频平台。",
+    "metaTitle": "视频转文字免费模式——Chrome 实时转录",
+    "metaDesc": "在 Chrome 中把任意视频实时转成文字：YouTube、网课、Coursera、Zoom。免费模式使用你的麦克风；AI 模式每小时 0.70 美元起，无需订阅。",
     "relatedHeading": "了解更多关于视频转录的内容",
     "readMore": "阅读更多",
     "heroAriaLabel": "简介 — 视频转文字",
@@ -872,7 +877,7 @@
         {
           "tool": "LessonScriptor",
           "method": "Chrome扩展，播放时实时转录",
-          "free": "✅ 是（免费版无限制）",
+          "free": "✅ 免费模式（麦克风，无上限）；AI 模式付费",
           "realtime": "✅ 是"
         },
         {
@@ -905,8 +910,8 @@
   },
   "otterAlt": {
     "h1": "最适合学生的 Otter.ai 替代工具",
-    "subtitle": "在寻找一款能在浏览器中运行、无需订阅、日常免费使用的 Otter.ai 替代工具？那就是 LessonScriptor。",
-    "answer": "Otter.ai 每月收费 17 美元，免费用户每月仅限 300 分钟——大约够用 5 节课。LessonScriptor 是一款 Chrome 扩展，免费模式无月度限制，高级模式约 1 欧元/小时，无需订阅。与专为会议和 Zoom 通话设计的 Otter.ai 不同，LessonScriptor 支持 Chrome 中的任意视频：YouTube、Coursera、Udemy、超星学习通、雨课堂等大学平台，以及本地视频文件。",
+    "subtitle": "在寻找一款能在浏览器中运行、无需订阅、日常有免费模式可用的 Otter.ai 替代工具？那就是 LessonScriptor。",
+    "answer": "Otter.ai 每月收费 17 美元，免费用户每月仅限 300 分钟——大约够用 5 节课。LessonScriptor 是一款 Chrome 扩展，免费模式无月度限制，付费 AI 模式每小时 0.70 美元起，无需订阅。与专为会议和 Zoom 通话设计的 Otter.ai 不同，LessonScriptor 支持 Chrome 中的任意视频：YouTube、Coursera、Udemy、超星学习通、雨课堂等大学平台，以及本地视频文件。",
     "whenToUse": {
       "title": "何时应选择 Otter.ai，何时选择 LessonScriptor？",
       "otter": {
@@ -922,8 +927,8 @@
         "heading": "使用 LessonScriptor，如果你……",
         "items": [
           "需要转录 YouTube、Coursera、Udemy 或超星学习通、雨课堂等平台上的视频课程",
-          "希望使用免费工具且无月度分钟限制",
-          "更倾向于按需付费（约 1 欧元/小时），而非固定月费订阅",
+          "希望使用免费模式且无月度分钟限制",
+          "更倾向于按需付费（每小时 0.70 美元起），而非固定月费订阅",
           "需要转录 14 种以上语言，而不仅限于英语",
           "希望在视频播放过程中编辑和高亮转录文本"
         ]
@@ -986,7 +991,7 @@
           "约 20 美元/月持续计费",
           "约 14 美元/月持续计费",
           "约 12 美元/月持续计费",
-          "约 12 欧元（总计）"
+          "共 12 美元（15 小时套餐）"
         ],
         [
           "隐私（音频）",
@@ -1001,7 +1006,7 @@
       "items": [
         {
           "q": "最好的免费 Otter.ai 替代工具是什么？",
-          "a": "LessonScriptor 是最适合学生的免费 Otter.ai 替代工具。其免费模式永久免费，无月度分钟限制——使用你的麦克风捕捉 Chrome 中任意视频的音频。无需订阅，无需注册。"
+          "a": "LessonScriptor 是最适合学生的免费 Otter.ai 替代工具。其免费模式永久免费，无月度分钟限制——使用你的麦克风捕捉 Chrome 中任意视频的音频。无需订阅，无需注册。它需要打开扬声器；想戴耳机使用，可以选择 AI 模式，每小时 0.70 美元起。"
         },
         {
           "q": "Otter.ai 有免费版吗？",
@@ -1009,7 +1014,7 @@
         },
         {
           "q": "Otter.ai 和 LessonScriptor 的主要区别是什么？",
-          "a": "Otter.ai 专为会议转录设计——Zoom、Google Meet、Teams。LessonScriptor 专为 Chrome 中的视频转录设计——YouTube、Coursera、Udemy、超星学习通、雨课堂等学习平台。Otter.ai 常规使用需订阅；LessonScriptor 免费模式无限制，高级版按需付费（约 1 欧元/小时）。"
+          "a": "Otter.ai 专为会议转录设计——Zoom、Google Meet、Teams。LessonScriptor 专为 Chrome 中的视频转录设计——YouTube、Coursera、Udemy、超星学习通、雨课堂等学习平台。Otter.ai 常规使用需订阅；LessonScriptor 免费模式无限制，AI 模式按需付费（每小时 0.70 美元起）。"
         },
         {
           "q": "LessonScriptor 能转录 Zoom 会议吗？",
@@ -1017,12 +1022,12 @@
         },
         {
           "q": "Otter.ai 对学生来说值得吗？",
-          "a": "Otter.ai 的免费套餐（300 分钟/月）适合轻度使用，但每周课时超过 5 小时的学生很快就会触达上限。每月 17 美元对学生预算而言偏贵。LessonScriptor 的免费模式可覆盖日常使用，没有限制；高级模式（约 1 欧元/小时）对于偶尔的高精度需求更具性价比。"
+          "a": "Otter.ai 的免费套餐（300 分钟/月）适合轻度使用，但每周课时超过 5 小时的学生很快就会触达上限。每月 17 美元对学生预算而言偏贵。LessonScriptor 的免费模式可覆盖日常使用，没有限制；AI 模式（每小时 0.70 美元起）对于偶尔的高精度需求更具性价比。"
         }
       ]
     },
-    "metaTitle": "最适合学生的 Otter.ai 替代工具——免费，无需订阅",
-    "metaDesc": "LessonScriptor 是最适合学生的免费 Otter.ai 替代工具。无月度限制，支持 Chrome 中的任意视频。"
+    "metaTitle": "最适合学生的 Otter.ai 替代工具——免费模式，无需订阅",
+    "metaDesc": "LessonScriptor 是最适合学生的 Otter.ai 替代工具：免费模式无月度限制，支持 Chrome 中的任意视频，AI 模式每小时 0.70 美元起。"
   },
   "blog": {
     "hub": {
@@ -1178,7 +1183,7 @@
         },
         {
           "q": "是否有免费的ADHD学生记笔记工具？",
-          "a": "LessonScriptor的免费模式完全免费，无每月分钟限制。它使用Web Speech API转录麦克风音频——捕获在Chrome中播放的任何视频。无需注册，无需订阅，无需信用卡。高级模式为技术性或带口音的语音添加云端AI准确性，每小时约0.60欧元。"
+          "a": "LessonScriptor的免费模式完全免费，无每月分钟限制。它使用Web Speech API转录麦克风音频——捕获在Chrome中播放的任何视频。无需注册，无需订阅，无需信用卡。付费的AI模式为技术性或带口音的语音提供云端AI准确性，每小时0.70美元起。"
         }
       ]
     },
@@ -1230,6 +1235,15 @@
     "eyebrow": "使用指南",
     "h1": "如何使用 LessonScriptor",
     "subtitle": "一切你需要的内容，帮助你快速上手并充分利用每项功能。",
+    "pricingBox": {
+      "heading": "哪些免费，哪些付费",
+      "freeLabel": "免费模式（麦克风模式）",
+      "freeBody": "永久免费：无需账号，没有每月上限。它使用你的麦克风和 Chrome 的语音识别，所以扬声器需要打开。戴耳机时无法使用。",
+      "aiLabel": "AI 模式（标签页音频）",
+      "aiBody": "付费，每小时 0.70 美元起，无需订阅，时长永不过期。它直接获取标签页的声音，戴耳机也能用，准确度也高得多。这个价格用来支付 AI 转录和编辑的成本。可免费试用 30 分钟，无需注册。",
+      "magicLabel": "魔法",
+      "magicBody": "整理格式、清理、组织、笔记和自定义提示。购买 AI 时长或免费试用期间均可使用，不消耗你的时长。"
+    },
     "quickstartHeading": "5分钟快速开始",
     "quickstartSteps": [
       "从 Chrome 网上应用店安装 LessonScriptor（免费，无需注册）。",
@@ -1240,7 +1254,7 @@
     ],
     "modesHeading": "转录模式",
     "tabAudioHeading": "标签页音频 — 普通模式与最优模式",
-    "tabAudioBody": "标签页音频直接捕获浏览器标签页发出的声音——无需麦克风。只要视频本身有声音，就可以正常工作。电脑音量可以调到零，但视频本身不能静音。标签页音频需要许可证密钥（通过 Stripe 购买——一次性付款，永不过期）。\n\n普通模式以10秒为单位发送音频。最优模式以30秒为单位发送，为 AI 提供更多上下文，精度略有提升。对于大多数使用场景，普通模式在速度和精度之间取得了最佳平衡。",
+    "tabAudioBody": "标签页音频直接捕获浏览器标签页发出的声音——无需麦克风。只要视频本身有声音，就可以正常工作。电脑音量可以调到零，但视频本身不能静音。标签页音频是付费的 AI 模式，每小时 0.70 美元起：5 小时 5 美元、15 小时 12 美元或 30 小时 21 美元，通过 Stripe 一次性付款，无需订阅，时长永不过期。你会通过电子邮件收到许可证密钥，粘贴到扩展程序中即可。你也可以先免费试用 30 分钟。\n\n普通模式以10秒为单位发送音频。最优模式以30秒为单位发送，为 AI 提供更多上下文，精度略有提升。对于大多数使用场景，普通模式在速度和精度之间取得了最佳平衡。",
     "tabAudioNote": "适用于付费墙后的内容、私人课程和受保护的大学门户——只要能播放，LessonScriptor 就能转录。",
     "micModeHeading": "麦克风模式",
     "micModeBody": "麦克风模式使用设备麦克风拾取扬声器播放的音频。完全免费，无需许可证。电脑音量需要开到合理水平。注意：麦克风也会拾取你的声音和背景噪音，因此安静的环境效果最佳。",
@@ -1340,6 +1354,10 @@
       {
         "id": "not_needed",
         "label": "我不再需要 / 只是试用一下"
+      },
+      {
+        "id": "expected_free",
+        "label": "我以为它完全免费"
       },
       {
         "id": "other",
@@ -1465,12 +1483,12 @@
   },
   "forTeachers": {
     "metaTitle": "LessonScriptor 教师版：把每一堂课都变成文字",
-    "metaDesc": "面向教师的免费 Chrome 扩展程序。转录直播或录播课堂，给学生一份可编辑的转录文本，也可以重新读自己的教学内容来改进。",
+    "metaDesc": "面向教师的 Chrome 扩展程序，带免费模式。转录直播或录播课堂，给学生一份可编辑的转录文本，也可以重新读自己的教学内容来改进。",
     "hero": {
       "eyebrow": "教师工具",
       "h1": "LessonScriptor 教师版",
       "subtitle": "您已经把学生需要的一切都讲出来了。LessonScriptor 会在您讲课时把它写下来，这样每堂课结束时，您都有一份可以分享给学生的转录文本，也有一份可以自己回看的记录。",
-      "answer": "LessonScriptor 是一款为教师打造的免费 Chrome 扩展程序，可以转录任何在 Chrome 标签页里播放的课堂内容：直播的 Zoom 或 Google Meet 课堂、录播的讲座、您布置的 YouTube 视频。它运行在侧边栏里，不需要账户，一键就能导出可编辑的文本文件。",
+      "answer": "LessonScriptor 是一款为教师打造、带免费模式的 Chrome 扩展程序，可以转录任何在 Chrome 标签页里播放的课堂内容：直播的 Zoom 或 Google Meet 课堂、录播的讲座、您布置的 YouTube 视频。它运行在侧边栏里，不需要账户，一键就能导出可编辑的文本文件。",
       "cta": "免费安装，Chrome 扩展程序"
     },
     "problems": {

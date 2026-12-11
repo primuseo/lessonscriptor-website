@@ -52,6 +52,23 @@ export default async function OnboardingPage({ params: { locale } }: { params: {
           </p>
         </header>
 
+        {/* What's free and what's paid */}
+        <section className="card p-6 mb-16">
+          <h2 className="font-serif text-2xl font-semibold text-foreground mb-6">{t('pricingBox.heading')}</h2>
+          <div className="space-y-5">
+            {[
+              { label: t('pricingBox.freeLabel'), body: t('pricingBox.freeBody') },
+              { label: t('pricingBox.aiLabel'), body: t('pricingBox.aiBody') },
+              { label: t('pricingBox.magicLabel'), body: t('pricingBox.magicBody') },
+            ].map(({ label, body }) => (
+              <div key={label} className="border-l-2 border-accent/30 pl-4">
+                <h3 className="font-semibold text-foreground mb-1">{label}</h3>
+                <p className="text-foreground/70 text-sm leading-relaxed">{body}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
         {/* Quickstart */}
         <section className="mb-16">
           <h2 className="font-serif text-2xl font-semibold text-foreground mb-6">{t('quickstartHeading')}</h2>

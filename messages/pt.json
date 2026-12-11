@@ -3,7 +3,7 @@
     "name": "LessonScriptor",
     "domain": "lessonscriptor.com",
     "tagline": "Transcrição IA ao vivo para qualquer vídeo no Chrome",
-    "description": "Transcreva qualquer vídeo em tempo real no Chrome. Modo gratuito sem limites. Edite, destaque e exporte suas anotações. Ideal para estudantes, aulas e ensino a distância.",
+    "description": "Transcreva qualquer vídeo em tempo real no Chrome. Modo gratuito sem limites e sem conta. Modo IA a partir de US$ 0,70 por hora. Edite, destaque e exporte suas anotações. Ideal para estudantes, aulas e ensino a distância.",
     "installCTA": "Instalar grátis — Extensão do Chrome",
     "learnMore": "Saiba mais",
     "free": "Grátis",
@@ -12,7 +12,7 @@
     "cta": {
       "title": "Porque aprender não deveria significar anotar tudo",
       "titleEm": "à mão.",
-      "subtitle": "Grátis para instalar. Grátis para usar. Feito para estudantes que merecem ferramentas melhores."
+      "subtitle": "Grátis para instalar, com um modo gratuito para sempre. O modo IA quando você precisar, a partir de US$ 0,70 por hora."
     },
     "faqSection": {
       "eyebrow": "Suporte",
@@ -66,7 +66,8 @@
       "h1_em": "aulas",
       "h1_line3": ".",
       "subtitle": "O LessonScriptor transcreve suas aulas automaticamente — sejam aulas EAD no AVA da faculdade ou videoaulas presenciais gravadas. Foque em entender, não em escrever. Feito para estudantes, pessoas com TDAH e todos que aprendem melhor lendo junto.",
-      "waitlistNote": "Grátis · Sem conta · Sem limite mensal",
+      "waitlistNote": "Modo gratuito · Sem conta · Sem limite mensal",
+      "pricingNote": "O modo gratuito precisa dos alto-falantes ligados. Para usar fones de ouvido e ter mais precisão, o modo IA custa a partir de US$ 0,70 por hora, com 30 minutos grátis.",
       "githubCTA": "Ver no GitHub",
       "newLink": "Novidade: capturas no Zoom, no Meet e no Teams, e a Mágica para anotações organizadas"
     },
@@ -428,6 +429,10 @@
       "title_em": "",
       "items": [
         {
+          "q": "O LessonScriptor é grátis?",
+          "a": "O modo gratuito é, para sempre: sem conta e sem limite mensal. Ele usa o seu microfone, então os alto-falantes precisam estar ligados. O modo IA é a parte paga, a partir de US$ 0,70 por hora, sem assinatura. Ele capta o áudio da aba diretamente, funciona com fones de ouvido e é muito mais preciso. O preço cobre o que a transcrição e a edição com IA nos custam. Você pode testá-lo grátis por 30 minutos."
+        },
+        {
           "q": "Como funcionam os créditos?",
           "a": "Compre um pacote de créditos e você receberá uma chave de licença por e-mail. Abra as configurações da extensão, insira a chave e seus créditos são ativados imediatamente. Eles são consumidos segundo a segundo enquanto você transcreve — nada é desperdiçado quando você para."
         },
@@ -489,7 +494,7 @@
   "youtube": {
     "h1": "Transcreva qualquer vídeo do YouTube em tempo real",
     "subtitle": "Obtenha uma transcrição ao vivo e editável de qualquer vídeo do YouTube diretamente no Chrome — sem copiar, colar ou trocar de aba. Modo gratuito incluído.",
-    "answer": "LessonScriptor é uma extensão gratuita do Chrome que transcreve vídeos do YouTube em tempo real. Instale pela Chrome Web Store, abra qualquer vídeo do YouTube, clique no ícone do LessonScriptor para abrir o painel lateral e dê play. A transcrição aparece imediatamente ao lado do vídeo — editável, com destaque e exportável para Markdown ou área de transferência. Funciona no Coursera, Udemy e qualquer outra aba do Chrome, não só no YouTube.",
+    "answer": "LessonScriptor é uma extensão do Chrome com modo gratuito que transcreve vídeos do YouTube em tempo real. Instale pela Chrome Web Store, abra qualquer vídeo do YouTube, clique no ícone do LessonScriptor para abrir o painel lateral e dê play. A transcrição aparece imediatamente ao lado do vídeo — editável, com destaque e exportável para Markdown ou área de transferência. Funciona no Coursera, Udemy e qualquer outra aba do Chrome, não só no YouTube.",
     "methods": {
       "title": "Como obter a transcrição de um vídeo do YouTube — todos os métodos comparados",
       "items": [
@@ -592,12 +597,12 @@
         }
       ]
     },
-    "metaTitle": "Transcrever qualquer vídeo do YouTube em tempo real — extensão Chrome gratuita",
+    "metaTitle": "Transcrever qualquer vídeo do YouTube em tempo real — extensão Chrome com modo gratuito",
     "metaDesc": "Obtenha uma transcrição ao vivo e editável de qualquer vídeo do YouTube no Chrome. Modo gratuito incluído."
   },
   "liveCaptions": {
     "h1": "Legendas ao Vivo para Chrome — Editáveis, Exportáveis, Multilíngues",
-    "subtitle": "Adicione legendas em tempo real e editáveis a qualquer vídeo que você assista no Chrome. Gratuito, privado e funciona em todas as plataformas — não apenas no YouTube.",
+    "subtitle": "Adicione legendas em tempo real e editáveis a qualquer vídeo que você assista no Chrome. Com modo gratuito, privado e funciona em todas as plataformas — não apenas no YouTube.",
     "answer": "O LessonScriptor adiciona legendas de IA ao vivo a qualquer vídeo no Chrome por meio de um painel lateral. Ao contrário das legendas ao vivo integradas do Chrome, elas são totalmente editáveis, exportáveis e funcionam com mais de 14 idiomas — incluindo vocabulário acadêmico que o navegador transcreve errado. Perfeito para aulas no Moodle, SIGAA, AVA ou qualquer plataforma de ensino a distância (EAD).",
     "vsChrome": {
       "title": "LessonScriptor vs as legendas ao vivo integradas do Chrome",
@@ -735,14 +740,14 @@
       ]
     },
     "metaTitle": "Legendas ao Vivo para Chrome — Editáveis, Exportáveis, Multilíngues",
-    "metaDesc": "Adicione legendas em tempo real e editáveis a qualquer vídeo no Chrome. Gratuito, privado e funciona em todas as plataformas.",
+    "metaDesc": "Adicione legendas em tempo real e editáveis a qualquer vídeo no Chrome. Com modo gratuito, privado e funciona em todas as plataformas.",
     "relatedHeading": "Saiba mais sobre legendas ao vivo no Chrome",
     "readMore": "Ler mais"
   },
   "transcribeVideo": {
-    "h1": "Transcrever Vídeo em Texto — Grátis, no Chrome",
+    "h1": "Transcrever Vídeo em Texto — ao Vivo no Chrome, com Modo Gratuito",
     "subtitle": "Transcreva qualquer vídeo do YouTube, gravação de aula ou chamada Zoom em texto em tempo real. Sem upload, sem conta, sem assinatura. Direto no Chrome.",
-    "answer": "A forma mais rápida de transcrever vídeo em texto é o LessonScriptor — uma extensão Chrome gratuita que gera uma transcrição em tempo real enquanto o vídeo toca. Funciona no YouTube, Coursera, Udemy, Zoom e portais universitários como Moodle, Sigaa e AVA. O modo gratuito usa o reconhecimento de fala integrado ao Chrome; o modo IA usa modelos na nuvem do tipo Whisper para maior precisão com sotaques e vocabulário técnico, em 14 idiomas.",
+    "answer": "A forma mais rápida de transcrever vídeo em texto é o LessonScriptor — uma extensão Chrome com modo gratuito que gera uma transcrição em tempo real enquanto o vídeo toca. Funciona no YouTube, Coursera, Udemy, Zoom e portais universitários como Moodle, Sigaa e AVA. O modo gratuito usa o reconhecimento de fala integrado ao Chrome; o modo IA, a partir de US$ 0,70 por hora, usa modelos na nuvem do tipo Whisper para maior precisão com sotaques e vocabulário técnico, em 14 idiomas.",
     "useCases": {
       "title": "Que tipos de vídeos você pode transcrever para texto?",
       "items": [
@@ -793,7 +798,7 @@
       "items": [
         {
           "q": "Como transcrever um vídeo em texto de graça?",
-          "a": "Instale o LessonScriptor (extensão Chrome gratuita). Abra qualquer vídeo no Chrome. Clique no ícone da extensão para abrir o painel lateral. Aperte play — a transcrição começa automaticamente. Exporte o texto em Markdown. O modo gratuito é grátis para sempre sem cadastro."
+          "a": "Instale o LessonScriptor (extensão Chrome com modo gratuito). Abra qualquer vídeo no Chrome. Clique no ícone da extensão para abrir o painel lateral. Aperte play — a transcrição começa automaticamente. Exporte o texto em Markdown. O modo gratuito é grátis para sempre, sem cadastro; ele ouve pelo microfone, então deixe os alto-falantes ligados. O modo IA é pago, a partir de US$ 0,70 por hora, e capta a aba diretamente."
         },
         {
           "q": "Posso converter um arquivo MP4 para texto?",
@@ -833,8 +838,8 @@
         }
       ]
     },
-    "metaTitle": "Transcrever Vídeo em Texto Grátis — ao Vivo no Chrome",
-    "metaDesc": "Transcreva qualquer vídeo em texto em tempo real com IA. Extensão Chrome gratuita — sem upload, sem conta, sem assinatura. +50 plataformas de vídeo.",
+    "metaTitle": "Transcrever Vídeo em Texto Grátis — Modo Gratuito no Chrome",
+    "metaDesc": "Transcreva qualquer vídeo em texto ao vivo no Chrome: YouTube, aulas, Coursera, Zoom. Modo gratuito com seu microfone; modo IA a partir de US$ 0,70/hora, sem assinatura.",
     "relatedHeading": "Saiba mais sobre transcrição de vídeo",
     "readMore": "Ler mais",
     "heroAriaLabel": "Introdução — transcrever vídeo em texto",
@@ -872,7 +877,7 @@
         {
           "tool": "LessonScriptor",
           "method": "Extensão Chrome, transcreve durante a reprodução",
-          "free": "✅ Sim (nível gratuito ilimitado)",
+          "free": "✅ Modo gratuito (microfone, sem limite); modo IA pago",
           "realtime": "✅ Sim"
         },
         {
@@ -905,8 +910,8 @@
   },
   "otterAlt": {
     "h1": "A melhor alternativa ao Otter.ai para estudantes",
-    "subtitle": "Procura uma alternativa ao Otter.ai que funcione no browser, sem assinatura e gratuitamente no dia a dia? Essa é a LessonScriptor.",
-    "answer": "O Otter.ai cobra 17 $/mês e limita os utilizadores gratuitos a 300 minutos por mês — suficiente para cerca de 5 aulas. O LessonScriptor é uma extensão do Chrome com um modo gratuito sem limite mensal e um modo premium que custa ~1 €/hora sem assinatura. Ao contrário do Otter.ai, concebido para reuniões e chamadas Zoom, o LessonScriptor funciona com qualquer vídeo no Chrome: YouTube, Coursera, Udemy, portais universitários como o SIGAA, AVA ou Moodle, e ficheiros de vídeo locais.",
+    "subtitle": "Procura uma alternativa ao Otter.ai que funcione no browser, sem assinatura e com um modo gratuito para o dia a dia? Essa é a LessonScriptor.",
+    "answer": "O Otter.ai cobra 17 $/mês e limita os utilizadores gratuitos a 300 minutos por mês — suficiente para cerca de 5 aulas. O LessonScriptor é uma extensão do Chrome com um modo gratuito sem limite mensal e um modo IA pago a partir de 0,70 $/hora, sem assinatura. Ao contrário do Otter.ai, concebido para reuniões e chamadas Zoom, o LessonScriptor funciona com qualquer vídeo no Chrome: YouTube, Coursera, Udemy, portais universitários como o SIGAA, AVA ou Moodle, e ficheiros de vídeo locais.",
     "whenToUse": {
       "title": "Quando usar Otter.ai em vez de LessonScriptor?",
       "otter": {
@@ -922,8 +927,8 @@
         "heading": "Usa o LessonScriptor se…",
         "items": [
           "Precisas de transcrever aulas em vídeo no YouTube, Coursera, Udemy ou portais universitários como SIGAA, AVA ou Moodle",
-          "Queres uma ferramenta gratuita sem limite mensal de minutos",
-          "Preferes pagar por uso (~1 €/h) em vez de uma assinatura mensal fixa",
+          "Queres um modo gratuito sem limite mensal de minutos",
+          "Preferes pagar por uso (a partir de 0,70 $/h) em vez de uma assinatura mensal fixa",
           "Precisas de transcrever em mais de 14 idiomas, não só em inglês",
           "Queres editar e destacar a transcrição enquanto o vídeo é reproduzido"
         ]
@@ -986,7 +991,7 @@
           "~20 $/mês contínuo",
           "~14 $/mês contínuo",
           "~12 $/mês contínuo",
-          "~12 € no total"
+          "12 $ no total (pacote de 15 h)"
         ],
         [
           "Privacidade (áudio)",
@@ -1001,7 +1006,7 @@
       "items": [
         {
           "q": "Qual é a melhor alternativa gratuita ao Otter.ai?",
-          "a": "O LessonScriptor é a melhor alternativa gratuita ao Otter.ai para estudantes. O seu modo gratuito é gratuito para sempre, sem limite mensal de minutos — utiliza o teu microfone para captar o áudio de qualquer vídeo no Chrome. Sem assinatura, sem necessidade de registo."
+          "a": "O LessonScriptor é a melhor alternativa gratuita ao Otter.ai para estudantes. O seu modo gratuito é gratuito para sempre, sem limite mensal de minutos — utiliza o teu microfone para captar o áudio de qualquer vídeo no Chrome. Sem assinatura, sem necessidade de registo. Precisa dos altifalantes ligados; para usar auscultadores, o modo IA custa a partir de 0,70 $/hora."
         },
         {
           "q": "Existe uma versão gratuita do Otter.ai?",
@@ -1009,7 +1014,7 @@
         },
         {
           "q": "Quais são as principais diferenças entre Otter.ai e LessonScriptor?",
-          "a": "O Otter.ai é concebido para transcrição de reuniões — Zoom, Google Meet, Teams. O LessonScriptor é concebido para transcrição de vídeos no Chrome — YouTube, Coursera, Udemy, portais universitários como SIGAA e AVA. O Otter.ai requer assinatura para uso regular; o modo gratuito do LessonScriptor não tem limite, e o Premium é pago por uso (~1 €/h)."
+          "a": "O Otter.ai é concebido para transcrição de reuniões — Zoom, Google Meet, Teams. O LessonScriptor é concebido para transcrição de vídeos no Chrome — YouTube, Coursera, Udemy, portais universitários como SIGAA e AVA. O Otter.ai requer assinatura para uso regular; o modo gratuito do LessonScriptor não tem limite, e o modo IA é pago por uso (a partir de 0,70 $/h)."
         },
         {
           "q": "O LessonScriptor transcreve reuniões do Zoom?",
@@ -1017,12 +1022,12 @@
         },
         {
           "q": "Vale a pena o Otter.ai para estudantes?",
-          "a": "O nível gratuito do Otter.ai (300 min/mês) é suficiente para uso leve, mas a maioria dos estudantes com mais de 5 horas de aulas por semana atingirá o limite. A 17 $/mês, é caro para o orçamento de um estudante. O modo gratuito do LessonScriptor cobre o uso diário regular sem limite, e o modo Premium (~1 €/h) é mais rentável para necessidades pontuais de alta precisão."
+          "a": "O nível gratuito do Otter.ai (300 min/mês) é suficiente para uso leve, mas a maioria dos estudantes com mais de 5 horas de aulas por semana atingirá o limite. A 17 $/mês, é caro para o orçamento de um estudante. O modo gratuito do LessonScriptor cobre o uso diário regular sem limite, e o modo IA (a partir de 0,70 $/h) é mais rentável para necessidades pontuais de alta precisão."
         }
       ]
     },
-    "metaTitle": "Melhor alternativa ao Otter.ai para estudantes — grátis, sem assinatura",
-    "metaDesc": "LessonScriptor é a melhor alternativa gratuita ao Otter.ai para estudantes. Sem limite mensal, funciona com qualquer vídeo no Chrome."
+    "metaTitle": "Melhor alternativa ao Otter.ai para estudantes — modo grátis, sem assinatura",
+    "metaDesc": "LessonScriptor é a melhor alternativa ao Otter.ai para estudantes: modo gratuito sem limite mensal, qualquer vídeo no Chrome, modo IA a partir de 0,70 $/h."
   },
   "blog": {
     "hub": {
@@ -1178,7 +1183,7 @@
         },
         {
           "q": "Existe uma ferramenta gratuita de tomada de notas para estudantes com TDAH?",
-          "a": "O modo gratuito do LessonScriptor é completamente gratuito sem limite mensal de minutos. Utiliza a Web Speech API para transcrever o áudio do seu microfone — capturando qualquer vídeo reproduzido no Chrome. Sem registo, sem subscrição, sem cartão de crédito. O modo Premium adiciona precisão de IA na nuvem para discurso técnico ou com sotaque, a cerca de 0,60 € por hora."
+          "a": "O modo gratuito do LessonScriptor é completamente gratuito sem limite mensal de minutos. Utiliza a Web Speech API para transcrever o áudio do seu microfone — capturando qualquer vídeo reproduzido no Chrome. Sem registo, sem subscrição, sem cartão de crédito. O modo IA, pago, adiciona precisão de IA na nuvem para discurso técnico ou com sotaque, a partir de US$ 0,70 por hora."
         }
       ]
     },
@@ -1189,12 +1194,12 @@
   },
   "forTeachers": {
     "metaTitle": "LessonScriptor para Professores: Compartilhe Cada Aula em Texto",
-    "metaDesc": "Extensão gratuita do Chrome para professores. Transcreva uma aula ao vivo ou gravada, entregue aos alunos uma transcrição editável e releia sua própria aula para melhorar.",
+    "metaDesc": "Extensão do Chrome para professores, com modo gratuito. Transcreva uma aula ao vivo ou gravada, entregue aos alunos uma transcrição editável e releia sua própria aula para melhorar.",
     "hero": {
       "eyebrow": "Ferramentas para Professores",
       "h1": "LessonScriptor para Professores",
       "subtitle": "Você já diz tudo o que seus alunos precisam ouvir. O LessonScriptor anota enquanto você dá aula, então toda aula termina com uma transcrição que você pode compartilhar, e que você mesmo pode reler.",
-      "answer": "O LessonScriptor é uma extensão gratuita do Chrome para professores que transcreve qualquer aula reproduzida em uma aba do Chrome: uma aula ao vivo no Zoom ou Google Meet, uma gravação, um vídeo do YouTube que você passou de tarefa. Funciona em um painel lateral, não precisa de conta e exporta um arquivo de texto editável com um clique.",
+      "answer": "O LessonScriptor é uma extensão do Chrome para professores, com modo gratuito, que transcreve qualquer aula reproduzida em uma aba do Chrome: uma aula ao vivo no Zoom ou Google Meet, uma gravação, um vídeo do YouTube que você passou de tarefa. Funciona em um painel lateral, não precisa de conta e exporta um arquivo de texto editável com um clique.",
       "cta": "Instalar grátis - Extensão do Chrome"
     },
     "problems": {
@@ -1329,6 +1334,15 @@
     "eyebrow": "Guia do utilizador",
     "h1": "Como usar o LessonScriptor",
     "subtitle": "Tudo o que precisa para começar e tirar o máximo partido de cada funcionalidade.",
+    "pricingBox": {
+      "heading": "O que é grátis e o que é pago",
+      "freeLabel": "Modo gratuito (Modo Microfone)",
+      "freeBody": "Grátis para sempre: sem conta e sem limite mensal. Usa o seu microfone e o reconhecimento de voz do Chrome, então os alto-falantes precisam estar ligados. Não funciona com fones de ouvido.",
+      "aiLabel": "Modo IA (Áudio de Aba)",
+      "aiBody": "Pago, a partir de US$ 0,70 por hora, sem assinatura, e as horas nunca expiram. Capta o áudio da aba diretamente, funciona com fones de ouvido e é muito mais preciso. O preço cobre o que a transcrição e a edição com IA nos custam. Teste grátis por 30 minutos, sem cadastro.",
+      "magicLabel": "Mágica",
+      "magicBody": "Formatar, Limpar, Organizar, Anotações e prompts personalizados. Incluída nas horas de IA e no teste grátis, sem gastar suas horas."
+    },
     "quickstartHeading": "Comece em 5 minutos",
     "quickstartSteps": [
       "Instale o LessonScriptor na Chrome Web Store (gratuito, sem registo).",
@@ -1339,7 +1353,7 @@
     ],
     "modesHeading": "Modos de transcrição",
     "tabAudioHeading": "Áudio de Aba — Normal e Optimal",
-    "tabAudioBody": "O Áudio de Aba captura diretamente o som emitido pela aba do browser — sem microfone. Funciona em qualquer vídeo desde que o vídeo tenha som. O volume do computador pode estar em zero; o vídeo em si não deve estar em silêncio. O Áudio de Aba requer uma chave de licença (comprada via Stripe — pagamento único, sem expiração).\n\nO modo Normal envia áudio em blocos de 10 segundos. O modo Optimal envia blocos de 30 segundos, dando à IA mais contexto para uma precisão ligeiramente superior. Para a maioria dos casos, Normal oferece o melhor equilíbrio entre velocidade e precisão.",
+    "tabAudioBody": "O Áudio de Aba captura diretamente o som emitido pela aba do browser — sem microfone. Funciona em qualquer vídeo desde que o vídeo tenha som. O volume do computador pode estar em zero; o vídeo em si não deve estar em silêncio. O Áudio de Aba é o modo IA pago, a partir de US$ 0,70 por hora: 5 h por US$ 5, 15 h por US$ 12 ou 30 h por US$ 21, com pagamento único via Stripe, sem assinatura, e as horas nunca expiram. Você recebe por e-mail uma chave de licença para colar na extensão. Antes, você pode testá-lo grátis por 30 minutos.\n\nO modo Normal envia áudio em blocos de 10 segundos. O modo Optimal envia blocos de 30 segundos, dando à IA mais contexto para uma precisão ligeiramente superior. Para a maioria dos casos, Normal oferece o melhor equilíbrio entre velocidade e precisão.",
     "tabAudioNote": "Funciona por detrás de paywalls, cursos privados e portais universitários protegidos — se conseguir reproduzir, o LessonScriptor consegue transcrever.",
     "micModeHeading": "Modo Microfone",
     "micModeBody": "O Modo Microfone usa o microfone do seu dispositivo para captar o áudio dos altifalantes. É completamente gratuito, sem licença necessária. O som do computador deve estar ativado a um volume razoável. Atenção: o microfone também vai captar a sua voz e quaisquer ruídos de fundo — um ambiente silencioso é o ideal.",
@@ -1439,6 +1453,10 @@
       {
         "id": "not_needed",
         "label": "Não preciso mais / só estava testando"
+      },
+      {
+        "id": "expected_free",
+        "label": "Achei que era totalmente grátis"
       },
       {
         "id": "other",
