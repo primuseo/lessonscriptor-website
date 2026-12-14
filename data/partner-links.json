@@ -1,0 +1,14 @@
+{
+  "_rule": "Links we promised to another site in a link exchange. Never remove or change one, and never let a redesign, a rewrite or a new content file drop it: `npm run build` runs scripts/check-partner-links.mjs first and fails (so the Coolify deploy stops) if a listed content file no longer links to its URL with its anchor. Only Pierre can end an agreement; then delete the entry here and tell the partner.",
+  "links": [
+    {
+      "page": "https://lessonscriptor.com/de/blog/bester-ki-notizenassistent-vorlesungen",
+      "file": "content/blog/ai-note-taker-for-lectures/de.json",
+      "url": "https://academycon.de/ratgeber/ki-mitschrift-vorlesung/",
+      "anchor": "Academycon",
+      "partner": "Academycon GmbH (Lionel Hasse)",
+      "agreed": "2026-12-14",
+      "theirSide": "Academycon adds LessonScriptor (anchor LessonScriptor -> https://lessonscriptor.com/de) to https://academycon.de/ratgeber/ki-mitschrift-vorlesung/, section « Welche kostenlosen Wege gibt es? »"
+    }
+  ]
+}
