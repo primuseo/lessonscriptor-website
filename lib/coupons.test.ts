@@ -1,6 +1,7 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest'
 import {
   normalizeCouponCode,
+  normalizeStoredLocale,
   encodeClientReferenceId,
   parseClientReferenceId,
   effectivePackPricing,
@@ -41,6 +42,14 @@ describe('coupon code helpers', () => {
     expect(parseClientReferenceId('fr__2027newyear')).toEqual({ locale: 'fr', couponCode: '2027NEWYEAR' })
     expect(parseClientReferenceId('de__bad code!')).toEqual({ locale: 'de', couponCode: null })
     expect(parseClientReferenceId(undefined)).toEqual({ locale: 'en', couponCode: null })
+  })
+
+  it('normalizes supported user locales and rejects unsupported values', () => {
+    expect(normalizeStoredLocale('FR')).toBe('fr')
+    expect(normalizeStoredLocale(' pt ')).toBe('pt')
+    expect(normalizeStoredLocale('xx')).toBeNull()
+    expect(normalizeStoredLocale('')).toBeNull()
+    expect(normalizeStoredLocale(undefined)).toBeNull()
   })
 
   it('recalculates total hours and effective per-hour price for bonus coupons', () => {
@@ -239,6 +248,7 @@ describe('redeemCouponAtomic', () => {
       email: 'Student@Example.com ',
       referenceId: 'redeem:BLOG5:student@example.com',
       txType: 'coupon_gift',
+      locale: 'FR',
     })
 
     expect(res).toEqual({
@@ -249,10 +259,12 @@ describe('redeemCouponAtomic', () => {
       isNewUser: false,
     })
 
-    // Ensure total_seconds_purchased is never incremented on conflict
+    // Ensure total_seconds_purchased is never incremented on conflict and normalized locale is saved
     const upsertQuery = (sql.mock.calls[3][0] as readonly string[]).join(' ')
     expect(upsertQuery).toContain('total_seconds_purchased')
     expect(upsertQuery).not.toMatch(/total_seconds_purchased\s*=\s*users\.total_seconds_purchased\s*\+/)
+    expect(upsertQuery).toContain('locale')
+    expect(sql.mock.calls[3].slice(1)).toContain('fr')
   })
 
   it('returns unavailable when slot claim matches no coupon', async () => {

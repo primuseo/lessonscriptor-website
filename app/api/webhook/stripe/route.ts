@@ -3,7 +3,7 @@ import Stripe from 'stripe';
 import crypto from 'crypto';
 import { getDb } from '@/lib/db';
 import { sendWelcomeEmail, sendRepeatPurchaseEmail } from '@/lib/welcome-email';
-import { parseClientReferenceId, redeemCouponAtomic } from '@/lib/coupons';
+import { parseClientReferenceId, redeemCouponAtomic, normalizeStoredLocale } from '@/lib/coupons';
 
 function secondsForPaymentLink(paymentLinkId: string): number | null {
   const map: Record<string, number> = {
@@ -19,7 +19,8 @@ async function addCredits(
   email: string,
   seconds: number,
   referenceId: string,
-  licenseKey: string
+  licenseKey: string,
+  storedLocale: string | null
 ): Promise<boolean> {
   // Idempotency gate: record the transaction FIRST, ON CONFLICT DO NOTHING on a
   // duplicate/concurrent delivery of the same session id.
@@ -34,12 +35,13 @@ async function addCredits(
   }
 
   await sql`
-    INSERT INTO users (email, credits_seconds_remaining, total_seconds_purchased, license_key)
-    VALUES (${email}, ${seconds}, ${seconds}, ${licenseKey})
+    INSERT INTO users (email, credits_seconds_remaining, total_seconds_purchased, license_key, locale)
+    VALUES (${email}, ${seconds}, ${seconds}, ${licenseKey}, ${storedLocale})
     ON CONFLICT (email) DO UPDATE
       SET credits_seconds_remaining = users.credits_seconds_remaining + ${seconds},
           total_seconds_purchased   = users.total_seconds_purchased   + ${seconds},
           license_key               = COALESCE(users.license_key, ${licenseKey}),
+          locale                    = COALESCE(${storedLocale}, users.locale),
           credits_last_updated      = NOW()
   `;
 
@@ -108,8 +110,9 @@ export async function POST(request: NextRequest) {
   `;
   const licenseKey = existingUser[0]?.license_key ?? crypto.randomUUID();
 
-  const applied = await addCredits(sql, email, seconds, sessionId, licenseKey);
   const { locale, couponCode } = parseClientReferenceId(session.client_reference_id);
+  const storedLocale = normalizeStoredLocale(locale);
+  const applied = await addCredits(sql, email, seconds, sessionId, licenseKey, storedLocale);
   console.log(`[Stripe Webhook] checkout.session.completed: +${seconds}s for ${email} (session ${sessionId}), applied=${applied}`);
 
   if (applied) {
@@ -122,6 +125,7 @@ export async function POST(request: NextRequest) {
           email,
           referenceId: `promo:${sessionId}`,
           txType: 'promo_bonus',
+          locale: storedLocale,
         });
         if (promo.applied) {
           bonusHours = promo.hours;

@@ -1,5 +1,13 @@
 export const COUPON_CODE_RE = /^[A-Z0-9_-]{3,32}$/
 
+export const SUPPORTED_USER_LOCALES = ['en', 'fr', 'es', 'de', 'pt', 'it', 'zh'] as const
+
+export function normalizeStoredLocale(raw: unknown): string | null {
+  if (typeof raw !== 'string') return null
+  const normalized = raw.trim().toLowerCase()
+  return (SUPPORTED_USER_LOCALES as readonly string[]).includes(normalized) ? normalized : null
+}
+
 export function normalizeCouponCode(raw: unknown): string | null {
   if (typeof raw !== 'string') return null
   const normalized = raw.trim().toUpperCase()

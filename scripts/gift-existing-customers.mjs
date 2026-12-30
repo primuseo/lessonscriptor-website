@@ -379,6 +379,7 @@ async function main() {
         u.license_key,
         u.unsubscribed,
         u.is_unlimited,
+        u.locale AS stored_locale,
         EXISTS (
           SELECT 1 FROM credit_transactions g
           WHERE g.reference_id = ${CAMPAIGN_ID + ':'} || LOWER(TRIM(u.email))
@@ -394,10 +395,13 @@ async function main() {
     const eligible = rows
       .filter((r) => !isInternalOrPlaceholderEmail(r.email))
       .map((r) => {
+        const stored = typeof r.stored_locale === 'string' && GIFT_LOCALES.includes(r.stored_locale)
+          ? r.stored_locale
+          : null
         const hint = localeHints.get(r.email)
         return {
           ...r,
-          locale: inferLocaleFromCustomer({ email: r.email, country: hint?.country, city: hint?.city }),
+          locale: stored ?? inferLocaleFromCustomer({ email: r.email, country: hint?.country, city: hint?.city }),
         }
       })
 

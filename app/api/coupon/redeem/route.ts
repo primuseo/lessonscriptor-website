@@ -63,6 +63,7 @@ export async function POST(request: NextRequest) {
       email: rawEmail,
       referenceId: `redeem:${code}:${rawEmail}`,
       txType: 'coupon_gift',
+      locale: typeof body?.locale === 'string' ? body.locale : null,
     })
 
     if (!redeemed.applied) {

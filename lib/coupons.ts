@@ -2,6 +2,8 @@ import crypto from 'crypto'
 import type { getDb } from './db'
 import {
   COUPON_CODE_RE,
+  SUPPORTED_USER_LOCALES,
+  normalizeStoredLocale,
   normalizeCouponCode,
   encodeClientReferenceId,
   parseClientReferenceId,
@@ -10,6 +12,8 @@ import {
 
 export {
   COUPON_CODE_RE,
+  SUPPORTED_USER_LOCALES,
+  normalizeStoredLocale,
   normalizeCouponCode,
   encodeClientReferenceId,
   parseClientReferenceId,
@@ -51,6 +55,7 @@ export type RedeemCouponArgs = {
   email: string
   referenceId: string
   txType: 'promo_bonus' | 'coupon_gift'
+  locale?: string | null
 }
 
 export type RedeemCouponResult =
@@ -145,7 +150,7 @@ export async function getActiveExtensionPromo(sql: SqlClient, now: Date = new Da
 
 export async function redeemCouponAtomic(
   sql: SqlClient,
-  { code: rawCode, expectedKind, email: rawEmail, referenceId, txType }: RedeemCouponArgs
+  { code: rawCode, expectedKind, email: rawEmail, referenceId, txType, locale }: RedeemCouponArgs
 ): Promise<RedeemCouponResult> {
   const code = normalizeCouponCode(rawCode)
   const email = rawEmail.trim().toLowerCase()
@@ -213,12 +218,14 @@ export async function redeemCouponAtomic(
 
   // Step 4: Grant credits without touching total_seconds_purchased (never count free/bonus hours as sales).
   const generatedKey = crypto.randomUUID()
+  const storedLocale = normalizeStoredLocale(locale)
   const upserted = await sql`
-    INSERT INTO users (email, credits_seconds_remaining, total_seconds_purchased, license_key)
-    VALUES (${email}, ${seconds}, 0, ${generatedKey})
+    INSERT INTO users (email, credits_seconds_remaining, total_seconds_purchased, license_key, locale)
+    VALUES (${email}, ${seconds}, 0, ${generatedKey}, ${storedLocale})
     ON CONFLICT (email) DO UPDATE
       SET credits_seconds_remaining = users.credits_seconds_remaining + ${seconds},
           license_key               = COALESCE(users.license_key, ${generatedKey}),
+          locale                    = COALESCE(${storedLocale}, users.locale),
           credits_last_updated      = NOW()
     RETURNING license_key, (xmax = 0) AS is_new_user
   `

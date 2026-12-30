@@ -242,4 +242,32 @@ describe('POST /api/webhook/stripe', () => {
     expect(arg.licenseKey).toBe('existing-key')
     expect(arg.bonusHours).toBeUndefined()
   })
+
+  it('persists normalized locale on users upsert and stores null for unknown locales', async () => {
+    constructEventMock.mockReturnValue(
+      checkoutSessionCompletedEvent({ id: 'cs_test_fr', client_reference_id: 'fr' })
+    )
+    sqlMock
+      .mockResolvedValueOnce([])
+      .mockResolvedValueOnce([])
+      .mockResolvedValueOnce([{ id: 1 }])
+      .mockResolvedValueOnce([])
+
+    expect((await POST(req('{}'))).status).toBe(200)
+    expect(sqlMock.mock.calls[3].flat()).toContain('fr')
+
+    sqlMock.mockReset()
+    constructEventMock.mockReturnValue(
+      checkoutSessionCompletedEvent({ id: 'cs_test_xx', client_reference_id: 'xx' })
+    )
+    sqlMock
+      .mockResolvedValueOnce([])
+      .mockResolvedValueOnce([])
+      .mockResolvedValueOnce([{ id: 2 }])
+      .mockResolvedValueOnce([])
+
+    expect((await POST(req('{}'))).status).toBe(200)
+    expect(sqlMock.mock.calls[3].slice(1)).toContain(null)
+    expect(sqlMock.mock.calls[3].slice(1)).not.toContain('xx')
+  })
 })
