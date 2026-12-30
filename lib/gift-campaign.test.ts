@@ -37,7 +37,7 @@ describe('gift-campaign helpers', () => {
     expect(subject).toContain('5 free AI hours')
     expect(text).toContain('2027NEWYEAR')
     expect(html).toContain('2027NEWYEAR')
-    expect(text).toContain('https://lessonscriptor.com/en/?coupon=2027NEWYEAR#pricing')
+    expect(text).toContain('https://lessonscriptor.com/en?coupon=2027NEWYEAR#pricing')
     expect(text).toContain('https://chromewebstore.google.com/detail/lessonscriptor/apofgfejefeeepabfbaabdijnokbpcgp')
     expect(html).toContain('https://chromewebstore.google.com/detail/lessonscriptor/apofgfejefeeepabfbaabdijnokbpcgp')
     expect(html).not.toContain('<tag>')

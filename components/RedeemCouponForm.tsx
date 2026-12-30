@@ -125,7 +125,7 @@ export default function RedeemCouponForm({ locale, copy }: Props) {
                   .replace('{hours}', String(purchaseRedirect.hours))}
               </p>
               <a
-                href={`/${locale}/?coupon=${encodeURIComponent(purchaseRedirect.code)}#pricing`}
+                href={`/${locale}?coupon=${encodeURIComponent(purchaseRedirect.code)}#pricing`}
                 className="font-semibold text-accent underline underline-offset-4"
               >
                 {copy.purchaseOnlyLink}

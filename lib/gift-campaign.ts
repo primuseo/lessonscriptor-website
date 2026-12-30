@@ -6,7 +6,7 @@ export const FRIEND_COUPON_CODE = '2027NEWYEAR'
 
 const SITE_URL = 'https://lessonscriptor.com'
 const CHROME_STORE_URL = 'https://chromewebstore.google.com/detail/lessonscriptor/apofgfejefeeepabfbaabdijnokbpcgp'
-const FRIEND_OFFER_URL = `${SITE_URL}/en/?coupon=${FRIEND_COUPON_CODE}#pricing`
+const FRIEND_OFFER_URL = `${SITE_URL}/en?coupon=${FRIEND_COUPON_CODE}#pricing`
 
 const INTERNAL_DOMAINS = new Set([
   'primuseo.com',

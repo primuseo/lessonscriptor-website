@@ -69,7 +69,7 @@ export default function OffersPromoBanner({ locale, copy }: Props) {
             {promo.code}
           </code>
           <a
-            href={`/${locale}/?coupon=${encodeURIComponent(promo.code)}#pricing`}
+            href={`/${locale}?coupon=${encodeURIComponent(promo.code)}#pricing`}
             className="inline-block bg-[#D4A017] hover:bg-[#c59313] text-[#1a1714] font-bold text-sm px-6 py-3 rounded-full no-underline transition-colors whitespace-nowrap"
           >
             {copy.cta}
