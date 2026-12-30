@@ -23,12 +23,17 @@ export async function GET(request: NextRequest) {
 
   const sql = getDb();
   const rows = await sql`
-    SELECT u.license_key
+    SELECT u.license_key, bonus.seconds AS bonus_seconds
     FROM credit_transactions ct
     JOIN users u ON u.email = ct.user_email
+    LEFT JOIN credit_transactions bonus
+      ON bonus.reference_id = ${`promo:${sessionId}`}
     WHERE ct.reference_id = ${sessionId}
     LIMIT 1
   `;
 
-  return NextResponse.json({ licenseKey: rows[0]?.license_key ?? null });
+  const bonusSeconds = rows[0]?.bonus_seconds != null ? Number(rows[0].bonus_seconds) : 0;
+  const bonusHours = bonusSeconds > 0 ? Math.round(bonusSeconds / 3600) : null;
+
+  return NextResponse.json({ licenseKey: rows[0]?.license_key ?? null, bonusHours });
 }

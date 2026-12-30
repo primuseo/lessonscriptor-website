@@ -6,7 +6,7 @@ vi.mock('resend', () => ({
   Resend: vi.fn(function (this: any) { this.emails = { send: sendMock } }),
 }))
 
-import { sendWelcomeEmail, sendRepeatPurchaseEmail } from '@/lib/welcome-email'
+import { sendWelcomeEmail, sendRepeatPurchaseEmail, sendCouponGiftEmail } from '@/lib/welcome-email'
 
 beforeEach(() => {
   sendMock.mockReset().mockResolvedValue({ error: null })
@@ -71,5 +71,17 @@ describe('sendRepeatPurchaseEmail', () => {
     await expect(
       sendRepeatPurchaseEmail({ email: 'a@b.com', name: 'X', locale: 'en', licenseKey: 'key-1' })
     ).rejects.toThrow()
+  })
+})
+
+describe('sendCouponGiftEmail', () => {
+  it('sends once with the correct envelope', async () => {
+    await sendCouponGiftEmail({ email: 'reader@example.com', locale: 'en', licenseKey: 'gift-123', hours: 5, code: 'READER5' })
+    expect(sendMock).toHaveBeenCalledTimes(1)
+    const arg = sendMock.mock.calls[0][0]
+    expect(arg.to).toBe('reader@example.com')
+    expect(arg.subject).toContain('5 free AI hours')
+    expect(arg.text).toContain('gift-123')
+    expect(arg.text).toContain('READER5')
   })
 })

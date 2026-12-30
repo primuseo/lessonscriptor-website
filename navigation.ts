@@ -81,6 +81,15 @@ export const routing = defineRouting({
     '/onboarding': '/onboarding',
     '/whats-new': '/whats-new',
     '/thank-you': '/thank-you',
+    '/offers': {
+      en: '/offers',
+      fr: '/offres',
+      es: '/ofertas',
+      pt: '/ofertas',
+      de: '/angebote',
+      it: '/offerte',
+      zh: '/offers',
+    },
   },
 })
 

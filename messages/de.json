@@ -46,7 +46,8 @@
     "guide": "Benutzerhandbuch",
     "copyright": "© 2026 LessonScriptor",
     "tagline": "Hören Sie auf zu schreiben. Fangen Sie an zu lernen.",
-    "blog": "Blog"
+    "blog": "Blog",
+    "offers": "Angebote & Gutscheine"
   },
   "home": {
     "meta": {
@@ -365,6 +366,24 @@
         ],
         "honestNote": "Sie transkribieren mehr als 30 Stunden im Monat? Dann kann ein unbegrenztes Abo wie TurboScribe günstiger sein. LessonScriptor ist für Studierende gemacht, die in vorlesungsfreien Monaten nichts zahlen wollen.",
         "sources": "Monatliche Listenpreise in USD, geprüft im Oktober 2026 auf otter.ai, notta.ai und turboscribe.ai. Preise der Wettbewerber können sich ändern. Otter.ai, Notta und TurboScribe sind Marken ihrer jeweiligen Inhaber."
+      },
+      "coupon": {
+        "toggle": "Gutscheincode vorhanden?",
+        "placeholder": "CODE EINGEBEN",
+        "apply": "Einlösen",
+        "checking": "Wird geprüft…",
+        "applied": "{code} aktiv — +{hours} Std. Bonus auf jedes Paket",
+        "clear": "Code entfernen",
+        "bonusBadge": "+{hours} Std. Bonus",
+        "freeCodeHint": "{code} ist ein Geschenkcode für kostenlose Stunden (+{hours} Std.). Hier einlösen:",
+        "freeCodeLink": "Geschenkcode einlösen →",
+        "errors": {
+          "not_found": "Dieser Gutscheincode wurde nicht gefunden.",
+          "inactive": "Dieser Gutscheincode ist nicht mehr aktiv.",
+          "expired": "Dieser Gutscheincode ist abgelaufen.",
+          "exhausted": "Dieser Gutscheincode wurde bereits vollständig eingelöst.",
+          "error": "Der Code konnte gerade nicht geprüft werden. Bitte erneut versuchen."
+        }
       }
     },
     "quickstart": {
@@ -1227,7 +1246,8 @@
       }
     ],
     "onboardingCTA": "Vollständige Anleitung lesen",
-    "onboardingDesc": "Erfahren Sie alle Funktionen, Einstellungen und Tipps in der LessonScriptor-Anleitung."
+    "onboardingDesc": "Erfahren Sie alle Funktionen, Einstellungen und Tipps in der LessonScriptor-Anleitung.",
+    "bonusApplied": "✓ +{hours} Bonus-KI-Std. gutgeschrieben"
   },
   "onboarding": {
     "metaTitle": "So verwenden Sie LessonScriptor — Vollständige Anleitung",
@@ -1707,5 +1727,87 @@
     },
     "relatedHeading": "Leitfäden zum Transkribieren und Lernen mit Vorlesungen",
     "readMore": "Mehr lesen"
+  },
+  "offers": {
+    "metaTitle": "Angebote, Gutscheine & Studenten-Vorteile",
+    "metaDesc": "Offizielle LessonScriptor-Gutscheincodes, KI-Bonusstunden, Einlösung von Partner-Codes und kostenloser Zugang für Studierende und Barrierefreiheit.",
+    "eyebrow": "Offizielle Angebote",
+    "h1": "Angebote, Gutscheine & Studenten-Vorteile",
+    "subtitle": "Die einzige offizielle Seite für LessonScriptor-Aktionscodes, Partner-Geschenke und kostenlose KI-Stunden für die Community.",
+    "honestNote": "Der Mic-Modus (Mikrofon) ist dauerhaft kostenlos, ohne Konto und ohne Monatslimit. Der KI-Modus (Tab-Audio, funktioniert mit Kopfhörern, inkl. Magic) kostet ab 0,70 $/Stunde ohne Abo – mit 30 Minuten kostenlosem Test.",
+    "promo": {
+      "badge": "Aktuelle Saisonaktion",
+      "heading": "+{hours} Bonus-KI-Stunden auf jedes Paket",
+      "body": "Nutzen Sie den Code {code} bei den Preisen und erhalten Sie +{hours} zusätzliche KI-Stunden auf jedes Einmalpaket (5, 15 oder 30 Std.). Stunden verfallen nie. Einmal pro E-Mail.",
+      "expires": "Gültig bis {date}",
+      "cta": "Code anwenden & Pakete ansehen →"
+    },
+    "redeem": {
+      "heading": "Geschenk- oder Partnercode einlösen",
+      "subtitle": "Sie haben einen Code für kostenlose Stunden von einer Lehrkraft, einem Newsletter, einem YouTube-Kanal oder einer Community? Geben Sie ihn unten ein und wir senden Ihnen den Schlüssel sofort per E-Mail.",
+      "codeLabel": "Geschenkcode",
+      "codePlaceholder": "Z. B. PARTNER5H",
+      "emailLabel": "Ihre E-Mail",
+      "emailPlaceholder": "sie@beispiel.de",
+      "submit": "Kostenlose KI-Stunden anfordern",
+      "submitting": "Wird eingelöst…",
+      "successTitle": "Ihre {hours} kostenlosen KI-Stunden sind unterwegs",
+      "successBody": "Prüfen Sie Ihren Posteingang (und vorsichtshalber den Spam-Ordner). Fügen Sie den Schlüssel in den Einstellungen von LessonScriptor ein.",
+      "purchaseOnlyHint": "{code} gibt Ihnen +{hours} Bonus-KI-Stunden beim Kauf eines Pakets – wenden Sie ihn direkt bei den Preisen an.",
+      "purchaseOnlyLink": "Mit diesem Code zu den Preisen →",
+      "errors": {
+        "invalid_code": "Bitte geben Sie einen gültigen Code ein (Buchstaben, Ziffern, Bindestrich oder Unterstrich).",
+        "invalid_email": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+        "already_redeemed": "Diese E-Mail-Adresse hat diesen Code bereits eingelöst.",
+        "coupon_unavailable": "Dieser Code ist ungültig, abgelaufen oder aufgebraucht.",
+        "rate_limited": "Zu viele Versuche. Bitte warten Sie eine Minute.",
+        "email_failed": "Ihre Stunden wurden verbucht, aber der E-Mail-Versand schlug fehl. Bitte kontaktieren Sie den Support mit Ihrem Code.",
+        "generic": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
+      }
+    },
+    "community": {
+      "heading": "Studierende, Beratungsstellen & Creator",
+      "subtitle": "Wir sind ein Zwei-Personen-Team und halten unsere KI-Kosten niedrig genug, um Stunden dort zu verschenken, wo sie wirklich helfen.",
+      "items": [
+        {
+          "tag": "Immer kostenlos",
+          "title": "Mic-Modus + 30 Min. KI-Test",
+          "desc": "Kein Code nötig: Der Mic-Modus hat kein Monatslimit und kein Konto, und jeder neue Browser erhält 30 kostenlose Minuten KI-Modus inkl. Magic."
+        },
+        {
+          "tag": "Studium & Barrierefreiheit",
+          "title": "Härtefall- & Nachteilsausgleich",
+          "desc": "Knappes Budget oder Kontakt zu einer universitären Beratungsstelle für Barrierefreiheit? Schreiben Sie uns – wir richten gerne kostenlose KI-Stunden ein."
+        },
+        {
+          "tag": "Lehrende & Creator",
+          "title": "Eigene Codes für Ihre Community",
+          "desc": "Sie betreiben einen Lernblog, Newsletter, YouTube-Kanal oder Kurs? Fragen Sie nach einem limitierten Code mit kostenlosen KI-Stunden – ohne Verpflichtungen."
+        }
+      ],
+      "contactCta": "Stunden oder Community-Code anfragen",
+      "installCta": "Im Chrome Web Store installieren"
+    },
+    "faq": {
+      "heading": "Fragen zu Angeboten",
+      "items": [
+        {
+          "q": "Gibt es einen LessonScriptor-Gutscheincode?",
+          "a": "Ja – aktive Aktionen stehen direkt oben auf dieser Seite und erscheinen automatisch in der Kopfzeile der LessonScriptor-Erweiterung. Wir verteilen keine geheimen Codes an Gutscheinportale."
+        },
+        {
+          "q": "Gibt es einen Studentenrabatt?",
+          "a": "Der Mic-Modus ist dauerhaft kostenlos. Unsere Einmalpakete starten bei 5 $ (0,70 $/Stunde beim 30-Std.-Paket). Studierende in finanzieller Notlage oder über Beratungsstellen erhalten auf Anfrage kostenlose KI-Stunden."
+        },
+        {
+          "q": "Wie löse ich einen Geschenk- oder Partnercode ein?",
+          "a": "Geben Sie Code und E-Mail oben ein. Bei Codes für kostenlose Stunden senden wir Ihnen den Lizenzschlüssel direkt per E-Mail für die Erweiterungs-Einstellungen."
+        },
+        {
+          "q": "Verfallen Bonus-KI-Stunden?",
+          "a": "Nein. Gekaufte wie geschenkte KI-Stunden bleiben unbegrenzt gültig und werden sekundengenau abgerechnet."
+        }
+      ]
+    }
   }
 }

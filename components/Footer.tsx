@@ -48,6 +48,7 @@ export default function Footer({ locale }: { locale: string }) {
             <ul className="space-y-2 text-sm">
               <li><NextLink href={blogIndexPath(locale)} className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">{t('blog')}</NextLink></li>
               <li><Link href="/whats-new" className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">{updates('h1')}</Link></li>
+              <li><Link href="/offers" className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">{t('offers')}</Link></li>
               <li><NextLink href={blogPostPath('how-to-transcribe-lecture-videos', locale)} className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">How to Transcribe Lectures</NextLink></li>
               <li><NextLink href={blogPostPath('how-to-take-notes-with-adhd', locale)} className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">Note-taking for ADHD</NextLink></li>
               <li><NextLink href={blogPostPath('best-chrome-extensions-live-captions', locale)} className="hover:text-primary-foreground dark:hover:text-card-foreground transition-colors">Best Chrome Live Captions</NextLink></li>

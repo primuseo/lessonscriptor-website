@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach } from 'vitest'
-import { resolveLocale, buildWelcomeEmail, buildRepeatPurchaseEmail, buildUnsubscribeUrl } from '@/lib/welcome-email'
+import { resolveLocale, buildWelcomeEmail, buildRepeatPurchaseEmail, buildCouponGiftEmail, buildUnsubscribeUrl } from '@/lib/welcome-email'
 
 beforeEach(() => {
   process.env.UNSUBSCRIBE_SECRET = 'test-secret'
@@ -117,5 +117,43 @@ describe('buildRepeatPurchaseEmail', () => {
   it('falls back to the English template for an unknown locale', () => {
     const { subject } = buildRepeatPurchaseEmail('xx', 'x', 'x@example.com', 'key-1')
     expect(subject).toContain('LessonScriptor')
+  })
+
+  it('includes a localized bonus line only when bonusHours > 0', () => {
+    const without = buildRepeatPurchaseEmail('fr', 'Marie', 'marie@example.com', 'xyz-789')
+    expect(without.text).not.toContain('Bonus appliqué')
+
+    const withBonus = buildRepeatPurchaseEmail('fr', 'Marie', 'marie@example.com', 'xyz-789', 5)
+    expect(withBonus.text).toContain('+5 heures')
+    expect(withBonus.html).toContain('+5 heures')
+  })
+})
+
+describe('buildWelcomeEmail with bonusHours', () => {
+  it('omits bonus text when bonusHours is omitted or 0', () => {
+    expect(buildWelcomeEmail('en', 'Sam', 'sam@example.com', 'k1').text).not.toContain('Bonus applied')
+    expect(buildWelcomeEmail('en', 'Sam', 'sam@example.com', 'k1', 0).text).not.toContain('Bonus applied')
+  })
+
+  it('includes localized bonus text when bonusHours > 0', () => {
+    const en = buildWelcomeEmail('en', 'Sam', 'sam@example.com', 'k1', 5)
+    expect(en.text).toContain('+5 free AI hours')
+    expect(en.html).toContain('+5 free AI hours')
+
+    const zh = buildWelcomeEmail('zh', null, 'sam@example.com', 'k1', 5)
+    expect(zh.text).toContain('+5 小时')
+  })
+})
+
+describe('buildCouponGiftEmail', () => {
+  it('includes code, hours, license key, Chrome Web Store link, and unsubscribe URL', () => {
+    const { subject, html, text } = buildCouponGiftEmail('fr', 'marie@example.com', 'uuid-key-1', 3, 'BLOG3H')
+    expect(subject).toContain('3')
+    expect(text).toContain('BLOG3H')
+    expect(text).toContain('uuid-key-1')
+    expect(text).toContain('https://chromewebstore.google.com/detail/lessonscriptor/apofgfejefeeepabfbaabdijnokbpcgp')
+    const url = buildUnsubscribeUrl('marie@example.com', 'fr')
+    expect(text).toContain(url)
+    expect(html).toContain(`href="${url.replace(/&/g, '&amp;')}"`)
   })
 })

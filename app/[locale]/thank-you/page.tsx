@@ -62,6 +62,7 @@ export default async function ThankYouPage({ params: { locale }, searchParams }:
             copiedButton={t('copiedButton')}
             checkingLabel={t('checkingKey')}
             noKeyYetLabel={t('noKey')}
+            bonusAppliedLabel={t('bonusApplied')}
           />
         </div>
 

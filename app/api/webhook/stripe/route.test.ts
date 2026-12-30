@@ -192,4 +192,54 @@ describe('POST /api/webhook/stripe', () => {
     expect(res.status).toBe(200)
     expect(sqlMock).not.toHaveBeenCalled()
   })
+
+  it('parses locale__COUPON, applies promo_bonus idempotently, and passes bonusHours to the welcome email', async () => {
+    constructEventMock.mockReturnValue(
+      checkoutSessionCompletedEvent({ id: 'cs_test_bonus', client_reference_id: 'fr__2027NEWYEAR' })
+    )
+    sqlMock
+      .mockResolvedValueOnce([]) // priorPurchases
+      .mockResolvedValueOnce([]) // existing user lookup
+      .mockResolvedValueOnce([{ id: 1 }]) // base credit_transactions insert
+      .mockResolvedValueOnce([]) // base users upsert
+      .mockResolvedValueOnce([{ code: '2027NEWYEAR', seconds: 18000, one_per_email: true, label: 'New Year' }]) // coupon slot claim
+      .mockResolvedValueOnce([{ id: 10 }]) // coupon_redemptions insert
+      .mockResolvedValueOnce([{ id: 11 }]) // promo_bonus credit_transactions insert
+      .mockResolvedValueOnce([{ license_key: 'user-key', is_new_user: false }]) // promo users upsert
+
+    const res = await POST(req('{}'))
+    expect(res.status).toBe(200)
+
+    const promoTxValues = sqlMock.mock.calls[6].flat()
+    expect(promoTxValues).toContain('promo_bonus')
+    expect(promoTxValues).toContain('promo:cs_test_bonus')
+    expect(promoTxValues).toContain(18000)
+
+    expect(sendWelcomeEmailMock).toHaveBeenCalledTimes(1)
+    expect(sendWelcomeEmailMock.mock.calls[0][0]).toMatchObject({
+      email: 'buyer@example.com',
+      locale: 'fr',
+      bonusHours: 5,
+    })
+  })
+
+  it('completes the base purchase cleanly when an attached coupon is expired or already redeemed', async () => {
+    constructEventMock.mockReturnValue(
+      checkoutSessionCompletedEvent({ id: 'cs_test_expired', client_reference_id: 'de__2027NEWYEAR' })
+    )
+    sqlMock
+      .mockResolvedValueOnce([{ exists: 1 }]) // priorPurchases
+      .mockResolvedValueOnce([{ license_key: 'existing-key' }]) // existing user lookup
+      .mockResolvedValueOnce([{ id: 2 }]) // base credit_transactions insert
+      .mockResolvedValueOnce([]) // base users upsert
+      .mockResolvedValueOnce([]) // coupon slot claim returns 0 rows (unavailable/expired)
+
+    const res = await POST(req('{}'))
+    expect(res.status).toBe(200)
+    expect(sendRepeatPurchaseEmailMock).toHaveBeenCalledTimes(1)
+    const arg = sendRepeatPurchaseEmailMock.mock.calls[0][0]
+    expect(arg.locale).toBe('de')
+    expect(arg.licenseKey).toBe('existing-key')
+    expect(arg.bonusHours).toBeUndefined()
+  })
 })

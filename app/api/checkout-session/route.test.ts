@@ -57,6 +57,16 @@ describe('GET /api/checkout-session', () => {
     expect(res.status).toBe(200)
     const data = await res.json()
     expect(data.licenseKey).toBe('abc-123')
+    expect(data.bonusHours).toBeNull()
+  })
+
+  it('returns bonusHours when a promo bonus transaction exists for the session', async () => {
+    sqlMock.mockResolvedValueOnce([{ license_key: 'abc-123', bonus_seconds: 18000 }])
+    const res = await GET(req('cs_test_123'))
+    expect(res.status).toBe(200)
+    const data = await res.json()
+    expect(data.licenseKey).toBe('abc-123')
+    expect(data.bonusHours).toBe(5)
   })
 
   it('returns null when the webhook has not landed yet', async () => {
@@ -65,5 +75,6 @@ describe('GET /api/checkout-session', () => {
     expect(res.status).toBe(200)
     const data = await res.json()
     expect(data.licenseKey).toBeNull()
+    expect(data.bonusHours).toBeNull()
   })
 })

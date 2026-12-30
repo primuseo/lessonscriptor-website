@@ -46,7 +46,8 @@
     "guide": "User Guide",
     "copyright": "© 2026 LessonScriptor",
     "tagline": "Stop writing. Start learning.",
-    "blog": "Blog"
+    "blog": "Blog",
+    "offers": "Offers & Coupons"
   },
   "home": {
     "meta": {
@@ -365,6 +366,24 @@
         ],
         "honestNote": "Transcribing more than 30 hours a month? An unlimited subscription like TurboScribe can cost less. LessonScriptor is built for students who don't want to pay for the months they're not in class.",
         "sources": "Monthly list prices in USD, checked October 2026 on otter.ai, notta.ai and turboscribe.ai. Competitor prices may change. Otter.ai, Notta and TurboScribe are trademarks of their respective owners."
+      },
+      "coupon": {
+        "toggle": "Have a coupon code?",
+        "placeholder": "ENTER CODE",
+        "apply": "Apply",
+        "checking": "Checking…",
+        "applied": "{code} applied — +{hours}h bonus on any pack",
+        "clear": "Remove coupon",
+        "bonusBadge": "+{hours}h bonus",
+        "freeCodeHint": "{code} is a free-hours gift code (+{hours}h). Redeem it here:",
+        "freeCodeLink": "Redeem gift code →",
+        "errors": {
+          "not_found": "We couldn't find that coupon code.",
+          "inactive": "This coupon code is no longer active.",
+          "expired": "This coupon code has expired.",
+          "exhausted": "This coupon code has reached its redemption limit.",
+          "error": "Could not check this code right now. Please try again."
+        }
       }
     },
     "quickstart": {
@@ -1215,7 +1234,8 @@
       }
     ],
     "onboardingCTA": "Read the full guide",
-    "onboardingDesc": "Learn all features, settings, and tips in the LessonScriptor guide."
+    "onboardingDesc": "Learn all features, settings, and tips in the LessonScriptor guide.",
+    "bonusApplied": "✓ +{hours} bonus AI hours applied"
   },
   "onboarding": {
     "metaTitle": "How to use LessonScriptor — Complete Guide",
@@ -1695,5 +1715,87 @@
     },
     "relatedHeading": "Guides for transcribing and studying lectures",
     "readMore": "Read more"
+  },
+  "offers": {
+    "metaTitle": "Offers, Coupons & Student Perks",
+    "metaDesc": "Official LessonScriptor coupon codes, seasonal bonus AI hours, partner gift redemption, and free student or accessibility access.",
+    "eyebrow": "Official offers",
+    "h1": "Offers, coupons & student perks",
+    "subtitle": "The one official place for LessonScriptor promo codes, partner gift redemptions, and community AI-hour grants.",
+    "honestNote": "Free mode (microphone) is always free with no account and no monthly cap. AI mode (tab audio, works with headphones, includes Magic) is paid from $0.70/hour with no subscription, and you can try 30 minutes free first.",
+    "promo": {
+      "badge": "Active seasonal offer",
+      "heading": "+{hours} bonus AI hours on any pack",
+      "body": "Apply code {code} at pricing to receive +{hours} extra AI hours on any one-time pack (Starter, Student, or Heavy). Hours never expire. One use per email.",
+      "expires": "Valid through {date}",
+      "cta": "Apply code & view packs →"
+    },
+    "redeem": {
+      "heading": "Redeem a gift or partner code",
+      "subtitle": "Got a free-hours code from a teacher, newsletter, YouTuber, or community? Enter it below and we will email your license key right away.",
+      "codeLabel": "Gift code",
+      "codePlaceholder": "E.G. PARTNER5H",
+      "emailLabel": "Your email",
+      "emailPlaceholder": "you@example.com",
+      "submit": "Send my free AI hours",
+      "submitting": "Redeeming…",
+      "successTitle": "{hours} free AI hours are on the way",
+      "successBody": "Check your inbox for your license key (and peek in spam just in case). Paste it into LessonScriptor Settings to start using Tab Audio AI mode and Magic.",
+      "purchaseOnlyHint": "{code} adds +{hours} bonus AI hours when you buy any pack — apply it on our pricing cards instead.",
+      "purchaseOnlyLink": "Go to pricing with this code →",
+      "errors": {
+        "invalid_code": "Please enter a valid code (letters, numbers, dashes or underscores).",
+        "invalid_email": "Please enter a valid email address.",
+        "already_redeemed": "This email has already redeemed this code.",
+        "coupon_unavailable": "That code is invalid, expired, or has reached its limit.",
+        "rate_limited": "Too many attempts. Please wait a minute and try again.",
+        "email_failed": "Your hours were saved, but sending the email failed. Please contact support with your code.",
+        "generic": "Something went wrong. Please try again."
+      }
+    },
+    "community": {
+      "heading": "Students, accessibility offices & creators",
+      "subtitle": "We are a tiny two-person team and we keep AI costs low enough to give hours away where they genuinely help.",
+      "items": [
+        {
+          "tag": "Always free",
+          "title": "Free mode + 30-min AI trial",
+          "desc": "No coupon needed to start: Mic mode has no monthly cap and no account, and every new browser gets 30 free minutes of Tab Audio AI mode and Magic."
+        },
+        {
+          "tag": "Students & accessibility",
+          "title": "Hardship & disability grants",
+          "desc": "Can’t afford AI hours for classes or work with a university assistive-tech office? Write to us and we will happily set you up with free AI hours."
+        },
+        {
+          "tag": "Educators & creators",
+          "title": "Custom reader codes",
+          "desc": "Run a study blog, newsletter, YouTube channel, or course? Ask for a capped code that gives your readers free AI hours — no strings attached."
+        }
+      ],
+      "contactCta": "Ask for hours or a reader code",
+      "installCta": "Install from Chrome Web Store"
+    },
+    "faq": {
+      "heading": "Questions about offers",
+      "items": [
+        {
+          "q": "Is there a LessonScriptor coupon code?",
+          "a": "Yes — whenever we run a seasonal offer, it appears right at the top of this page and automatically shows up in the LessonScriptor extension header. We do not distribute secret codes to third-party coupon aggregators."
+        },
+        {
+          "q": "Does LessonScriptor offer a student discount?",
+          "a": "Free mode is free for everyone, forever, with no account or monthly limit. Our one-time AI packs already start at $5 (down to $0.70/hour on the 30h pack), and students facing hardship or referred by a disability office can email us for free AI hours."
+        },
+        {
+          "q": "How do I redeem a gift or partner code?",
+          "a": "Enter the code and your email in the form above. If it is a free-hours code, we send a license key straight to your inbox. Paste that key into the extension Settings to unlock Tab Audio AI mode and Magic."
+        },
+        {
+          "q": "Do bonus AI hours expire?",
+          "a": "No. Both purchased AI hours and bonus or gifted AI hours stay on your license key until you use them, measured second by second."
+        }
+      ]
+    }
   }
 }

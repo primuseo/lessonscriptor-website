@@ -517,6 +517,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
                 paymentProcessor={t('pricing.paymentProcessor')}
                 paymentLinkUrls={paymentLinkUrls}
                 locale={locale}
+                couponCopy={t.raw('pricing.coupon')}
               />
 
               <ul className="flex flex-col gap-2.5 pt-6 border-t border-white/[0.06] list-none p-0">

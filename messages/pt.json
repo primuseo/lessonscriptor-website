@@ -46,7 +46,8 @@
     "guide": "Guia do utilizador",
     "copyright": "© 2026 LessonScriptor",
     "tagline": "Pare de escrever. Comece a aprender.",
-    "blog": "Blog"
+    "blog": "Blog",
+    "offers": "Ofertas e cupons"
   },
   "home": {
     "meta": {
@@ -365,6 +366,24 @@
         ],
         "honestNote": "Transcreve mais de 30 horas por mês? Uma assinatura ilimitada como a TurboScribe pode sair mais barata. O LessonScriptor foi feito para estudantes que não querem pagar pelos meses sem aula.",
         "sources": "Preços mensais de tabela em USD, verificados em outubro de 2026 em otter.ai, notta.ai e turboscribe.ai. Os preços dos concorrentes podem mudar. Otter.ai, Notta e TurboScribe são marcas de seus respectivos proprietários."
+      },
+      "coupon": {
+        "toggle": "Tem um código promocional?",
+        "placeholder": "DIGITAR CÓDIGO",
+        "apply": "Aplicar",
+        "checking": "Verificando…",
+        "applied": "{code} aplicado — +{hours} h bônus em qualquer pacote",
+        "clear": "Remover cupom",
+        "bonusBadge": "+{hours} h bônus",
+        "freeCodeHint": "{code} é um código de horas grátis (+{hours} h). Resgate aqui:",
+        "freeCodeLink": "Resgatar código presente →",
+        "errors": {
+          "not_found": "Não encontramos esse código promocional.",
+          "inactive": "Este código promocional não está mais ativo.",
+          "expired": "Este código promocional expirou.",
+          "exhausted": "Este código promocional atingiu o limite de usos.",
+          "error": "Não foi possível validar o código agora. Tente novamente."
+        }
       }
     },
     "quickstart": {
@@ -1326,7 +1345,8 @@
       }
     ],
     "onboardingCTA": "Ler o guia completo",
-    "onboardingDesc": "Aprenda todas as funcionalidades, definições e dicas no guia do LessonScriptor."
+    "onboardingDesc": "Aprenda todas as funcionalidades, definições e dicas no guia do LessonScriptor.",
+    "bonusApplied": "✓ +{hours} h de IA bônus aplicadas"
   },
   "onboarding": {
     "metaTitle": "Como usar o LessonScriptor — Guia completo",
@@ -1707,5 +1727,87 @@
     },
     "relatedHeading": "Guias para transcrever e estudar suas aulas",
     "readMore": "Ler mais"
+  },
+  "offers": {
+    "metaTitle": "Ofertas, cupons e benefícios para estudantes",
+    "metaDesc": "Códigos promocionais oficiais do LessonScriptor, horas de IA bônus, resgate de presentes e acesso gratuito para estudantes ou acessibilidade.",
+    "eyebrow": "Ofertas oficiais",
+    "h1": "Ofertas, cupons e benefícios para estudantes",
+    "subtitle": "O único lugar oficial para códigos promocionais do LessonScriptor, códigos de parceiros e horas de IA comunitárias.",
+    "honestNote": "O modo Mic (microfone) é grátis para sempre, sem conta e sem limite mensal. O modo IA (áudio da guia, funciona com fones e inclui Magic) custa a partir de US$ 0,70/hora sem assinatura, com 30 minutos grátis para testar.",
+    "promo": {
+      "badge": "Oferta sazonal ativa",
+      "heading": "+{hours} horas de IA bônus em qualquer pacote",
+      "body": "Aplique o código {code} nos preços para ganhar +{hours} horas extras de IA em qualquer pacote avulso (5 h, 15 h ou 30 h). As horas nunca expiram. Um uso por e-mail.",
+      "expires": "Válido até {date}",
+      "cta": "Aplicar código e ver pacotes →"
+    },
+    "redeem": {
+      "heading": "Resgatar um código presente ou de parceiro",
+      "subtitle": "Recebeu um código de horas grátis de um professor, newsletter, criador ou comunidade? Digite abaixo e enviaremos sua chave por e-mail.",
+      "codeLabel": "Código presente",
+      "codePlaceholder": "EX. PARCEIRO5H",
+      "emailLabel": "Seu e-mail",
+      "emailPlaceholder": "voce@exemplo.com",
+      "submit": "Enviar minhas horas de IA grátis",
+      "submitting": "Resgatando…",
+      "successTitle": "Suas {hours} horas de IA grátis estão a caminho",
+      "successBody": "Confira sua caixa de entrada (e o spam, por garantia). Cole a chave nas Configurações do LessonScriptor para ativar o modo IA e o Magic.",
+      "purchaseOnlyHint": "{code} adiciona +{hours} horas de IA bônus na compra de qualquer pacote — aplique direto nos preços.",
+      "purchaseOnlyLink": "Ir para os preços com este código →",
+      "errors": {
+        "invalid_code": "Digite um código válido (letras, números, hífens ou sublinhados).",
+        "invalid_email": "Digite um endereço de e-mail válido.",
+        "already_redeemed": "Este e-mail já resgatou este código.",
+        "coupon_unavailable": "Esse código é inválido, expirou ou atingiu o limite.",
+        "rate_limited": "Muitas tentativas. Aguarde um minuto e tente novamente.",
+        "email_failed": "Suas horas foram salvas, mas o envio do e-mail falhou. Fale com o suporte informando seu código.",
+        "generic": "Algo deu errado. Tente novamente."
+      }
+    },
+    "community": {
+      "heading": "Estudantes, núcleos de acessibilidade e criadores",
+      "subtitle": "Somos uma dupla independente e mantemos o custo da IA baixo o bastante para doar horas onde elas realmente ajudam.",
+      "items": [
+        {
+          "tag": "Sempre grátis",
+          "title": "Modo Mic + teste de 30 min com IA",
+          "desc": "Não precisa de cupom para começar: o modo Mic não tem limite mensal nem conta, e cada navegador novo recebe 30 minutos grátis de IA com Magic."
+        },
+        {
+          "tag": "Estudantes e acessibilidade",
+          "title": "Apoio social e acessibilidade",
+          "desc": "Sem condições de pagar por horas de IA ou atuando com um núcleo universitário de acessibilidade? Escreva para nós e liberaremos horas grátis."
+        },
+        {
+          "tag": "Educadores e criadores",
+          "title": "Códigos exclusivos para leitores",
+          "desc": "Tem blog de estudos, newsletter, canal no YouTube ou curso? Peça um código limitado com horas de IA grátis para seu público, sem compromisso."
+        }
+      ],
+      "contactCta": "Pedir horas ou código para leitores",
+      "installCta": "Instalar na Chrome Web Store"
+    },
+    "faq": {
+      "heading": "Dúvidas sobre as ofertas",
+      "items": [
+        {
+          "q": "Existe algum cupom do LessonScriptor?",
+          "a": "Sim — quando há uma promoção ativa, ela aparece no topo desta página e na barra superior da extensão LessonScriptor. Não enviamos códigos secretos para agregadores de cupons."
+        },
+        {
+          "q": "O LessonScriptor tem desconto para estudantes?",
+          "a": "O modo Mic é grátis para todos, sem conta nem limite. Os pacotes avulsos de IA começam em US$ 5 (US$ 0,70/hora no pacote de 30 h), e estudantes em dificuldade ou indicados por núcleos de acessibilidade podem pedir horas grátis por e-mail."
+        },
+        {
+          "q": "Como resgato um código presente ou de parceiro?",
+          "a": "Informe o código e seu e-mail no formulário acima. Se for um código de horas grátis, enviaremos uma chave de licença para colar nas Configurações da extensão."
+        },
+        {
+          "q": "As horas de IA bônus expiram?",
+          "a": "Não. Tanto as horas compradas quanto as bônus ou presenteadas ficam na sua chave até serem usadas segundo a segundo."
+        }
+      ]
+    }
   }
 }

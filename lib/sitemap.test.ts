@@ -9,7 +9,7 @@ import { PRIVACY_UPDATED, TERMS_UPDATED, isoFromEnglishDate, legalDate } from '@
 
 const entries = sitemap()
 const byUrl = new Map(entries.map((e) => [e.url, e]))
-const STATIC_PAGE_COUNT = 14
+const STATIC_PAGE_COUNT = 15
 
 describe('sitemap.xml', () => {
   it('lists every page in every locale, once', () => {
@@ -32,6 +32,8 @@ describe('sitemap.xml', () => {
     expect(byUrl.has(`${SITE_URL}/fr/live-captions-chrome`)).toBe(false)
     expect(byUrl.has(`${SITE_URL}/it/sbobinare-lezioni`)).toBe(true)
     expect(byUrl.has(`${SITE_URL}/it/lecture-transcription`)).toBe(false)
+    expect(byUrl.has(`${SITE_URL}/fr/offres`)).toBe(true)
+    expect(byUrl.has(`${SITE_URL}/de/angebote`)).toBe(true)
   })
 
   it('lists no Italian blog URLs while the posts are English only', () => {

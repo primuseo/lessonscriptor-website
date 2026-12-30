@@ -46,7 +46,8 @@
     "guide": "使用指南",
     "copyright": "© 2026 LessonScriptor",
     "tagline": "停止记录，开始学习。",
-    "blog": "博客"
+    "blog": "博客",
+    "offers": "优惠与兑换码"
   },
   "home": {
     "meta": {
@@ -365,6 +366,24 @@
         ],
         "honestNote": "每月转录超过 30 小时？像 TurboScribe 这样的无限量订阅可能更划算。LessonScriptor 专为不想在没课的月份付费的学生设计。",
         "sources": "美元月付标价，于 2026 年 10 月在 otter.ai、notta.ai 和 turboscribe.ai 核对。竞品价格可能变动。Otter.ai、Notta 和 TurboScribe 是其各自所有者的商标。"
+      },
+      "coupon": {
+        "toggle": "有优惠码？",
+        "placeholder": "输入优惠码",
+        "apply": "应用",
+        "checking": "验证中…",
+        "applied": "已应用 {code} — 任意时长包额外赠送 +{hours} 小时",
+        "clear": "移除优惠码",
+        "bonusBadge": "+{hours} 小时奖励",
+        "freeCodeHint": "{code} 是免费时长兑换码（+{hours} 小时），请前往此处兑换：",
+        "freeCodeLink": "兑换免费时长 →",
+        "errors": {
+          "not_found": "未找到该优惠码。",
+          "inactive": "该优惠码已停用。",
+          "expired": "该优惠码已过期。",
+          "exhausted": "该优惠码已达到兑换上限。",
+          "error": "暂时无法验证该优惠码，请稍后再试。"
+        }
       }
     },
     "quickstart": {
@@ -1227,7 +1246,8 @@
       }
     ],
     "onboardingCTA": "阅读完整指南",
-    "onboardingDesc": "在 LessonScriptor 指南中了解所有功能、设置和技巧。"
+    "onboardingDesc": "在 LessonScriptor 指南中了解所有功能、设置和技巧。",
+    "bonusApplied": "✓ 已赠送 +{hours} 小时 AI 奖励时长"
   },
   "onboarding": {
     "metaTitle": "如何使用 LessonScriptor — 完整指南",
@@ -1707,5 +1727,87 @@
     },
     "relatedHeading": "讲座转录与学习指南",
     "readMore": "阅读更多"
+  },
+  "offers": {
+    "metaTitle": "优惠活动、兑换码与学生福利",
+    "metaDesc": "LessonScriptor 官方优惠码、季节性 AI 时长奖励、合作伙伴礼品兑换以及学生与无障碍免费支持。",
+    "eyebrow": "官方优惠",
+    "h1": "优惠活动、兑换码与学生福利",
+    "subtitle": "LessonScriptor 官方优惠码、合作礼品兑换及社区免费 AI 时长的唯一发布页。",
+    "honestNote": "Mic 麦克风模式永久免费，无需账号、无月度上限。AI 标签页音频模式（支持耳机，包含 Magic 整理）按需付费，低至 $0.70/小时，无订阅，可先免费试用 30 分钟。",
+    "promo": {
+      "badge": "当前限时活动",
+      "heading": "任意时长包额外赠送 +{hours} 小时 AI 时长",
+      "body": "在价格页面输入优惠码 {code}，购买任意一次性时长包（5h / 15h / 30h）即可额外获得 +{hours} 小时 AI 时长。永不过期，每个邮箱限用一次。",
+      "expires": "有效期至 {date}",
+      "cta": "应用优惠码并查看时长包 →"
+    },
+    "redeem": {
+      "heading": "兑换礼品码或合作兑换码",
+      "subtitle": "从老师、邮件订阅、博主或社区获得了免费时长码？在下方输入即可通过邮件接收许可证密钥。",
+      "codeLabel": "兑换码",
+      "codePlaceholder": "例如 PARTNER5H",
+      "emailLabel": "你的邮箱",
+      "emailPlaceholder": "you@example.com",
+      "submit": "领取免费 AI 时长",
+      "submitting": "兑换中…",
+      "successTitle": "你的 {hours} 小时免费 AI 时长已发送",
+      "successBody": "请查收邮箱获取许可证密钥（如未收到请查看垃圾邮件文件夹）。将其粘贴到 LessonScriptor 设置中即可启用 AI 模式和 Magic。",
+      "purchaseOnlyHint": "{code} 需要在购买任意时长包时使用，可额外获赠 +{hours} 小时 AI 时长——请前往价格区域应用。",
+      "purchaseOnlyLink": "携带此优惠码前往价格页 →",
+      "errors": {
+        "invalid_code": "请输入有效的兑换码（字母、数字、短横线或下划线）。",
+        "invalid_email": "请输入有效的邮箱地址。",
+        "already_redeemed": "该邮箱已兑换过此代码。",
+        "coupon_unavailable": "兑换码无效、已过期或已领完。",
+        "rate_limited": "尝试次数过多，请一分钟后再试。",
+        "email_failed": "时长已保存，但邮件发送失败，请携带兑换码联系支持。",
+        "generic": "发生错误，请稍后重试。"
+      }
+    },
+    "community": {
+      "heading": "学生、无障碍支持与创作者",
+      "subtitle": "我们是一个只有两个人的小团队，AI 成本足够低，愿意把时长送给真正需要的人。",
+      "items": [
+        {
+          "tag": "永久免费",
+          "title": "Mic 模式 + 30 分钟 AI 试用",
+          "desc": "无需兑换码即可开始：Mic 模式无账号、无月度上限，每个新浏览器还可免费试用 30 分钟 AI 模式与 Magic。"
+        },
+        {
+          "tag": "学生与无障碍",
+          "title": "困难补助与无障碍支持",
+          "desc": "预算有限或由高校无障碍办公室推荐？欢迎写信给我们，我们很乐意提供免费 AI 时长。"
+        },
+        {
+          "tag": "教师与创作者",
+          "title": "读者专属兑换码",
+          "desc": "如果你运营学习博客、邮件通讯、视频频道或课程，欢迎申请限额兑换码，无条件送给你的读者免费 AI 时长。"
+        }
+      ],
+      "contactCta": "申请时长或读者专属码",
+      "installCta": "前往 Chrome 应用商店安装"
+    },
+    "faq": {
+      "heading": "优惠常见问题",
+      "items": [
+        {
+          "q": "LessonScriptor 有优惠码吗？",
+          "a": "有的——每当有季节性优惠活动时，都会直接显示在本页顶部以及扩展程序顶部栏中。我们不会向第三方优惠券网站发放隐藏码。"
+        },
+        {
+          "q": "LessonScriptor 提供学生折扣吗？",
+          "a": "Mic 模式对所有人永久免费。一次性 AI 时长包 $5 起（30h 包低至 $0.70/小时），有经济困难或无障碍需求的学生可直接发邮件申请免费 AI 时长。"
+        },
+        {
+          "q": "如何兑换礼品码或合作码？",
+          "a": "在上方表单填写兑换码和邮箱即可。如果是免费时长码，我们会将许可证密钥发送至你的邮箱，粘贴到扩展程序设置中即可使用。"
+        },
+        {
+          "q": "赠送或奖励的 AI 时长会过期吗？",
+          "a": "不会。购买的时长和赠送的时长都永久保留在你的许可证密钥中，按秒计费。"
+        }
+      ]
+    }
   }
 }

@@ -35,6 +35,7 @@ const STATIC_PAGES = [
   '/privacy',
   '/terms',
   '/onboarding',
+  '/offers',
 ] as const
 
 const day = (iso?: string) => iso?.slice(0, 10)

@@ -3,6 +3,7 @@ import Stripe from 'stripe';
 import crypto from 'crypto';
 import { getDb } from '@/lib/db';
 import { sendWelcomeEmail, sendRepeatPurchaseEmail } from '@/lib/welcome-email';
+import { parseClientReferenceId, redeemCouponAtomic } from '@/lib/coupons';
 
 function secondsForPaymentLink(paymentLinkId: string): number | null {
   const map: Record<string, number> = {
@@ -108,24 +109,49 @@ export async function POST(request: NextRequest) {
   const licenseKey = existingUser[0]?.license_key ?? crypto.randomUUID();
 
   const applied = await addCredits(sql, email, seconds, sessionId, licenseKey);
+  const { locale, couponCode } = parseClientReferenceId(session.client_reference_id);
   console.log(`[Stripe Webhook] checkout.session.completed: +${seconds}s for ${email} (session ${sessionId}), applied=${applied}`);
 
   if (applied) {
+    let bonusHours: number | undefined;
+    if (couponCode) {
+      try {
+        const promo = await redeemCouponAtomic(sql, {
+          code: couponCode,
+          expectedKind: 'bonus_on_purchase',
+          email,
+          referenceId: `promo:${sessionId}`,
+          txType: 'promo_bonus',
+        });
+        if (promo.applied) {
+          bonusHours = promo.hours;
+          console.log(`[Stripe Webhook] promo ${couponCode}: +${promo.seconds}s for ${email} (session ${sessionId})`);
+        } else {
+          console.log(`[Stripe Webhook] promo ${couponCode} not applied for ${email}: ${promo.reason}`);
+        }
+      } catch (err) {
+        console.error(`[Stripe Webhook] promo ${couponCode} FAILED for ${email} (session ${sessionId}):`, err);
+        // Swallow: base purchase credits are already granted; never fail the webhook over a bonus error.
+      }
+    }
+
     try {
       if (isFirstPurchase) {
         await sendWelcomeEmail({
           email,
           name: session.customer_details?.name ?? null,
-          locale: session.client_reference_id,
+          locale,
           licenseKey,
+          ...(bonusHours ? { bonusHours } : {}),
         });
         console.log(`[Stripe Webhook] welcome email sent to ${email}`);
       } else {
         await sendRepeatPurchaseEmail({
           email,
           name: session.customer_details?.name ?? null,
-          locale: session.client_reference_id,
+          locale,
           licenseKey,
+          ...(bonusHours ? { bonusHours } : {}),
         });
         console.log(`[Stripe Webhook] repeat-purchase email sent to ${email}`);
       }
