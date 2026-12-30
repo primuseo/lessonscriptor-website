@@ -45,3 +45,11 @@ VALUES (
   'New Year 2027 — +5 free AI hours on any pack'
 )
 ON CONFLICT (code) DO NOTHING;
+
+DO $$
+BEGIN
+  IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'lsapp') THEN
+    GRANT SELECT, INSERT, UPDATE, DELETE ON TABLE coupons, coupon_redemptions TO lsapp;
+    GRANT USAGE, SELECT, UPDATE ON SEQUENCE coupon_redemptions_id_seq TO lsapp;
+  END IF;
+END $$;
