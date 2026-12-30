@@ -25,3 +25,15 @@ export function parseClientReferenceId(raw: unknown): { locale: string; couponCo
   const couponCode = normalizeCouponCode(value.slice(idx + 2))
   return { locale, couponCode }
 }
+
+export function effectivePackPricing(
+  basePrice: number,
+  basePer: number,
+  bonusHours: number
+): { baseHours: number; totalHours: number; effectivePer: number } {
+  const baseHours = basePer > 0 ? Math.round(basePrice / basePer) : 0
+  const safeBonus = Number.isFinite(bonusHours) && bonusHours > 0 ? bonusHours : 0
+  const totalHours = baseHours + safeBonus
+  const effectivePer = totalHours > 0 ? basePrice / totalHours : basePer
+  return { baseHours, totalHours, effectivePer }
+}

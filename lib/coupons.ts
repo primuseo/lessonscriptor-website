@@ -5,6 +5,7 @@ import {
   normalizeCouponCode,
   encodeClientReferenceId,
   parseClientReferenceId,
+  effectivePackPricing,
 } from './coupon-code'
 
 export {
@@ -12,6 +13,7 @@ export {
   normalizeCouponCode,
   encodeClientReferenceId,
   parseClientReferenceId,
+  effectivePackPricing,
 }
 
 export type CouponKind = 'bonus_on_purchase' | 'free_hours'

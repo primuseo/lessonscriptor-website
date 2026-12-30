@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react'
 import { CursorArrowRaysIcon } from '@heroicons/react/24/outline'
 import { Link } from '@/navigation'
-import { encodeClientReferenceId, normalizeCouponCode } from '@/lib/coupon-code'
+import { encodeClientReferenceId, normalizeCouponCode, effectivePackPricing } from '@/lib/coupon-code'
 
 function StripeMark({ className }: { className?: string }) {
   return (
@@ -239,7 +239,18 @@ export default function PricingPacks({ packs, currencyDisclaimer, paymentProcess
       )}
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-2.5 mb-4">
-        {packs.map((pack, i) => (
+        {packs.map((pack, i) => {
+          const { baseHours, totalHours, effectivePer } = effectivePackPricing(
+            pack.basePrice,
+            pack.basePer,
+            activeCoupon?.hours ?? 0
+          )
+          const totalHoursLabel = activeCoupon
+            ? pack.hours.replace(String(baseHours), String(totalHours))
+            : pack.hours
+          const perDecimals = decimals !== undefined ? decimals : 2
+
+          return (
           <a
             key={i}
             href={`${paymentLinkUrls[i]}?client_reference_id=${encodeURIComponent(clientRef)}`}
@@ -255,7 +266,14 @@ export default function PricingPacks({ packs, currencyDisclaimer, paymentProcess
               </span>
             )}
             <div className="text-2xl font-semibold text-primary-foreground font-serif leading-none tracking-tight">
-              {pack.hours}
+              {activeCoupon ? (
+                <>
+                  <span className="line-through text-primary-foreground/35 text-lg mr-1.5">{pack.hours}</span>
+                  {totalHoursLabel}
+                </>
+              ) : (
+                pack.hours
+              )}
             </div>
             {activeCoupon && (
               <div className="inline-block mt-2 bg-[#D4A017]/20 border border-[#D4A017]/40 text-[#D4A017] text-[10px] font-extrabold tracking-wide uppercase py-0.5 px-2 rounded-full">
@@ -263,7 +281,18 @@ export default function PricingPacks({ packs, currencyDisclaimer, paymentProcess
               </div>
             )}
             <div className="text-xs text-primary-foreground/40 my-1.5 leading-snug tabular-nums">
-              {formatPrice(symbol, pack.basePer * rate, decimals !== undefined ? decimals : 2)} / hour
+              {activeCoupon ? (
+                <>
+                  <span className="line-through text-primary-foreground/35 mr-1.5">
+                    {formatPrice(symbol, pack.basePer * rate, perDecimals)}
+                  </span>
+                  <span className="text-[#D4A017] font-semibold">
+                    {formatPrice(symbol, effectivePer * rate, perDecimals)} / hour
+                  </span>
+                </>
+              ) : (
+                `${formatPrice(symbol, pack.basePer * rate, perDecimals)} / hour`
+              )}
             </div>
             {/* This price always sits on the dark premium card (bg-primary), so it
                 always needs the dark-surface-safe gold regardless of site theme -
@@ -285,7 +314,8 @@ export default function PricingPacks({ packs, currencyDisclaimer, paymentProcess
               <StripeMark className="w-[18px] h-[18px] ml-0.5 flex-shrink-0" />
             </div>
           </a>
-        ))}
+          )
+        })}
       </div>
 
       {currency !== 'USD' && (

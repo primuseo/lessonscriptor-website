@@ -3,6 +3,7 @@ import {
   normalizeCouponCode,
   encodeClientReferenceId,
   parseClientReferenceId,
+  effectivePackPricing,
   validateCoupon,
   getActiveExtensionPromo,
   redeemCouponAtomic,
@@ -40,6 +41,13 @@ describe('coupon code helpers', () => {
     expect(parseClientReferenceId('fr__2027newyear')).toEqual({ locale: 'fr', couponCode: '2027NEWYEAR' })
     expect(parseClientReferenceId('de__bad code!')).toEqual({ locale: 'de', couponCode: null })
     expect(parseClientReferenceId(undefined)).toEqual({ locale: 'en', couponCode: null })
+  })
+
+  it('recalculates total hours and effective per-hour price for bonus coupons', () => {
+    expect(effectivePackPricing(5, 1, 5)).toEqual({ baseHours: 5, totalHours: 10, effectivePer: 0.5 })
+    expect(effectivePackPricing(12, 0.8, 5)).toEqual({ baseHours: 15, totalHours: 20, effectivePer: 0.6 })
+    expect(effectivePackPricing(21, 0.7, 5)).toEqual({ baseHours: 30, totalHours: 35, effectivePer: 0.6 })
+    expect(effectivePackPricing(12, 0.8, 0)).toEqual({ baseHours: 15, totalHours: 15, effectivePer: 0.8 })
   })
 })
 
